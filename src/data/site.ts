@@ -135,6 +135,1370 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "gmada-it-city-mohali-plot-rates-commercial-investment-guide",
+    category: "Buyer Guide",
+    title:
+      "GMADA IT City Mohali (Sectors 82-A, 83-A & 101-A): 2027 Plot Rates, Commercial Hubs & Investment Guide",
+    metaTitle:
+      "GMADA IT City Mohali: 2027 Plot Rates, Master Plan & Investment Guide",
+    metaDescription:
+      "Comprehensive 2027 investment guide to GMADA IT City Mohali (Sectors 82-A, 83-A & 101-A): verified plot rates (100–500 sq yd), circle rates, Infosys IT campus, master plan PDF & due diligence.",
+    faqHeading:
+      "Frequently asked questions: GMADA IT City Mohali plot rates, allotment & investment (2027)",
+    excerpt:
+      "Comprehensive 2027 investment analysis of GMADA IT City Mohali across Sectors 82-A, 83-A, and 101-A: residential plot price matrix, IT corridors, circle rates, building bylaws, and buyer due diligence.",
+    date: "12 Nov 2026",
+    readTime: "14 min read",
+    image: "/images/gmada-it-city-master-plan-preview.jpg",
+    imageAlt:
+      "Official GMADA IT City Mohali layout plan covering Sectors 82-A, 83-A, and 101-A along Airport Road PR-7",
+    tags: [
+      "GMADA IT City",
+      "Sector 82-A Mohali",
+      "Sector 83-A Mohali",
+      "Sector 101-A Mohali",
+      "IT City Plot Rates",
+      "Airport Road Mohali",
+      "Infosys Mohali",
+      "Plaksha University",
+      "Commercial Property Mohali",
+      "Mohali Real Estate 2027",
+    ],
+    sections: [
+      {
+        heading: "Executive summary: Quick-answer investment snapshot for GMADA IT City Mohali (2027)",
+        paragraphs: [
+          "GMADA IT City is a 1,682-acre planned urban township developed by the Greater Mohali Area Development Authority (GMADA) along Mohali's premier 200-foot Airport Road (PR-7), immediately adjacent to GMADA Aerocity and 8 minutes from Shaheed Bhagat Singh International Airport (IXC). Notified under the Punjab Regional and Town Planning and Development Act 1995, the project was designed to establish Mohali as North India's foremost technology and institutional hub, balancing high-tech employment centers with low-density plotted residential neighborhoods.",
+          "For investors and homebuilders evaluating GMADA IT City in 2026–2027, the township delivers three distinct advantages over conventional private colonies: sovereign GMADA freehold land titles with clear title deeds, a self-sustaining employment ecosystem anchored by Infosys and world-class universities, and direct connectivity to the Chandigarh-Mohali-Zirakpur ring-road expressway.",
+        ],
+        bullets: [
+          "Total Master Plan Area: 1,682 contiguous acres across Sectors 82-A, 83-A, and 101-A in SAS Nagar, Mohali.",
+          "Residential Plot Sizes (Sector 83-A): 100 sq yd (4 Marla), 150 sq yd (6 Marla), 200 sq yd (8 Marla), 256 sq yd (10 Marla), 300 sq yd (12 Marla), and 500 sq yd (1 Kanal).",
+          "2026–2027 Secondary Market Rates: ₹65,000 to ₹90,000 per sq yd for standard residential plots (10% to 15% location premium for park-facing or corner plots).",
+          "Collector Rate Benchmark: District Collector rate for Sector 83-A residential plots is currently notified at ₹24,000 to ₹28,000 per sq yd by the SAS Nagar Revenue Department.",
+          "Institutional Anchors: Infosys 50-acre software development campus, HDFC Bank Northern IT operations, Plaksha University, Amity University Punjab, and STPI Neuron Centre of Excellence.",
+          "Infrastructure Readiness: Dedicated 66 kV grid substation, Kajauli canal water supply (Phase 5 & 6) dual pipelines, and wide 40ft/60ft/80ft internal sector road grids.",
+          "Projected Rental Yield: 3.5% to 4.2% gross on independent builder floors (₹30,000–₹50,000/mo); 6.5% to 8.0% gross on commercial retail SCOs.",
+        ],
+        links: [
+          {
+            label: "Explore IT City Mohali Area Profile",
+            href: "/areas/it-city-mohali",
+            variant: "area",
+          },
+          {
+            label: "View 15,000 Sq Ft Commercial Lease in IT City Sector 83",
+            href: "/listings/it-city-sector-83-15000-sqft-commercial-lease",
+            variant: "primary",
+          },
+        ],
+      },
+      {
+        heading: "Tri-sector zoning: Detailed breakdown of Sectors 82-A, 83-A, and 101-A",
+        paragraphs: [
+          "GMADA architecturally segregated IT City into three contiguous sectors to prevent industrial and heavy commercial traffic from spilling into peaceful residential neighborhoods:",
+        ],
+        bullets: [
+          "Sector 82-A (Institutional, IT & University Enclave): Spans approximately 400 acres dedicated exclusively to knowledge institutions, biotechnology centers, and IT/ITES corporate headquarters. Major operational facilities include Infosys (50-acre campus with over ₹500 crore Phase-1 infrastructure investment), Plaksha University (50-acre tech and AI research university backed by 60+ global corporate leaders), Amity University Punjab (sprawling multidisciplinary global campus), HDFC Bank Northern Processing Centre, and Software Technology Parks of India (STPI Neuron Incubation Hub).",
+          "Sector 83-A (Plotted Residential Heartbeat): The primary residential plotted sector of IT City, spanning roughly 800 acres. Allotted through GMADA computerized draws and land-pooling awards, Sector 83-A features freehold residential plots from 4 Marla to 1 Kanal. The sector is laid out on a grid of wide 40-foot internal residential lanes, 60-foot/80-foot dividing sector avenues, landscaped neighborhood parks, designated primary and high school sites, and planned double-storey shop (DSB) markets.",
+          "Sector 101-A (High-Tech & Non-Polluting Industrial Zone): Covering approximately 480 acres, Sector 101-A is earmarked for electronics system design and manufacturing (ESDM), telecommunications hardware, pharmaceutical formulation R&D, and clean green warehousing. Under national PLI schemes, electronics giants like Dixon Technologies have established manufacturing bases here. Connected directly to the PR-9 Southern Bypass, it provides uninterrupted heavy container transit to NH-152 (Ambala Expressway) and NH-7 (Patiala Highway) without congesting residential lanes.",
+        ],
+      },
+      {
+        heading: "Sector 83-A internal blocks (Blocks A, B, C & D) layout analysis",
+        paragraphs: [
+          "Prospective buyers must understand how Sector 83-A is divided internally into residential blocks, as street positioning directly impacts daily convenience and price appreciation:",
+        ],
+        bullets: [
+          "Block A & Block B (Commercial Frontage & High Velocity): Border the 200-foot Airport Road (PR-7) and primary commercial belts. Plots here enjoy instant ingress/egress from the main highway, making them highly desirable for professionals and commercial boutique offices. However, they carry higher vehicular ambient sound compared to interior pockets.",
+          "Block C & Block D (Tranquil Green Buffer & Institutional View): Situated deeper inside Sector 83-A, directly bordering the manicured educational campuses of Sector 82-A and expansive sector green lungs. These blocks feature 10 Marla (256 sq yd) and 1 Kanal (500 sq yd) plots on 40-foot and 60-foot streets, favored by senior professors, executives, and families seeking noise-free residential living.",
+          "Park & Corner Premiums: Plots overlooking the 4 major central sector green parks command a 10% to 15% Preferential Location Charge (PLC) in open-market resale.",
+        ],
+      },
+      {
+        heading: "Official GMADA IT City master layout plan (PDF Download & Vector Map)",
+        paragraphs: [
+          "Reviewing the official GMADA-approved master layout drawing is mandatory before shortlisting any plot in IT City. The master plan reveals plot numbering sequences, road carriage widths (40ft, 60ft, 80ft, 100ft, and the 200ft PR-7 Airport Road), public park coordinates, high-tension wire clearance zones, and municipal utility easements.",
+        ],
+        image: "/images/gmada-it-city-master-plan-preview.jpg",
+        imageAlt:
+          "Official GMADA IT City layout map showing residential plots, commercial zones, and educational hubs",
+        imageCaption:
+          "Official GMADA master layout plan for IT City Sectors 82-A, 83-A, and 101-A, highlighting road widths, plot demarcation, and corporate hubs.",
+        downloadCard: {
+          title: "Download Official GMADA IT City Master Plan (PDF)",
+          description:
+            "High-resolution vector layout map showing all residential plot numbers, road widths (40ft, 60ft, 80ft & 200ft PR-7), green belts, and institutional allotments.",
+          buttonText: "Download IT City Master Plan PDF (1.2 MB)",
+          fileUrl: "/downloads/gmada-it-city-mohali-master-plan-map.pdf",
+          fileName: "gmada-it-city-mohali-master-plan-map.pdf",
+          fileSize: "1.2 MB PDF",
+          badge: "Official GMADA Master Plan",
+        },
+      },
+      {
+        heading: "GMADA architectural building bye-laws & construction parameters",
+        paragraphs: [
+          "Building a home or builder floor in IT City requires adherence to GMADA's strictly enforced architectural controls:",
+        ],
+        bullets: [
+          "Permissible Ground Coverage: Up to 65% to 70% for plots ranging from 4 Marla (100 sq yd) to 10 Marla (256 sq yd); 50% for 1 Kanal (500 sq yd) plots.",
+          "Floor Area Ratio (FAR): Maximum permissible FAR of 2.0 under standardized Punjab urban development rules.",
+          "Height Limit: Maximum building height capped at 45 feet (permitting Stilt + 3 Floors or Stilt + 4 Floors where approved).",
+          "Mandatory Stilt Clearance: Stilt parking levels require a minimum clear vertical headroom of 8 feet 6 inches from finished floor to beam bottom.",
+          "Setback Regulations: Front setback of 10 feet for 10 Marla plots and 15 feet for 1 Kanal plots; rear setback of 8 to 10 feet for light and ventilation shafts.",
+          "Rainwater Harvesting Mandate: Installation of an approved rooftop rainwater harvesting pit and groundwater recharge bore is mandatory. GMADA will not issue a Completion Certificate (CC) or Occupancy Certificate (OC) without an on-site physical inspection of the functional rainwater harvesting unit.",
+        ],
+      },
+      {
+        heading: "2026–2027 Residential plot rates matrix in GMADA IT City (Sector 83-A)",
+        paragraphs: [
+          "Secondary market transactions in Sector 83-A are conducted on clear GMADA transfer endorsements. Plot valuations are driven by plot dimension, street width, and proximity to the main Airport Road (PR-7):",
+        ],
+        bullets: [
+          "100 Sq Yd (4 Marla, dimensions ~16.5 ft x 54.5 ft): ₹65 Lakh to ₹85 Lakh. Highest transactional liquidity. Primarily purchased by first-time homebuilders and boutique developers constructing Stilt + 3 independent floors.",
+          "150 Sq Yd (6 Marla, dimensions ~20 ft x 67.5 ft): ₹95 Lakh to ₹1.25 Crore. Compact luxury category allowing 3BHK independent villas with private rear courtyards.",
+          "200 Sq Yd (8 Marla, dimensions ~24.5 ft x 73.5 ft): ₹1.35 Crore to ₹1.75 Crore. Optimal balance between carpet area and construction cost, accommodating spacious 3BHK and 4BHK builder floors.",
+          "256 Sq Yd (10 Marla, dimensions ~28 ft x 82.5 ft): ₹1.70 Crore to ₹2.25 Crore. The most sought-after category for families moving from Chandigarh and Panchkula, commanding strong resale demand.",
+          "300 Sq Yd (12 Marla, dimensions ~30 ft x 90 ft): ₹2.10 Crore to ₹2.75 Crore. Generous 30-foot frontages enabling spacious stilt parking for up to 6 vehicles.",
+          "500 Sq Yd (1 Kanal, dimensions ~50 ft x 90 ft): ₹3.40 Crore to ₹4.50 Crore. Ultra-luxury segment predominantly fronting wide 60-foot roads or overlooking central sector parks.",
+          "Location Premiums (PLC): Corner plots, park-facing orientations, and plots on 60ft or 80ft dividing sector roads command an additional 10% to 15% premium over standard internal 40-foot road plots.",
+        ],
+      },
+      {
+        heading: "Trunk infrastructure: Dedicated 66 kV power grid & Kajauli canal water supply",
+        paragraphs: [
+          "Unlike private developer colonies that rely on fragile diesel generator setups and depleting borewells, GMADA IT City is powered by permanent civic utility grids:",
+        ],
+        bullets: [
+          "Dedicated 66 kV Substation: Sector 82-A/83-A is energized by a state-of-the-art 66 kV indoor grid substation directly connected to the Punjab State Power Corporation Limited (PSPCL) transmission network, ensuring stable voltage and near-zero power outages.",
+          "Kajauli Canal Water Pipeline: IT City is connected to the Phase 5 and Phase 6 Kajauli Water Works canal supply line, providing treated surface water to residential taps and dramatically reducing reliance on groundwater extraction.",
+          "Dual Plumbing & Sewerage Network: Built with separate underground conduits for domestic sewage and stormwater runoff, integrated with local wastewater treatment facilities that recycle treated water for township landscaping.",
+        ],
+      },
+      {
+        heading: "Collector rates, circle valuation & Punjab stamp duty mechanics",
+        paragraphs: [
+          "Understanding the gap between official revenue valuations and market transactions is vital for transparent budgeting and tax compliance:",
+        ],
+        bullets: [
+          "Notified Collector Rate: The Sub-Registrar / Deputy Commissioner Office of SAS Nagar notifies circle rates for Sector 83-A IT City at approximately ₹24,000 to ₹28,000 per sq yd (compared to ₹33,000 to ₹38,000 per sq yd in older Aerocity blocks).",
+          "Open Market Multiplier: Open market transactions trade at 2.5x to 3.2x of the notified circle rate, reflecting the rapid pace of institutional infrastructure delivery.",
+          "Punjab Stamp Duty Structure: Stamp duty on property registration in SAS Nagar is 7% for male buyers (5% base stamp duty + 1% infrastructure development cess + 1% special infrastructure cess / municipal duty), 5% for female buyers, and 6% for joint registrations with female co-owners.",
+          "Registration & Pasting Fees: Sub-Registrar registration fee is fixed at 1% of the registered deed value, plus nominal computer facilitation charges.",
+          "Section 47-A Scrutiny: Registering below the notified collector rate triggers immediate reference under Section 47-A of the Indian Stamp Act, causing valuation disputes and delayed mutation (Inteqal). Always ensure the agreement reflects full compliant valuation.",
+        ],
+        links: [
+          {
+            label: "Read Mohali Stamp Duty & Property Registration Guide",
+            href: "/blog/stamp-duty-and-property-registration-mohali-2026",
+            variant: "guide",
+          },
+          {
+            label: "Check Complete Property Verification Checklist",
+            href: "/blog/verify-property-documents-mohali",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading: "GMADA IT City vs. GMADA Aerocity: Strategic side-by-side comparison",
+        paragraphs: [
+          "Because both townships flank the 200-foot Airport Road, buyers frequently weigh whether to invest in Aerocity or IT City:",
+        ],
+        bullets: [
+          "Development Timeline & Maturity: Aerocity (launched in 2011 across Blocks A–J) has achieved over 50% residential habitation with thousands of families already residing. IT City (launched in 2014–2016) is in its active construction acceleration phase, featuring wider institutional avenues and newer infrastructure grids.",
+          "Economic Engine & Daytime Footfall: Aerocity relies on airport passenger transit, local retail markets, and tricity business families. IT City boasts a built-in corporate employment engine with Infosys, Plaksha, Amity, HDFC, and biotech campuses projected to host over 50,000 corporate professionals by 2028.",
+          "Rental Profile: Builder floors in Aerocity cater to airline crews, defense veterans, and tricity commuters. In IT City, rental demand is dominated by high-income software architects, data scientists, university professors, and corporate executives seeking modern builder floors within walking distance of work.",
+          "Long-Term Capital Upside: Aerocity offers established stability and immediate move-in comfort. IT City holds higher long-term price velocity due to expanding tech campus employment and institutional land absorption.",
+        ],
+        links: [
+          {
+            label: "Read In-Depth GMADA Aerocity 2027 Investment Guide",
+            href: "/blog/is-aerocity-mohali-good-investment-2027-guide",
+            variant: "guide",
+          },
+          {
+            label: "Compare Aerocity, IT City, Kharar & Zirakpur",
+            href: "/blog/aerocity-it-city-kharar-zirakpur-comparison",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading: "Commercial SCO plots, tech office spaces & rental cash flow projections",
+        paragraphs: [
+          "Commercial real estate in IT City benefits from the rare combination of high-speed highway exposure and an expanding white-collar workforce:",
+        ],
+        bullets: [
+          "GMADA Commercial SCO Plots: Located along the 200-foot PR-7 road and 100-foot dividing sector avenues, these 100 to 121 sq yd freehold plots permit Basement + Ground + 3 or 4 Upper Floors. Built-up SCOs command annual gross rental yields of 6.5% to 8.0%.",
+          "Double-Storey Shop Booths (DSBs): 20 to 45 sq yd booths in local Sector 83-A markets trade between ₹1.10 Crore and ₹2.40 Crore, serving neighborhood daily retail needs (cafes, pharmacies, grocery stores, salons).",
+          "Private Commercial Complexes: Developments along Sector 82/83 offer Grade-A lockable corporate office floor plates (500 sq ft to 15,000 sq ft) leased to IT consultancies, fintech startups, and co-working operators at ₹45 to ₹75 per sq ft monthly rentals.",
+          "Residential Builder Floor Rents: Semi-furnished 3BHK builder floors command ₹30,000 to ₹36,000/month; fully furnished luxury floors command ₹42,000 to ₹50,000/month, leased to corporate software leads and university professors.",
+        ],
+      },
+      {
+        heading: "Mandatory buyer due diligence: GMADA title scrutiny, NCF & DPC verification",
+        paragraphs: [
+          "Protect your investment in IT City by completing these five non-negotiable legal verifications before handing over token advance (Bayana):",
+        ],
+        bullets: [
+          "Chain of Allotment Verification: Inspect the original Letter of Intent (LOI), Allotment Letter, and Re-allotment Letter issued by the Estate Officer, GMADA. Verify that every endorsement stamp and signature matches official GMADA records at PUDA Bhawan, Sector 62, Mohali.",
+          "Check Non-Construction Fee (NCF) Liabilities: GMADA mandates that construction must commence within 3 years of physical possession. Unbuilt plots accumulate annual extension fees (NCF) ranging from 2% to 5% of allotment value per year. Verify GMADA's online dues portal to confirm no outstanding NCF penalties exist.",
+          "Non-Encumbrance Certificate (NEC): Obtain an official Form 15 Non-Encumbrance Certificate from the Sub-Registrar Office covering the past 13 to 30 years to verify the property is free from private mortgages, revenue attachments, or civil court disputes.",
+          "Bank Loan Sanctionability: Public sector banks (SBI, PNB) and leading private lenders (HDFC, ICICI) have empanelled GMADA IT City. Requiring a bank legal clearance report acts as an independent title safety check.",
+          "On-Ground Physical Demarcation: Visit the plot with an approved civil surveyor. Verify GMADA boundary pillars, check road elevation against stormwater drains, and ensure the plot is not obstructed by low-lying water channels or high-tension power line buffer corridors.",
+        ],
+        links: [
+          {
+            label: "Detailed Property Document Verification Guide",
+            href: "/blog/verify-property-documents-mohali",
+            variant: "guide",
+          },
+          {
+            label: "Plot Buyer Shortlisting & Visit Checklist",
+            href: "/blog/buying-plot-mohali-shortlisting-checks",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading: "How Vedang Properties assists IT City buyers and investors",
+        paragraphs: [
+          "Located at #171 MCC-2 in GMADA Aerocity — directly on the Airport Road corridor and just 3 minutes from IT City Sectors 82-A and 83-A — Vedang Properties operates as an on-ground real estate advisory firm rather than an open-market broker.",
+          "Our advisory team performs physical plot demarcation checks, scrutinizes GMADA PUDA file records, facilitates direct seller negotiations with zero artificial markups, and coordinates seamless registration at the SAS Nagar Sub-Registrar office.",
+        ],
+        googleProfileCard: {
+          businessName: "Vedang Properties",
+          ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
+          address:
+            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+          profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          directionsUrl:
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          badge: "Verified Aerocity & IT City Real Estate Hub",
+        },
+        links: [
+          {
+            label: "Schedule a Ground Consultation with Vedang Properties",
+            href: "/contact",
+            variant: "primary",
+          },
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "GMADA Official Portal & Master Layout Disclosures",
+        href: "https://gmada.gov.in/en",
+      },
+      {
+        label: "Punjab Urban Planning and Development Authority (PUDA)",
+        href: "https://puda.gov.in/",
+      },
+      {
+        label: "District Administration SAS Nagar (Collector Rate Schedules)",
+        href: "https://sasnagar.punjab.gov.in/",
+      },
+      {
+        label: "Real Estate Regulatory Authority (RERA Punjab)",
+        href: "https://rera.punjab.gov.in/",
+      },
+    ],
+    map: {
+      title: "GMADA IT City Mohali (Sectors 82-A, 83-A & 101-A)",
+      query: "GMADA IT City Sector 82A 83A Mohali Punjab",
+      href: "https://www.google.com/maps/search/?api=1&query=GMADA+IT+City+Mohali",
+    },
+    faqs: [
+      {
+        question: "What are the current residential plot rates in GMADA IT City Mohali in 2027?",
+        answer:
+          "In late 2026 / 2027, residential plots in Sector 83-A IT City trade between ₹65,000 and ₹90,000 per sq yd on clear GMADA resale channels. A 100 sq yd plot (4 Marla) ranges from ₹65 Lakh to ₹85 Lakh, a 200 sq yd plot (8 Marla) trades at ₹1.35 Crore to ₹1.75 Crore, a 256 sq yd plot (10 Marla) trades at ₹1.70 Crore to ₹2.25 Crore, and a 500 sq yd plot (1 Kanal) ranges from ₹3.40 Crore to ₹4.50 Crore. Corner and park-facing plots command a 10% to 15% location premium.",
+      },
+      {
+        question: "What is the official Collector Rate for GMADA IT City Sector 83-A?",
+        answer:
+          "The SAS Nagar District Collector Rate for Sector 83-A residential plots is currently notified at approximately ₹24,000 to ₹28,000 per sq yd. Open market transactions trade higher at ₹65,000 to ₹90,000 per sq yd, reflecting the high capital absorption driven by operational IT parks and universities.",
+      },
+      {
+        question: "Which companies and universities are operational in IT City Sector 82-A?",
+        answer:
+          "Sector 82-A hosts the operational 50-acre Infosys development campus, Plaksha University (50 acres), Amity University Punjab (40 acres), HDFC Bank Northern IT Processing Centre, STPI Neuron Centre of Excellence for Artificial Intelligence, and biotechnology incubation facilities under the Punjab Agri-Food Biotechnology Cluster.",
+      },
+      {
+        question: "What are the permissible building height and floor regulations in GMADA IT City?",
+        answer:
+          "GMADA permits construction up to a maximum height of 45 feet (permitting Stilt + 3 Floors or Stilt + 4 Floors), with ground coverage ranging from 50% for 1 Kanal plots up to 65%–70% for smaller plots. Clear stilt height must be at least 8 feet 6 inches, and rooftop rainwater harvesting systems are mandatory before GMADA issues an Occupancy Certificate (OC).",
+      },
+      {
+        question: "What are GMADA Non-Construction Fees (NCF) in IT City?",
+        answer:
+          "GMADA grants an initial 3-year construction holiday from the date of physical possession offer. If a residential plot remains unbuilt beyond this period, GMADA levies an annual Non-Construction Fee (extension penalty) starting at ~2% of allotment value and increasing progressively up to 3.5%–5%. Buyers must verify that all past NCF liabilities have been cleared by the seller before signing the deed.",
+      },
+      {
+        question: "What is the difference between GMADA IT City and GMADA Aerocity?",
+        answer:
+          "Aerocity was launched earlier in 2011 and has achieved over 50% residential occupancy with mature neighborhood markets. IT City was launched in 2014–2016 as a specialized knowledge-economic hub featuring major tech campuses alongside residential sectors. While Aerocity offers immediate move-in readiness, IT City provides higher long-term capital appreciation driven by tech corporate employment.",
+      },
+      {
+        question: "Can Non-Resident Indians (NRIs) purchase plots in GMADA IT City?",
+        answer:
+          "Yes. NRIs and OCIs can legally purchase freehold residential plots in GMADA IT City under standard Reserve Bank of India (RBI) FEMA guidelines using NRE or NRO banking channels, with full rental repatriation rights subject to standard TDS deductions.",
+      },
+      {
+        question: "How far is GMADA IT City from Chandigarh International Airport?",
+        answer:
+          "GMADA IT City is located directly on the 200-foot Airport Road (PR-7), placing it roughly 5 to 8 minutes (approx. 4 to 6 km) from the passenger terminal of Shaheed Bhagat Singh International Airport (IXC) without encountering city traffic lights.",
+      },
+    ],
+  },
+  {
+    slug: "gmada-aerotropolis-mohali-pockets-a-d-land-pooling-investment-guide",
+    category: "Buyer Guide",
+    title:
+      "GMADA Aerotropolis Mohali: Pockets A to D, Land Pooling LOI & Ground-Floor Investment Guide (2027)",
+    metaTitle:
+      "GMADA Aerotropolis Mohali: Pockets A-D & Land Pooling Guide",
+    metaDescription:
+      "Detailed 2027 investor analysis of GMADA Aerotropolis Mohali (5,500 acres): Pockets A to D layout, land pooling LOI mechanics, price trends & due diligence.",
+    faqHeading:
+      "Frequently asked questions: GMADA Aerotropolis Mohali land pooling, pockets & allotment (2027)",
+    excerpt:
+      "Comprehensive 2027 investor roadmap for GMADA Aerotropolis Mohali across 5,500 acres: Pockets A to D layout, 14 revenue villages, land pooling LOI mechanics, pricing trends, and due diligence.",
+    date: "11 Nov 2026",
+    readTime: "15 min read",
+    image: "/images/gmada-aerotropolis-master-plan-preview.jpg",
+    imageAlt:
+      "GMADA Aerotropolis SAS Nagar regional master plan showing Pockets A, B, C, D expansion southward from Aerocity",
+    tags: [
+      "GMADA Aerotropolis",
+      "Aerotropolis Mohali",
+      "Land Pooling Mohali",
+      "GMADA LOI",
+      "Pockets A B C D Mohali",
+      "Airport Road Mohali",
+      "Aerocity Expansion",
+      "Mohali Investment 2027",
+    ],
+    sections: [
+      {
+        heading: "Executive summary: Quick-answer investor snapshot for GMADA Aerotropolis (2027)",
+        paragraphs: [
+          "GMADA Aerotropolis is a landmark 5,487-acre (approx. 22 sq km) planned mega-township developed by the Greater Mohali Area Development Authority (GMADA) as the direct southern expansion of GMADA Aerocity and IT City. Stretching across 14 revenue villages in SAS Nagar and Derabassi tehsils, Aerotropolis is the single largest planned urban project in Punjab's modern history, flanked by the 200-foot Airport Road (PR-7), National Highway 205A, and the upcoming Southern Ring Road expressway.",
+          "Executed under the Punjab Land Pooling Policy and statutory acquisition notifications under the RFCTLARR Act 2013, Aerotropolis offers institutional investors, family offices, and individual wealth builders the same ground-floor entry pricing that Aerocity offered in 2011 and IT City offered in 2016 — with long-term capital compounding potential as trunk roads, electrical sub-stations, and civic master grids take physical shape.",
+        ],
+        bullets: [
+          "Total Master Township Footprint: 5,487 acres across 14 revenue villages (Bakarpur, Rurka, Chhat, Kishanpura, Matran, Patton, Bari, Kurari, Saini Majra, Chaumajra, Naraingarh, etc.).",
+          "Development Segregation: Four functional master pockets — Pocket A (adjacent to Aerocity Blocks I & J), Pocket B (PR-7 & NH-205A commercial spine), Pocket C (Rurka residential & green lung), and Pocket D (southern mixed-use and logistics corridor).",
+          "Land Pooling Entitlement (Per Acre): 1,000 sq yd of developed residential plot plus 100 to 200 sq yd of developed commercial plot (or commercial SCO/booth share).",
+          "2026–2027 LOI Trading Range: Full 1-acre LOI packages trade between ₹2.75 Crore and ₹3.85 Crore depending on the specific village pool; fractional residential shares (1,000 sq yd LOI) trade at ₹1.85 Crore to ₹2.60 Crore.",
+          "Khasra Location Premium: LOIs from villages Bakarpur and Rurka command higher market valuations due to immediate physical proximity to the operational Aerocity road network.",
+          "Projected Post-Demarcation Valuation: ₹6.50 Crore to ₹8.50 Crore per acre equivalent once computerized plot draws and physical on-ground demarcation take place.",
+          "Recommended Investment Horizon: 3 to 6 years for patient capital seeking 2x to 3x land appreciation.",
+        ],
+        links: [
+          {
+            label: "Explore Airport Road Mohali Corridor",
+            href: "/areas/airport-road-mohali",
+            variant: "area",
+          },
+          {
+            label: "Review GMADA Aerocity Investment Guide",
+            href: "/blog/is-aerocity-mohali-good-investment-2027-guide",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading: "Pockets A, B, C, and D: Granular zoning, road widths & village boundaries",
+        paragraphs: [
+          "To ensure orderly execution, GMADA segmented the massive 5,500-acre development into four synchronized development pockets, each tailored with distinct infrastructure priorities:",
+        ],
+        bullets: [
+          "Pocket A (approx. 1,650 acres): Immediately abuts the southern boundary of GMADA Aerocity Blocks I & J and village Bakarpur. Pocket A is universally regarded as the flagship entry pocket due to immediate vehicular access from the existing 200-foot Airport Road and seamless integration into Aerocity's operational water and sewerage grids. High residential priority in upcoming computerized plot draws.",
+          "Pocket B (approx. 1,400 acres): Stretches along the NH-205A and the PR-7 southern extension toward village Chhat. Designed as the primary commercial and economic corridor of Aerotropolis, featuring 100-foot commercial frontages, corporate logistics hubs, multi-storey business parks, and institutional allotments.",
+          "Pocket C (approx. 1,300 acres): Positioned across village Rurka and Kishanpura, planned as an expansive residential sanctuary. Incorporates large sector green belts, community sports complexes, dedicated educational campuses, and wide 80-foot dividing sector boulevards with 40-foot internal residential lanes.",
+          "Pocket D (approx. 1,150 acres): The southern-most expansion zone connecting directly toward the Banur-Tepla highway junction. Earmarked for integrated mixed-use townships, clean warehousing parks, regional transport interchanges, and future light rail transit (LRT) right-of-way reservations.",
+        ],
+      },
+      {
+        heading: "The 14 revenue villages: Why Bakarpur & Rurka LOIs command premium valuations",
+        paragraphs: [
+          "Land Pooling LOIs in Aerotropolis are tied to specific revenue villages where the contributing land parcels were originally notified and acquired. Understanding village geography is crucial for secondary market pricing:",
+        ],
+        bullets: [
+          "Tier-1 Premium Pool (Village Bakarpur & Rurka): These villages directly touch the southern boundary of operational Aerocity (Blocks H, I, J). Because trunk sewerage, stormwater drainage, and 200-foot road extensions commence from here, allottees in Bakarpur and Rurka pools will receive the earliest computerized plot allotments and physical possession, commanding an 8% to 12% price premium.",
+          "Tier-2 Growth Pool (Village Chhat, Kishanpura, Matran & Patton): Form the core central residential and institutional sectors. Chhat borders the permanent green belt near the Chhatbir sanctuary, offering high scenic living potential.",
+          "Tier-3 Long-Horizon Pool (Village Bari, Kurari, Saini Majra, Chaumajra & Naraingarh): Located in the southern and western periphery toward Banur. Excellent for long-term multi-acre portfolio accumulation at lower baseline entry costs.",
+        ],
+      },
+      {
+        heading: "Official GMADA regional master plan map (PDF Download & Vector Analysis)",
+        paragraphs: [
+          "Evaluating Aerotropolis requires analyzing the broader SAS Nagar Regional Master Plan. This official town planning document reveals the regional arterial road grid, expressways, green buffer zones, and railway corridors connecting Aerotropolis to Chandigarh, Mohali, Panchkula, and Delhi.",
+        ],
+        image: "/images/gmada-aerotropolis-master-plan-preview.jpg",
+        imageAlt:
+          "Official GMADA SAS Nagar regional master plan highlighting Aerotropolis and the southern road corridors",
+        imageCaption:
+          "GMADA SAS Nagar Master Plan document showing the 5,500-acre Aerotropolis development zone and arterial road networks.",
+        downloadCard: {
+          title: "Download GMADA SAS Nagar Regional Master Plan (PDF)",
+          description:
+            "Official master plan document covering the 5,500-acre Aerotropolis expansion zone, sector zoning, PR-7, PR-9, and national highway linkages.",
+          buttonText: "Download Regional Master Plan PDF (1.5 MB)",
+          fileUrl: "/downloads/gmada-aerotropolis-sas-nagar-master-plan.pdf",
+          fileName: "gmada-aerotropolis-sas-nagar-master-plan.pdf",
+          fileSize: "1.5 MB PDF",
+          badge: "Official Regional Master Plan",
+        },
+      },
+      {
+        heading: "The Punjab Land Pooling Policy & entitlement option formula",
+        paragraphs: [
+          "Unlike outdated compulsory cash compensation models, GMADA acquired the Aerotropolis land bank using Punjab's acclaimed Land Pooling Scheme, making landowners partners in urban development:",
+        ],
+        bullets: [
+          "The Residential Entitlement Choice: For every 1 gross acre contributed, the allottee is entitled to 1,000 sq yd of developed residential plot. Landowners select between Option 1 (two 500 sq yd / 1 Kanal plots) or Option 2 (four 250 sq yd / 10 Marla plots) at the time of computerized draw registration.",
+          "The Commercial Entitlement Options: Alongside the residential share, each acre yields commercial entitlements: Option A (one 100 to 121 sq yd SCO plot share), Option B (one 24.2 sq yd Double-Storey Booth - DSB), or Option C (two 12.1 sq yd Single-Storey Booths - SSBs). Booth shares are exceptionally popular among retail investors seeking low entry tickets under ₹1.2 Crore.",
+          "What is an LOI (Letter of Intent)? An LOI is the official, serialized legal entitlement certificate issued by the Estate Officer, GMADA, to the land contributor. It confirms the owner's legal right to receive developed plots through a computerized draw of lots once sector layouts are demarcated.",
+          "Tax Advantages: Under Punjab urban development notifications, initial transfers of Land Pooling LOIs enjoy specific capital gains tax exemptions, making them attractive for reinvestment under Sections 54B and 54EC of the Income Tax Act.",
+        ],
+      },
+      {
+        heading: "Step-by-step GMADA single-window LOI transfer protocol",
+        paragraphs: [
+          "Purchasing an Aerotropolis LOI requires executing a formal transfer through GMADA's single-window system at PUDA Bhawan, Sector 62, Mohali:",
+        ],
+        bullets: [
+          "Step 1: Scrutiny of Original LOI: Verify the original serialized physical document, embossed watermark, security barcode, and official signature of the Estate Officer, GMADA.",
+          "Step 2: Revenue Record Clearance: Check the Jamabandi (land title register) and Inteqal (mutation) records on the Punjab Land Records Society (PLRS) portal to ensure the contributing parcel had zero court stays, bank mortgages, or pending family partition suits.",
+          "Step 3: Transfer Application & Affidavits: Submission of Form-T transfer request accompanied by buyer and seller KYC, registered indemnity bonds, and non-litigation self-declarations.",
+          "Step 4: Government Fee Payment: Payment of GMADA's official transfer fee (typically ₹10,000 to ₹25,000 per LOI depending on size) plus administrative cess via official treasury challan.",
+          "Step 5: Endorsed Re-Allotment: GMADA conducts internal legal verification and issues the re-allotted LOI endorsed in the buyer's name within 15 to 21 working days.",
+        ],
+      },
+      {
+        heading: "2026–2027 Granular LOI pricing matrix & historical appreciation benchmarks",
+        paragraphs: [
+          "Trading prices for Aerotropolis land pooling shares reflect the phased progression of government acquisition, awards, and on-ground trunk infrastructure development:",
+        ],
+        bullets: [
+          "Full 1-Acre Land Pooling Package (1,000 sq yd Residential + Commercial Share): ₹2.75 Crore to ₹3.85 Crore. Packages in village Bakarpur and Rurka command higher valuations due to proximity to the operational Aerocity corridor.",
+          "Independent Residential Share (1,000 sq yd LOI): ₹1.85 Crore to ₹2.60 Crore (equating to roughly ₹18,500 to ₹26,000 per sq yd of future developed residential land).",
+          "Commercial Share (100–200 sq yd LOI): Highly liquid and sought-after by retail investors, trading at ₹95 Lakh to ₹1.65 Crore due to anticipated high rental yields on Airport Road frontage.",
+          "Historical Appreciation Benchmark: In 2011, GMADA Aerocity land pooling LOIs were traded at approximately ₹60 Lakh per acre package; today, that developed land footprint commands upwards of ₹7.5 Crore to ₹9.0 Crore. Aerotropolis offers the same compounding trajectory for investors entering before physical plot demarcation.",
+        ],
+      },
+      {
+        heading: "Regional transit corridors & the proposed PR-7 Metro reservation",
+        paragraphs: [
+          "Aerotropolis is engineered as a future-proof transit node within the greater tricity development framework:",
+        ],
+        bullets: [
+          "PR-7 Central Reservation for Mass Rapid Transit (MRTS): The 200-foot Airport Road incorporates a dedicated central median reservation specifically designated for future Light Rail Transit (LRT) or Metro extensions connecting Chandigarh Railway Station, the International Airport, and Aerotropolis Pockets A & B.",
+          "Southern Ring Road Expressway: Connects Aerotropolis directly to NH-152 (Ambala/Delhi Highway) and NH-7 (Patiala Highway), allowing southbound vehicular traffic to bypass Zirakpur's notorious traffic choke points completely.",
+        ],
+      },
+      {
+        heading: "Development timelines vs. realistic holding horizon",
+        paragraphs: [
+          "While ground-floor entry provides the highest potential multiplier, investors must align their capital with realistic infrastructure gestation cycles:",
+        ],
+        bullets: [
+          "Phase 1 (Statutory Acquisition & Section 11/19 Awards): Substantially completed across core pockets; physical possession of land contributed to GMADA.",
+          "Phase 2 (Trunk Road Grids & Civic Infrastructure): Ongoing construction of 100ft and 200ft sector dividing roads, electrical grid stations, master storm-water drainage, and boundary pillar demarcations (2026–2028).",
+          "Phase 3 (Computerized Draw of Lots & Plot Demarcation): Allotment of specific plot numbers to LOI holders and issuance of physical allotment letters (projected in phased batches between 2027 and 2029).",
+          "Recommended Investment Horizon: 3 to 6 years. Aerotropolis is best suited for long-term wealth creators, NRI family portfolios, and patient capital seeking 2x to 3x land appreciation rather than buyers seeking immediate move-in within 12 months.",
+        ],
+      },
+      {
+        heading: "Critical buyer due diligence: Sovereign security vs. unapproved private traps",
+        paragraphs: [
+          "Because Aerotropolis is a marquee development, speculative unapproved colonizers frequently advertise private agricultural land 'adjacent to Aerotropolis'. Protect your capital with these rigorous checks:",
+        ],
+        bullets: [
+          "Sovereign Security of Issued LOIs: Only investments backed by official, serialized GMADA Land Pooling LOIs enjoy sovereign Punjab Government development backing with legally guaranteed plotted possession.",
+          "Beware of Private Colony Pre-Launches: Private colonizers frequently market unapproved colonies or unauthorized farmhouses using the name 'Aerotropolis'. These illegal subdivisions lack PUDA/GMADA approvals, trunk sewerage, and legal electricity sanctions, carrying severe demolition risk.",
+          "Verify Original LOI at GMADA Bhawan: Never transact on photocopies or notarized affidavits. Verify the original LOI serial number, barcoded security seal, and allottee KYC at GMADA's Estate Office, PUDA Bhawan, Sector 62, Mohali.",
+        ],
+        links: [
+          {
+            label: "Read Complete Mohali Document Verification Guide",
+            href: "/blog/verify-property-documents-mohali",
+            variant: "guide",
+          },
+          {
+            label: "Check Plot Shortlisting Due Diligence",
+            href: "/blog/buying-plot-mohali-shortlisting-checks",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading: "Aerotropolis vs. Aerocity vs. IT City: Strategic portfolio comparison",
+        paragraphs: [
+          "Understanding how Aerotropolis compares to its sister GMADA developments helps buyers allocate capital strategically:",
+        ],
+        bullets: [
+          "GMADA Aerocity (Immediate End-Use & Cash Flow): Fully developed, 50%+ residential habitation, mature local markets (MCC-1 & MCC-2), and ready registry. Ideal for buyers building a home immediately or seeking ready rental income.",
+          "GMADA IT City (Corporate Growth & Rental Yields): Active construction acceleration, massive tech anchors (Infosys, Plaksha, Amity, HDFC), and strong corporate white-collar demand. Ideal for 1-to-3-year investors.",
+          "GMADA Aerotropolis (Maximum Capital Multiplier): Ground-floor pricing, 5,500-acre scale, and early-stage land-pooling entry. Ideal for patient investors seeking maximum 3-to-6-year wealth compounding.",
+        ],
+        links: [
+          {
+            label: "Read GMADA IT City 2027 Investment Guide",
+            href: "/blog/gmada-it-city-mohali-plot-rates-commercial-investment-guide",
+            variant: "guide",
+          },
+          {
+            label: "Read GMADA Aerocity 2027 Investment Guide",
+            href: "/blog/is-aerocity-mohali-good-investment-2027-guide",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading: "How Vedang Properties guides Aerotropolis investors",
+        paragraphs: [
+          "Based at #171 MCC-2 in GMADA Aerocity — just minutes from Pocket A and the Aerotropolis expansion zone — Vedang Properties provides specialized land-pooling advisory.",
+          "We assist clients with direct, verified farmer-to-buyer LOI acquisitions, revenue record scrutiny at the Tehsil office, GMADA file verification at PUDA Bhawan, and transparent single-window transfer completions.",
+        ],
+        googleProfileCard: {
+          businessName: "Vedang Properties",
+          ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
+          address:
+            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+          profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          directionsUrl:
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          badge: "Verified Aerocity & Aerotropolis Real Estate Hub",
+        },
+        links: [
+          {
+            label: "Consult Our Land Investment Desk",
+            href: "/contact",
+            variant: "primary",
+          },
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "GMADA Official Portal & Land Pooling Guidelines",
+        href: "https://gmada.gov.in/en",
+      },
+      {
+        label: "Punjab Housing and Urban Development Department (PUDA)",
+        href: "https://puda.gov.in/",
+      },
+      {
+        label: "Punjab Land Records Society (PLRS - Jamabandi Portal)",
+        href: "https://plrs.org.in/",
+      },
+      {
+        label: "District Administration SAS Nagar (Master Plan 2031)",
+        href: "https://sasnagar.punjab.gov.in/",
+      },
+    ],
+    map: {
+      title: "GMADA Aerotropolis Mohali (Pockets A, B, C, D)",
+      query: "Aerotropolis Mohali Punjab",
+      href: "https://www.google.com/maps/search/?api=1&query=Aerotropolis+Mohali+Punjab",
+    },
+    faqs: [
+      {
+        question: "What is GMADA Aerotropolis Mohali?",
+        answer:
+          "GMADA Aerotropolis is a 5,487-acre planned mega-township developed by the Greater Mohali Area Development Authority directly south of Aerocity and IT City along the Airport Expressway (PR-7) and NH-205A. It spans 14 revenue villages and is divided into Pockets A, B, C, and D.",
+      },
+      {
+        question: "Which revenue villages are included in GMADA Aerotropolis?",
+        answer:
+          "Aerotropolis spans 14 notified revenue villages including Bakarpur, Rurka, Chhat, Kishanpura, Matran, Patton, Bari, Kurari, Saini Majra, Chaumajra, and Naraingarh. Villages Bakarpur and Rurka directly border Aerocity and command premium LOI valuations.",
+      },
+      {
+        question: "What is a Land Pooling Letter of Intent (LOI) in Aerotropolis?",
+        answer:
+          "An LOI is an official entitlement certificate issued by GMADA to landowners who contributed agricultural land under the Land Pooling policy. It guarantees the holder developed residential (typically 1,000 sq yd per acre) and commercial plots (100–200 sq yd per acre) once sector layouts and computerized draws are finalized.",
+      },
+      {
+        question: "Can an Aerotropolis LOI be legally transferred to a buyer?",
+        answer:
+          "Yes. GMADA permits official legal transfer of Land Pooling LOIs through its single-window system at PUDA Bhawan, Sector 62, Mohali, upon payment of the prescribed government transfer fee (approx. ₹10,000–₹25,000) and submission of verified buyer and seller KYC documents.",
+      },
+      {
+        question: "What is the current price to invest in GMADA Aerotropolis in 2027?",
+        answer:
+          "Investors can enter by purchasing an entire 1-acre LOI package (1,000 sq yd residential plus commercial entitlement) for approximately ₹2.75 Crore to ₹3.85 Crore, or by acquiring fractional residential LOIs starting around ₹1.85 Crore to ₹2.60 Crore, depending on the pocket and village pool.",
+      },
+      {
+        question: "What is the expected timeline for physical plot possession in Aerotropolis?",
+        answer:
+          "Trunk road networks, drainage lines, and boundary demarcation are currently under execution. Computerized draws of lots for physical plot numbers and on-ground possession are expected to roll out in phases between 2027 and 2029.",
+      },
+      {
+        question: "How does Aerotropolis compare to Aerocity for investment?",
+        answer:
+          "Aerocity is a mature, fully developed township with ready homes, active commercial centers, and immediate possession. Aerotropolis is an early-stage megaproject offering lower entry valuations and higher 3-to-6-year capital compounding potential for patient investors.",
+      },
+      {
+        question: "Are private builder colonies inside Aerotropolis approved by GMADA?",
+        answer:
+          "Buyers should avoid unapproved private builder colonies or unauthorized farmhouse projects claiming to be inside Aerotropolis. Only sectors and land pools officially notified and acquired under GMADA's Land Pooling scheme carry sovereign government development backing.",
+      },
+    ],
+  },
+  {
+    slug: "builder-floors-vs-luxury-apartments-mohali-comparison-guide",
+    category: "Buyer Guide",
+    title:
+      "Independent Builder Floors vs. High-Rise Luxury Apartments in Mohali: Which Should You Buy in 2027?",
+    metaTitle: "Builder Floors vs Luxury Apartments Mohali: 2027 Guide",
+    metaDescription:
+      "Compare independent builder floors vs luxury high-rise apartments in Mohali: land ownership (UDS), maintenance costs, amenities, rental yield & resale liquidity.",
+    faqHeading:
+      "Frequently asked questions: Builder floors vs luxury apartments in Mohali (2027)",
+    excerpt:
+      "Detailed 2027 comparison between independent builder floors and luxury high-rise apartments in Mohali: land ownership (UDS), monthly maintenance, rental yields, amenities, and capital growth.",
+    date: "10 Nov 2026",
+    readTime: "14 min read",
+    image: "/images/builder-floors-vs-luxury-apartments-hero.jpg",
+    imageAlt:
+      "Architectural comparison between modern independent builder floors and luxury high-rise condominium towers in Mohali",
+    tags: [
+      "Builder Floors Mohali",
+      "Luxury Apartments Mohali",
+      "Mohali Flats",
+      "Aerocity Builder Floors",
+      "Marbella Grand",
+      "Homeland Heights",
+      "Falcon View",
+      "Mohali Real Estate 2027",
+    ],
+    sections: [
+      {
+        heading: "Executive summary: Quick-answer comparison matrix for Mohali homebuyers (2027)",
+        paragraphs: [
+          "Mohali's residential landscape along the 200-foot Airport Road (PR-7), Sectors 66–88, GMADA Aerocity, and IT City presents buyers with two fundamentally contrasting housing paradigms: low-density independent builder floors (typically Stilt + 3 or Stilt + 4 on GMADA freehold plots) versus luxury high-rise gated societies (such as Marbella Grand, Homeland Heights, Falcon View, Hero Homes, and Beverly Golf Avenue).",
+          "Deciding between an independent floor and a high-rise flat in 2026–2027 is not merely an aesthetic choice — it impacts land equity, monthly recurring maintenance liabilities, privacy, tenant profiles, and long-term capital compounding over a 10-to-20 year horizon.",
+        ],
+        bullets: [
+          "Land Ownership Equity: Builder floors grant a registered Undivided Share (UDS) of freehold land (25% to 33.3% per floor). High-rises offer fractional land ownership distributed across 500 to 1,500 apartment owners.",
+          "Super Built-Up Area Loading: Builder floors have zero or minimal common area loading (you get true carpet and balcony area). Luxury high-rises carry 22% to 28% super area loading for lobbies, lifts, and clubhouses.",
+          "Monthly Maintenance Carrying Cost: Builder floors require ₹500 to ₹1,500/month for common lighting and sweeper. Luxury high-rises charge ₹3.50 to ₹5.50/sq ft/month (₹10,500 to ₹16,500/month for a 3,000 sq ft flat).",
+          "Rental Yields: Builder floors deliver 3.5% to 4.5% gross yield with low maintenance leakage. High-rises command 2.8% to 3.4% gross yield due to higher capital ticket sizes and heavy CAM deductions.",
+          "Power Infrastructure: Builder floors allow independent rooftop solar net-metering (saving ₹3,000–₹6,000/mo). High-rises charge ₹18 to ₹24 per unit for diesel generator (DG) power backup during outages.",
+          "Typical Price Brackets: 3BHK builder floors in Aerocity/IT City trade at ₹1.05 Cr to ₹1.50 Cr. 3BHK/4BHK luxury high-rises on Airport Road trade at ₹2.25 Cr to ₹5.50 Cr.",
+          "Key Amenities: High-rises feature resort-style clubhouses, Olympic pools, multi-tier security, and power backup. Builder floors offer private stilt parking bays, dedicated terrace rights, and no common elevator dependencies.",
+        ],
+        links: [
+          {
+            label: "Read Luxury Apartments Guide on Airport Road Mohali",
+            href: "/blog/luxury-apartments-airport-road-mohali-marbella-homeland-falcon-hero-homes",
+            variant: "guide",
+          },
+          {
+            label: "View 3BHK Luxury Flat in Green Lotus Utsav",
+            href: "/listings/green-lotus-utsav-2100-sqft-3bhk",
+            variant: "primary",
+          },
+        ],
+      },
+      {
+        heading: "Land ownership: Undivided Share of Land (UDS) vs. Super Area Loading",
+        paragraphs: [
+          "The legal foundation of your home determines how your wealth appreciates over decades:",
+        ],
+        bullets: [
+          "Builder Floors (Tangible Freehold Land Equity): Constructed on GMADA-allotted residential plots (typically 200, 256, 300, or 500 sq yd). Under Punjab Government notifications permitting floor-wise registry, every floor owner receives a legally registered Undivided Share (UDS) of the underlying freehold land (e.g., exactly 25.0% land share in a Stilt + 4 building, or 33.33% in a Stilt + 3 building) along with joint undivided rights in the foundation and stilt area. When raw land prices in Aerocity or IT City rise from ₹70,000 to ₹1,00,000 per sq yd, your floor's valuation rises directly in lockstep.",
+          "High-Rise Luxury Societies (High Super Area Loading): In a high-rise condominium comprising 500 to 1,500 apartments across 15 to 30 floors, each individual apartment owner's land share is negligible (often less than 5% of the apartment's purchase price). Furthermore, high-rise developments carry a 'super built-up area loading' of 22% to 28% for common lobbies, corridors, elevator shafts, and clubhouses. For example, in an advertised 3,000 sq ft luxury flat, the actual usable RERA carpet area is typically between 2,160 and 2,340 sq ft.",
+        ],
+      },
+      {
+        heading: "Terrace rights & stilt parking bay allocation legalities",
+        paragraphs: [
+          "Two common areas of friction in builder floor living are terrace rights and car parking allocations. Understanding the legal documentation prevents future neighbor disputes:",
+        ],
+        bullets: [
+          "Terrace Rights Wording in Sale Deeds: When the top floor is purchased with 'roof rights', the Conveyance Deed must explicitly state: 'Exclusive terrace usage rights are vested in the top floor owner, subject to irrevocable common easement rights for remaining floor owners to inspect and maintain overhead water storage tanks, solar panels, and communication antennas.'",
+          "Stilt Parking Bay Demarcation: Modern builder floors in GMADA sectors feature stilt ground parking with 4 to 6 marked bays. The sale deed must legally link specific painted bay numbers (e.g., Bay-1 for Ground Floor, Bay-2 for 1st Floor, Bay-3 & Bay-4 for upper floors) to prevent parking encroachment.",
+        ],
+      },
+      {
+        heading: "Recurring maintenance economics: Monthly CAM vs. Financial Independence",
+        paragraphs: [
+          "Ongoing carrying costs represent one of the biggest hidden financial divergences between both housing formats:",
+        ],
+        bullets: [
+          "Builder Floor Carrying Costs: Remarkably low. Maintenance is mutually coordinated among the 3 or 4 floor owners for stairwell lighting and exterior cleaning — typically ₹500 to ₹1,500 per month. Floor owners maintain their own independent water storage tanks, booster pumps, and independent PSPCL electricity meters with zero mandatory clubhouse charges.",
+          "High-Rise Common Area Maintenance (CAM): High-rise gated societies levy mandatory monthly CAM charges ranging from ₹3.50 to ₹5.50 per sq ft. For a 3,000 sq ft luxury 4BHK apartment in Marbella Grand or Homeland Heights, monthly CAM equals ₹10,500 to ₹16,500 per month (amounting to ₹1.25 Lakh to ₹2.0 Lakh annually). These fees are legally mandatory and payable every month regardless of whether the apartment is occupied, vacant, or rented out.",
+        ],
+      },
+      {
+        heading: "Power economics: Independent rooftop solar vs. diesel generator (DG) tariffs",
+        paragraphs: [
+          "Energy independence is an increasingly critical factor for tricity homeowners evaluating long-term operational costs:",
+        ],
+        bullets: [
+          "Builder Floors (Rooftop Solar Advantage): Floor owners (particularly top floor or joint allottees) can install independent 3 kW to 5 kW rooftop solar photovoltaic net-metering systems connected to PSPCL. Solar generation routinely slashes monthly electricity bills from ₹6,000 down to near-zero during sunny summer months.",
+          "High-Rises (Dual-Metered DG Running Costs): Luxury societies provide 100% power backup, but run on industrial diesel generators during grid outages. DG electricity is metered separately and billed at commercial diesel rates of ₹18 to ₹24 per unit (compared to standard domestic grid rates of ₹5 to ₹8 per unit), adding significant running costs during peak summer load shedding.",
+        ],
+      },
+      {
+        heading: "Lifestyle, amenities & security comparison",
+        paragraphs: [
+          "Daily living experience differs sharply based on family demographics, children, and privacy preferences:",
+        ],
+        bullets: [
+          "Luxury High-Rises: Superior for families with school-going children and working couples who value community living. Offers multi-tier manned security checkpoints, RFID vehicle boom barriers, 24/7 CCTV surveillance, expansive clubhouses, Olympic-sized swimming pools, badminton/squash courts, banqueting facilities, and secure vehicle-free internal landscaped podiums.",
+          "Builder Floors: Unmatched for personal privacy, low density, and autonomy. There are no shared elevators with hundreds of residents. Stilt floor parking provides 1 to 2 dedicated, reserved covered parking slots directly under your home. Ground-floor floors feature private rear lawns, while top-floor units frequently come with exclusive rooftop terrace rights.",
+        ],
+      },
+      {
+        heading: "Rental yields & tenant demographics in Mohali",
+        paragraphs: [
+          "Cash-flow dynamics vary significantly depending on initial capital outlay and tenant profiles:",
+        ],
+        bullets: [
+          "Builder Floors (Gross Rental Yield: 3.5% to 4.5%): High tenant demand from IT professionals in IT City, airport staff, doctors, and senior citizens who prefer low-density living. A 3BHK builder floor in Aerocity or Sector 82 costing ₹1.15 Crore commands monthly rentals of ₹32,000 to ₹45,000 with near-zero vacancy and minimal maintenance deductions.",
+          "Luxury High-Rise Apartments (Gross Rental Yield: 2.8% to 3.4%): Tenants include MNC directors, corporate guest houses, and NRI families paying ₹65,000 to ₹1.5 Lakh/month. However, due to higher acquisition ticket prices (₹2.75 Crore to ₹5.50 Crore) and monthly CAM deductions, net cash-in-hand yield is lower.",
+        ],
+      },
+      {
+        heading: "15-Year asset compounding & redevelopment realities",
+        paragraphs: [
+          "Real estate wealth creation over a 15 to 30 year horizon depends heavily on the ratio of land value to building depreciation:",
+        ],
+        bullets: [
+          "Builder Floor Generational Value: Over 25 to 30 years, physical concrete structures depreciate, but the underlying freehold GMADA land plot multiplies in value. If 4 floor owners ever decide to redevelop or rebuild their building in the future, consensus is straightforward among just 4 families.",
+          "High-Rise Redevelopment Gridlock: In an aging 25-year-old condominium with 800+ apartment owners, structural repairs, facade repainting, and eventual redevelopment require unanimous or super-majority owner consent, leading to severe legislative and legal gridlocks commonly seen in older high-rise towers.",
+        ],
+      },
+      {
+        heading: "Crucial due diligence & structural quality checklist",
+        paragraphs: [
+          "Before signing an agreement for sale, perform these mandatory legal and technical verifications:",
+        ],
+        bullets: [
+          "For Builder Floors: Verify the GMADA DPC (Damp Proof Course) Certificate issued by the SDO/Estate Officer, building plan approval conforming to GMADA architectural controls (stilt height min 8ft 6in, overall height max 45ft), separate PSPCL electricity meters, independent water connections, and clear registered allocation of terrace rights and stilt parking bays in the sale deed.",
+          "Structural Quality Checks on Builder Floors: Inspect DPC bitumen waterproofing layer (prevents wall dampness/efflorescence), confirm red clay brick masonry versus cheap fly ash bricks, check PVC conduit brands (Finolex/Havells), and inspect elevator shaft pit waterproofing in the stilt floor.",
+          "For Luxury High-Rises: Verify Punjab RERA project registration (PBRERA), official Occupancy Certificate (OC) or Completion Certificate issued by GMADA/MC, Fire Safety NOC from Punjab Fire Services, Environmental Clearance (SEIAA Punjab), and verified RERA Carpet Area versus Super Area disclosure in the Agreement for Sale.",
+        ],
+        links: [
+          {
+            label: "Review Complete Mohali Verification Checklist",
+            href: "/blog/verify-property-documents-mohali",
+            variant: "guide",
+          },
+          {
+            label: "Buyer Site Visit Checklist for Mohali",
+            href: "/blog/mohali-buyer-site-visit-checklist",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading: "The 2027 verdict: Which housing option should you choose?",
+        paragraphs: [
+          "Choose an Independent Builder Floor if: You prioritize tangible freehold land equity, want low monthly holding costs (saving ₹1.5 Lakh+ annually in CAM), value private stilt parking without elevator waits, and seek maximum long-term capital compounding tied to rising GMADA land rates.",
+          "Choose a Luxury High-Rise Apartment if: You prioritize resort-grade amenities, active social communities for children and seniors, 24/7 multi-tier security, and are comfortable paying recurring monthly maintenance charges.",
+          "At Vedang Properties (#171 MCC-2, GMADA Aerocity), our advisory team conducts unbiased side-by-side site inspections for both formats, reviewing title deeds, maintenance audits, and actual carpet area ratios before you commit.",
+        ],
+        googleProfileCard: {
+          businessName: "Vedang Properties",
+          ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
+          address:
+            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+          profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          directionsUrl:
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          badge: "Verified Mohali Residential Advisory Hub",
+        },
+        links: [
+          {
+            label: "Schedule a Comparative Property Consultation",
+            href: "/contact",
+            variant: "primary",
+          },
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "Real Estate Regulatory Authority (RERA Punjab)",
+        href: "https://rera.punjab.gov.in/",
+      },
+      {
+        label: "GMADA Building Bye-Laws & Architectural Regulations",
+        href: "https://gmada.gov.in/en",
+      },
+      {
+        label: "Punjab State Power Corporation Limited (PSPCL)",
+        href: "https://pspcl.in/",
+      },
+      {
+        label: "District Administration SAS Nagar (Collector Rate Schedules)",
+        href: "https://sasnagar.punjab.gov.in/",
+      },
+    ],
+    map: {
+      title: "Mohali Airport Road Residential Corridors",
+      query: "Airport Road Mohali Punjab Residential",
+      href: "https://www.google.com/maps/search/?api=1&query=Airport+Road+Mohali+Punjab",
+    },
+    faqs: [
+      {
+        question: "Are independent builder floors legally approved by GMADA in Mohali?",
+        answer:
+          "Yes. GMADA permits independent floor-wise construction (Stilt + 3 or Stilt + 4 floors) on residential plots subject to approved architectural plans, building bye-law compliance, height restrictions (maximum 45 feet), and individual floor-wise registry with clear Undivided Share (UDS) of freehold land.",
+      },
+      {
+        question: "What is the typical price range for a 3BHK builder floor in Aerocity or IT City?",
+        answer:
+          "In late 2026 / 2027, high-quality 3BHK builder floors built on 200 to 256 sq yd plots in GMADA Aerocity and IT City typically range from ₹1.05 Crore to ₹1.50 Crore depending on the floor level (ground with private lawn, middle, or top floor with terrace rights), stilt parking, and interior finishes.",
+      },
+      {
+        question: "How much are monthly maintenance charges in luxury societies like Marbella Grand?",
+        answer:
+          "Luxury high-rise societies on Airport Road generally charge between ₹3.50 and ₹5.50 per sq ft per month for common area maintenance (CAM), security, clubhouse amenities, elevators, and 100% DG power backup. For a 3,000 sq ft flat, monthly maintenance amounts to approximately ₹10,500 to ₹16,500.",
+      },
+      {
+        question: "Do builder floors offer dedicated car parking in Mohali?",
+        answer:
+          "Yes. Modern builder floors in GMADA sectors are built on stilt parking designs, providing each floor owner with 1 to 2 covered, reserved car parking bays directly on the ground level, clearly demarcated by numbered bays in the registered sale deed.",
+      },
+      {
+        question: "Which option provides higher rental yields in Mohali?",
+        answer:
+          "Builder floors typically yield a higher gross rental return (3.5% to 4.5%) relative to their capital outlay and zero society maintenance burden. High-rise luxury flats command higher nominal rents but yield 2.8% to 3.4% gross due to higher purchase prices and monthly CAM deductions.",
+      },
+      {
+        question: "Can I install rooftop solar on an independent builder floor?",
+        answer:
+          "Yes. Independent builder floor owners can install private 3 kW to 5 kW rooftop solar net-metering systems connected to PSPCL, generating substantial monthly electricity savings that high-rise apartment owners cannot independently install.",
+      },
+      {
+        question: "Who owns the roof terrace rights in a builder floor?",
+        answer:
+          "Roof terrace rights depend on the registered sale deed. Commonly, the top floor owner purchases exclusive terrace usage rights, subject to an irrevocable common easement for remaining floor owners to access and service overhead water storage tanks and solar equipment.",
+      },
+      {
+        question: "What is the difference in land equity between builder floors and flats?",
+        answer:
+          "In a builder floor, you own a registered 25% to 33.3% undivided share of the underlying freehold GMADA land plot. In a high-rise society with 500 to 1,500 flats, your land equity is divided among hundreds of owners, making it a fractional asset.",
+      },
+    ],
+  },
+  {
+    slug: "commercial-property-airport-road-mohali-sco-plots-booths-guide",
+    category: "Buyer Guide",
+    title:
+      "Commercial Property on Airport Road Mohali (PR-7): SCO Plots, Booths & Retail Showrooms Investment Guide",
+    metaTitle: "Commercial Property Airport Road Mohali: SCOs & Retail Guide",
+    metaDescription:
+      "2027 investment guide to commercial SCO plots, double-storey booths & retail showrooms on Airport Road Mohali (PR-7): rental yields (6-8%), footfall & pricing.",
+    faqHeading:
+      "Frequently asked questions: Commercial property & SCO plots on Airport Road Mohali (2027)",
+    excerpt:
+      "Comprehensive 2027 investor roadmap for commercial real estate on Airport Road Mohali (PR-7): GMADA SCO plots, double-storey shop booths, rental yields (6-8%), LRD financing, and due diligence.",
+    date: "09 Nov 2026",
+    readTime: "14 min read",
+    image: "/images/gallery-commercial.jpg",
+    imageAlt:
+      "Modern commercial retail showroom and SCO facade on Airport Road PR-7 Mohali",
+    tags: [
+      "Commercial Property Mohali",
+      "Airport Road Mohali",
+      "PR-7 Mohali Commercial",
+      "GMADA SCO Plots",
+      "Mohali Booths",
+      "Pre-Leased Commercial",
+      "Mohali Retail Showrooms",
+      "Commercial Real Estate 2027",
+    ],
+    sections: [
+      {
+        heading: "Executive summary: Quick-answer commercial investor snapshot for Airport Road Mohali (2027)",
+        paragraphs: [
+          "The 200-foot Airport Road (PR-7 / PR-9) in Mohali has established itself as the undisputed commercial and retail spine of the Chandigarh Capital Region. Connecting Zirakpur (NH-44), GMADA Aerocity, IT City, and Kharar directly to Shaheed Bhagat Singh International Airport (IXC), this six-lane arterial expressway witnesses daily commuter traffic exceeding 75,000 vehicles, creating unparalleled brand visibility and sustained footfall.",
+          "Driven by high residential density across adjoining GMADA sectors and the expansion of corporate headquarters in IT City, commercial real estate on PR-7 consistently delivers gross annual rental yields between 6.0% and 8.5% — more than double the returns of residential property (2.5%–4.0%). This guide provides an objective, data-driven analysis of commercial asset classes, pricing, lease mechanics, and due diligence for 2026–2027.",
+        ],
+        bullets: [
+          "Average Daily Vehicular Traffic: 75,000+ vehicles connecting Chandigarh, Panchkula, Zirakpur, Patiala, and International Airport.",
+          "Prime Commercial Asset Types: GMADA-allotted SCO plots (100 to 150 sq yd), double-storey booths (DSBs, 20 to 45 sq yd), and high-street retail plazas.",
+          "Annual Rental Yields: 6.0% to 8.5% gross annual returns on ready, tenanted commercial properties.",
+          "Standard Commercial Lease Terms: 9-year long-term registered lease deed with a 3-year initial lock-in period and pre-agreed 15% rent escalation every 3 years.",
+          "Capital Pricing Spectrum: Raw GMADA SCO plots trade at ₹4.5 Cr to ₹7.5 Cr; ready built-up multi-storey SCO buildings range from ₹7.0 Cr to ₹14 Cr; commercial shop booths trade at ₹1.10 Cr to ₹2.60 Cr.",
+          "Financial Leverage (LRD): Pre-leased commercial units allow investors to secure Lease Rental Discounting (LRD) bank loans at competitive corporate interest rates (8.25% to 9.25%).",
+          "GST Nuance: Ready-to-move commercial properties holding an official GMADA Occupancy Certificate (OC) attract 0% GST (completely exempt).",
+        ],
+        links: [
+          {
+            label: "Explore Airport Road Commercial Corridor",
+            href: "/areas/airport-road-mohali",
+            variant: "area",
+          },
+          {
+            label: "View Commercial Lease in IT City Sector 83",
+            href: "/listings/it-city-sector-83-15000-sqft-commercial-lease",
+            variant: "primary",
+          },
+        ],
+      },
+      {
+        heading: "PR-7 micro-corridors: Sector 82, Sector 83, and Aerocity MCC-1 & MCC-2",
+        paragraphs: [
+          "The commercial character of Airport Road varies by micro-corridor, each catering to specific tenant profiles and customer catchments:",
+        ],
+        bullets: [
+          "MCC-1 & MCC-2 (Mohali Commercial Complex, Aerocity): Regarded as the undisputed crown jewel of Airport Road commercial hubs. Featuring wide 60-foot service roads, expansive pedestrian promenades, and direct highway visibility. MCC-2 has established itself as the prime banking, advisory, and healthcare hub of southern Mohali (where Vedang Properties is headquartered at #171).",
+          "Sector 82 Industrial-Commercial Belt: Characterized by automotive display showrooms, hardware/building material headquarters, and heavy retail anchors benefiting from high container and logistics access.",
+          "Sector 83 IT City Commercial Corridor: High-density commercial SCO and retail clusters catering directly to corporate tech professionals from Infosys, Plaksha, and STPI. Rapidly becoming a culinary and high-street cafe destination.",
+        ],
+      },
+      {
+        heading: "Commercial asset classes on Airport Road: SCO plots, booths & retail plazas",
+        paragraphs: [
+          "Investors evaluating commercial property along PR-7 can allocate capital across three primary asset configurations:",
+        ],
+        bullets: [
+          "GMADA SCO Plots (Shop-Cum-Offices): Freehold commercial land (typically 100 to 150 sq yd, with 16.5-foot to 18-foot frontages) permitting Basement + Ground + 3 or 4 Upper Floors under GMADA commercial building bye-laws. Yields 4,000 to 6,000 sq ft of total usable built-up area. Highly flexible: owners can lease the ground and basement levels to retail or banking anchors while leasing upper floors to corporate IT branches, diagnostic clinics, or corporate offices.",
+          "Double-Storey Shop Booths (DSBs) & Single-Storey Booths (SSBs): Compact commercial retail units (typically 20 to 45 sq yd) situated within designated sector markets (such as MCC-1, MCC-2, and Aerocity block markets). Requires lower entry capital (₹1.10 Cr to ₹2.60 Cr) while delivering immediate neighborhood retail cash flow (salons, cafes, pharmacies, optical stores).",
+          "High-Street Commercial Plazas & Malls: Organized mixed-use complexes (such as CP67 Mall, World Trade Center, and business hubs) offering lockable retail showrooms and Grade-A office suites with centralized HVAC, 100% power backup, escalators, and common basement multi-level parking.",
+        ],
+      },
+      {
+        heading: "Commercial property due diligence framework",
+        paragraphs: [
+          "Evaluating high-ticket commercial properties on Airport Road requires assessing operational infrastructure beyond basic title papers. Frontage service lane accessibility, dedicated customer parking bays, and municipal egress determine whether national retail brands will lease your building.",
+        ],
+        image: "/images/commercial-due-diligence-pr7-preview.png",
+        imageAlt:
+          "Commercial property due diligence framework covering parking, service lanes, tenant covenants, and GMADA compliance",
+        imageCaption:
+          "Key evaluation criteria for commercial real estate on Airport Road Mohali: accessibility, parking ratios, structural permissions, and lease deed terms.",
+      },
+      {
+        heading: "2026–2027 Commercial pricing matrix on Airport Road Mohali",
+        paragraphs: [
+          "Capital valuations along Airport Road reflect visibility, service road width, and footfall density:",
+        ],
+        bullets: [
+          "GMADA SCO Plots (100–121 Sq Yd, Raw Land): ₹4.5 Crore to ₹7.5 Crore depending on sector pocket, service lane width (40ft vs 60ft), and direct line-of-sight visibility from the central 200ft expressway carriage.",
+          "Ready Built-Up SCO Buildings (Basement + Ground + 3/4 Floors): ₹7.0 Crore to ₹14 Crore. Priced based on existing tenanted capitalization rate (Cap Rate) or land-plus-construction replacement cost.",
+          "Commercial Shop Booths (20–45 Sq Yd): ₹1.10 Crore to ₹2.60 Crore. High transactional liquidity and strong daily retail footfall.",
+          "Retail Showroom Spaces (Per Sq Ft Rate): Ground floor retail spaces range between ₹11,000 and ₹18,000 per sq ft. First floor spaces trade at ₹8,000 to ₹12,000 per sq ft. Upper-floor corporate office suites trade at ₹6,500 to ₹10,000 per sq ft.",
+        ],
+      },
+      {
+        heading: "High-yield commercial lease covenants: Protecting landlord cash flows",
+        paragraphs: [
+          "Structuring institutional commercial lease deeds requires non-negotiable legal clauses to ensure income stability:",
+        ],
+        bullets: [
+          "Mandatory 3-Year Lock-In: National corporate and retail tenants must be bound to a 3-year minimum lock-in period. If a tenant terminates early, they are legally liable for remaining rent during the lock-in term.",
+          "Compounding Escalation Formula: Standard leases mandate a 15% rent escalation every 3 years. This triennial compounding model yields significantly higher net cash flow over a 9-year tenure compared to flat 5% annual increments.",
+          "Fit-Out Rent-Free Period Norms: 30 days for bare-shell retail shops; 60 to 90 days for major restaurant/QSR anchors requiring heavy MEP, gas bank, and HVAC fit-outs.",
+          "Section 194-I Tax Deduction at Source (TDS): Corporate tenants deduct 10% TDS on commercial rent exceeding ₹2.40 Lakh annually. Landlords receive quarterly Form 16A certificates to claim tax offsets against overall annual liabilities.",
+        ],
+      },
+      {
+        heading: "Lease Rental Discounting (LRD): Unlocking bank leverage on tenanted SCOs",
+        paragraphs: [
+          "Lease Rental Discounting (LRD) is the most powerful wealth-multiplier tool used by seasoned commercial property investors:",
+        ],
+        bullets: [
+          "How LRD Works: Banks (SBI, HDFC Bank, ICICI Bank) sanction term loans by discounting future rental cash flows from an existing corporate lease deed. The bank collects monthly rent directly from the corporate tenant via an escrow account, applying it toward EMI repayment.",
+          "Concrete Financial Example: An investor holding a ₹5.0 Crore pre-leased commercial SCO generating ₹35 Lakh annual net rent (7.0% yield) can secure an LRD bank loan of ₹2.5 Crore to ₹3.0 Crore at competitive corporate rates (~8.50% to 9.25% interest) over a 9 to 12 year repayment horizon. The extracted capital can then be deployed into acquiring land or a secondary asset.",
+        ],
+      },
+      {
+        heading: "GMADA basement commercial bylaws & service road deceleration",
+        paragraphs: [
+          "Operational viability hinges on complying with GMADA commercial building codes:",
+        ],
+        bullets: [
+          "Basement Height & Mechanical Ventilation: GMADA requires commercial basements to maintain a minimum clear ceiling height of 9 feet, equipped with mandatory mechanical exhaust ventilation shafts and dual independent fire exit staircases.",
+          "Deceleration Service Road Mandate: The central 200ft Airport Road carries high-speed traffic (60–80 km/h). Commercial clusters without wide 40ft–60ft deceleration service lanes suffer from near-zero impulse retail footfall because drivers cannot safely brake or park.",
+        ],
+      },
+      {
+        heading: "Non-negotiable commercial due diligence checklist",
+        paragraphs: [
+          "Before executing an agreement to sell or registering a commercial deed on PR-7, verify these critical legal and technical parameters:",
+        ],
+        bullets: [
+          "Service Lane Access & Parking Sanction: Ensure the commercial complex has dedicated, approved ingress and egress cuts from the 200ft main highway to the service road. Buildings without approved service road cuts face frequent municipal barricading and severe tenant churn.",
+          "Floor Area Ratio (FAR) & Basement Sanction: Inspect GMADA-sanctioned architectural drawings to verify whether basement space is legally approved for commercial storage/retail or strictly restricted to mechanical parking/services.",
+          "Fire Department NOC & Structural Stability: Ensure multi-storey commercial buildings possess active Punjab Fire Services NOCs, functioning fire hydrants, dual exit stairwells, and structural stability certifications.",
+          "GST Compliance: Ready-to-move commercial properties holding an official GMADA Occupancy Certificate (OC) are completely exempt from GST (0% GST). Under-construction commercial properties attract 18% GST with input tax credit nuances.",
+        ],
+        links: [
+          {
+            label: "Review Commercial Property Site Visit Checks",
+            href: "/blog/commercial-property-mohali-visit-checks",
+            variant: "guide",
+          },
+          {
+            label: "Mohali Property Document Verification Guide",
+            href: "/blog/verify-property-documents-mohali",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading: "Partner with Vedang Properties Commercial Advisory",
+        paragraphs: [
+          "Headquartered at #171 MCC-2 in GMADA Aerocity — directly on the Airport Road commercial corridor — Vedang Properties provides specialized commercial real estate advisory.",
+          "We assist business owners, family offices, and NRI investors with GMADA SCO plot acquisitions, pre-leased property Cap Rate audits, commercial lease deed drafting, corporate tenant negotiations, and smooth single-window GMADA transfer completions.",
+        ],
+        googleProfileCard: {
+          businessName: "Vedang Properties",
+          ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
+          address:
+            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+          profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          directionsUrl:
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          badge: "Verified Airport Road Commercial Advisory Desk",
+        },
+        links: [
+          {
+            label: "Consult Our Commercial Real Estate Team",
+            href: "/contact",
+            variant: "primary",
+          },
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "GMADA Commercial Building Regulations & Guidelines",
+        href: "https://gmada.gov.in/en",
+      },
+      {
+        label: "Punjab Municipal Commercial Building Bye-Laws",
+        href: "https://puda.gov.in/",
+      },
+      {
+        label: "District Administration SAS Nagar (Commercial Circle Rates)",
+        href: "https://sasnagar.punjab.gov.in/",
+      },
+      {
+        label: "Punjab Goods and Services Tax Department (GST Guidelines)",
+        href: "https://gst.punjab.gov.in/",
+      },
+    ],
+    map: {
+      title: "Commercial Hubs on Airport Road Mohali (PR-7)",
+      query: "Airport Road Mohali Commercial SCO MCC",
+      href: "https://www.google.com/maps/search/?api=1&query=Airport+Road+Mohali+Commercial",
+    },
+    faqs: [
+      {
+        question: "What rental yield can investors expect from commercial property on Airport Road Mohali?",
+        answer:
+          "Well-located commercial properties (SCOs, retail showrooms, and booths) on Airport Road (PR-7) typically deliver gross annual rental yields between 6.0% and 8.5%, significantly higher than residential yields (2.5%–4.0%).",
+      },
+      {
+        question: "What is an SCO plot in Mohali?",
+        answer:
+          "An SCO (Shop-Cum-Office) plot is a freehold or GMADA-allotted commercial plot (usually 100 to 150 sq yd) permitting multi-storey construction (Basement + Ground + 3 or 4 Upper Floors). Owners can operate retail at ground levels and corporate offices on upper floors.",
+      },
+      {
+        question: "What is the price of an SCO plot on Airport Road Mohali in 2027?",
+        answer:
+          "In late 2026 / 2027, GMADA SCO plots on Airport Road trade between ₹4.5 Crore and ₹7.5 Crore depending on sector pocket, frontage, and service road access. Ready built-up multi-storey SCO buildings range from ₹7.0 Crore to ₹14 Crore.",
+      },
+      {
+        question: "How does Lease Rental Discounting (LRD) work on Airport Road commercial property?",
+        answer:
+          "Under LRD, commercial banks sanction loan amounts (typically 60% to 75% of asset value) against the security of future rental cash flows from an existing registered corporate lease. The tenant pays rent directly into an escrow account to cover the loan EMI, allowing the owner to unlock substantial liquidity at attractive interest rates (~8.50% to 9.25%).",
+      },
+      {
+        question: "Is GST applicable on commercial property purchases in Mohali?",
+        answer:
+          "GST (18%) applies only to under-construction commercial properties. Completed commercial properties that have received an official Occupancy Certificate (OC) or Completion Certificate from GMADA are completely exempt from GST upon sale.",
+      },
+      {
+        question: "What is the typical commercial lease tenure on Airport Road?",
+        answer:
+          "Commercial leases on Airport Road are typically executed for a 9-year total tenure with a 3-year initial lock-in period and a pre-agreed 15% rent escalation clause every 3 years.",
+      },
+      {
+        question: "Why are service lanes critical for commercial properties on PR-7?",
+        answer:
+          "Because Airport Road is a 200-foot high-speed arterial highway, properties without dedicated 40ft–60ft wide deceleration service lanes and surface parking cannot safely receive impulse customer traffic or allow easy vehicle parking, severely reducing retail footfall.",
+      },
+      {
+        question: "Can NRIs invest in commercial SCOs on Airport Road Mohali?",
+        answer:
+          "Yes. Non-Resident Indians (NRIs) and Overseas Citizens of India (OCIs) can freely purchase commercial real estate in Mohali under RBI FEMA guidelines, with full rental repatriation through NRE/NRO banking channels.",
+      },
+    ],
+  },
+  {
+    slug: "wave-estate-mohali-sector-85-99-plot-rates-villas-review",
+    category: "Buyer Guide",
+    title:
+      "Wave Estate Mohali (Sectors 85 & 99): Resale Plot Prices, Luxury Villas & Township Review (2026–2027)",
+    metaTitle: "Wave Estate Mohali Sectors 85 & 99: Plot Rates & Review",
+    metaDescription:
+      "In-depth review of Wave Estate Mohali (Sectors 85 & 99): 2027 resale plot rates (150–500 sq yd), luxury villas, maintenance, possession status & due diligence.",
+    faqHeading:
+      "Frequently asked questions: Wave Estate Mohali Sector 85 & 99 resale rates & amenities (2027)",
+    excerpt:
+      "Comprehensive 2027 review of Wave Estate Mohali across Sectors 85 and 99: resale plot prices (150–500 sq yd), luxury villas, gated township amenities, developer transfer protocol, and buyer due diligence.",
+    date: "08 Nov 2026",
+    readTime: "14 min read",
+    image: "/images/gallery-villa.jpg",
+    imageAlt:
+      "Luxury independent villas and landscaped avenues inside Wave Estate Mohali Sectors 85 and 99",
+    tags: [
+      "Wave Estate Mohali",
+      "Sector 85 Mohali",
+      "Sector 99 Mohali",
+      "Wave Estate Plots",
+      "Wave Estate Villas",
+      "Gated Township Mohali",
+      "Airport Road Mohali",
+      "Mohali Real Estate 2027",
+    ],
+    sections: [
+      {
+        heading: "Executive summary: Quick-answer buyer snapshot for Wave Estate Mohali (2027)",
+        paragraphs: [
+          "Spanning roughly 245 meticulously planned acres across Mohali's Sectors 85 and 99, Wave Estate stands as the tricity's premier private gated mega-township. Approved under the Punjab Government's Mega Housing Project policy and developed by Wave Infratech, the township was conceptualized by internationally acclaimed architectural and landscape planners (Studio Symbiosis) to offer low-density, secure, and self-contained community living surrounded by expansive manicured green corridors.",
+          "Featuring 100% underground utilities that eliminate unsightly overhead wiring, multi-tier RFID-monitored boundary security, wide 60-foot and 80-foot internal boulevards, and elite operational clubhouses, Wave Estate delivers an upscale sanctuary just 3 minutes from the 200-foot Airport Road (PR-7) and 10 minutes from Chandigarh. For buyers seeking luxury independent villas, freehold resale plots, or secure gated community living in 2026–2027, Wave Estate remains the gold standard in Mohali.",
+        ],
+        bullets: [
+          "Total Master Township Size: 245 contiguous acres spread across Sector 85 (high habitation) and Sector 99 (serene luxury enclave).",
+          "Residential Asset Categories: Freehold residential plots (150 to 500 sq yd), Wave Estate Elite luxury villas, and Wave Gardens multi-storey apartments.",
+          "2026–2027 Resale Plot Rates: ₹85,000 to ₹1,25,000 per sq yd depending on sector, road width, and park/corner PLC.",
+          "Typical Plot Capital Outlay: 150 sq yd (6 Marla) trades at ₹1.30 Cr to ₹1.70 Cr; 250 sq yd (10 Marla) trades at ₹2.15 Cr to ₹2.85 Cr; 500 sq yd (1 Kanal) ranges from ₹4.50 Cr to ₹6.25 Cr.",
+          "Infrastructure Hallmark: 100% underground cabling for electricity (dedicated 66kV substation), water, telecom (Airtel/Jio fiber), and storm-water drainage; zero overhead wiring.",
+          "Gated Security: Automated RFID boom barriers, biometric visitor logging, 24/7 CCTV surveillance, and dedicated patrolling vehicles.",
+          "Immediate Social Infrastructure: Walking distance to The Millennium School Mohali; 5 mins to Fortis Hospital (Sector 62), 7 mins to Max Hospital, 10 mins to Chandigarh Sector 43.",
+        ],
+        links: [
+          {
+            label: "Explore Airport Road Corridor",
+            href: "/areas/airport-road-mohali",
+            variant: "area",
+          },
+          {
+            label: "View Resale Plot in Sector 82 Mohali",
+            href: "/listings/amellia-kothi-mohali-150-sqyd-resale-plot",
+            variant: "primary",
+          },
+        ],
+      },
+      {
+        heading: "Sector 85 vs. Sector 99: Block-level character & demographics",
+        paragraphs: [
+          "Wave Estate is uniquely positioned across two adjoining sectors, each offering distinct living atmospheres and occupancy profiles:",
+        ],
+        bullets: [
+          "Sector 85 Enclave (Blocks A, B, C, D - High Habitation & Retail Pulse): The most developed section of Wave Estate. Features high residential family occupancy, bustling local convenience markets, and immediate walkability to reputed educational institutions (such as The Millennium School Mohali). Sector 85 connects directly to the Sector 82 industrial/commercial corridor and the 200-foot Airport Road (PR-7), making it the top choice for families needing immediate move-in readiness.",
+          "Sector 99 Enclave (Blocks E, F, G - Serene Low-Density Luxury Sanctuary): Positioned along wide arterial connections heading toward New Mohali, Sector 99 is planned with larger residential plot footprints (14 Marla and 1 Kanal), sprawling central green parks, and luxury villa clusters. Bordering quiet green agricultural buffers, it appeals directly to senior executives, doctors, and NRI investors seeking quiet, noise-free residential living with maximum privacy and lower vehicular density.",
+        ],
+      },
+      {
+        heading: "Residential offerings: Freehold plots, elite villas & group housing",
+        paragraphs: [
+          "Wave Estate accommodates varied residential lifestyle requirements across multiple product categories:",
+        ],
+        bullets: [
+          "Freehold Residential Plots: Available in standard sizes including 150 sq yd (6 Marla, ~20' x 67.5'), 200 sq yd (8 Marla, ~24.5' x 73.5'), 250 sq yd (10 Marla, ~28' x 80.5'), 350 sq yd (14 Marla, ~32' x 98.5'), and 500 sq yd (1 Kanal, ~50' x 90'). Plots permit independent stilt-plus-three home construction under township architectural guidelines.",
+          "Wave Estate Elite Villas: Architecturally designed ready-built luxury duplex villas featuring private front and rear lawns, covered car garages, double-height living spaces, modular Italian kitchens, and VRV air conditioning.",
+          "Wave Gardens & Group Housing: Mid-to-high-rise residential apartments catering to families desiring apartment-style living with dedicated clubhouses and swimming pools within an integrated gated ecosystem.",
+        ],
+      },
+      {
+        heading: "Wave Estate architectural controls & aesthetic uniformity guidelines",
+        paragraphs: [
+          "To preserve its international gated township appeal and prevent visual chaos, Wave Estate enforces strict private architectural bye-laws:",
+        ],
+        bullets: [
+          "Front Boundary Wall Height Cap: Front boundary walls are restricted to a maximum height of 4.5 feet to 5.0 feet with decorative low-profile wrought-iron railings, maintaining open, manicured street visibility.",
+          "Harmonious Exterior Color Palettes: Home elevations must conform to approved earthy color palettes (warm beige, off-white, natural Italian stone cladding, and timber louvers). Bright or incongruous paint tones are disallowed by the township estate review committee.",
+          "Standardized Stilt & Gate Alignments: Car entry gates and driveway ramps must follow uniform setback alignments from municipal curbs, preserving uninterrupted pedestrian sidewalks.",
+        ],
+      },
+      {
+        heading: "2026–2027 Resale plot prices & villa valuations in Wave Estate",
+        paragraphs: [
+          "Secondary market transactions in Wave Estate trade at premium valuations reflective of its gated infrastructure and elite maintenance standards:",
+        ],
+        bullets: [
+          "Plot Rates (Per Sq Yd): ₹85,000 to ₹1,25,000 per sq yd depending on sector (Sector 85 commanding a slight premium over Sector 99), road width (40ft vs 60ft boulevards), and park or corner facing.",
+          "150 Sq Yd Plots (6 Marla): ₹1.30 Crore to ₹1.70 Crore. Popular for compact, modern luxury villas.",
+          "200 Sq Yd Plots (8 Marla): ₹1.75 Crore to ₹2.30 Crore. Highly liquid, balanced family size.",
+          "250 Sq Yd Plots (10 Marla): ₹2.15 Crore to ₹2.85 Crore. Highest transactional demand among corporate executives and doctors.",
+          "350 Sq Yd Plots (14 Marla): ₹3.00 Crore to ₹4.10 Crore. Spacious layout allowing multi-car stilt parking and grand elevation.",
+          "500 Sq Yd Plots (1 Kanal): ₹4.50 Crore to ₹6.25 Crore. Ultra-luxury segment commanding park-facing locations.",
+          "Ready Built-Up Luxury Villas: Built-up villas trade between ₹2.50 Crore and ₹5.50 Crore depending on plot footprint, interior custom fittings, and private landscaping.",
+        ],
+      },
+      {
+        heading: "Township infrastructure, underground utilities & security experience",
+        paragraphs: [
+          "Wave Estate sets itself apart from open municipal sectors through dedicated private estate management:",
+        ],
+        bullets: [
+          "100% Underground Infrastructure: All electrical high-tension and low-tension cabling, domestic water piping, optical fiber conduits (Airtel Xstream, JioFiber), and stormwater drains are embedded underground. Streets are completely free of overhead wires or visual poles.",
+          "Dedicated 66 kV Indoor Substation: The township is fed by an exclusive 66 kV power substation, ensuring high voltage stability and near-zero transformer burnouts during peak summer loads.",
+          "Central Sewage Treatment Plant (STP): An automated central STP recycles all residential wastewater, utilizing tertiary-treated water for township landscaped parks and central boulevards.",
+          "Multi-Tier Security Perimeter: Complete boundary wall with RFID boom barriers at entrance gates, 24/7 CCTV surveillance across internal roads, visitor digital registration, and regular security mobile patrols.",
+          "Community Amenities: Operational clubhouses equipped with swimming pools, multi-cuisine restaurants, modern gymnasiums, tennis courts, banquet spaces, and beautifully manicured neighborhood parks with dedicated children's play equipment.",
+        ],
+      },
+      {
+        heading: "Wave Estate vs. GMADA Open Sectors (Aerocity & IT City)",
+        paragraphs: [
+          "Comparing private gated township living with government-developed municipal sectors:",
+        ],
+        bullets: [
+          "Security & Gated Living: Wave Estate provides true gated perimeter security with monitored vehicle access, which open GMADA sectors (Aerocity, IT City, Sector 88) do not offer.",
+          "Maintenance & Landscaping: Wave Estate charges monthly estate maintenance fees to maintain impeccable gardens, streetlights, and private cleaning crews. GMADA sectors rely on municipal corporation services with virtually zero monthly maintenance fees.",
+          "Bylaws & Architectural Freedom: GMADA sectors follow standardized state building bye-laws allowing independent builder floors. Wave Estate imposes township architectural controls to preserve visual aesthetic uniformity across streets.",
+        ],
+        links: [
+          {
+            label: "Read GMADA Aerocity 2027 Investment Guide",
+            href: "/blog/is-aerocity-mohali-good-investment-2027-guide",
+            variant: "guide",
+          },
+          {
+            label: "Explore IT City Mohali Guide",
+            href: "/blog/gmada-it-city-mohali-plot-rates-commercial-investment-guide",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading: "Step-by-step developer resale transfer & due diligence protocol",
+        paragraphs: [
+          "Executing a resale transaction in Wave Estate requires navigating both developer and government channels:",
+        ],
+        bullets: [
+          "Step 1: Estate Office Dues Clearance: Ensure the seller obtains an official No Objection Certificate (NOC) from Wave Infratech estate management, confirming that all maintenance charges, water/electricity bills, and holding charges are fully paid up to date.",
+          "Step 2: Developer Resale Transfer Application: Submission of buyer and seller KYC, transfer request forms, and payment of the developer administrative transfer fee (typically ₹1,000 to ₹1,500 per sq yd depending on property category).",
+          "Step 3: Allotment Letter Endorsement: Wave Infratech issues an endorsed Re-Allotment Letter / Transfer Letter confirming the buyer as the legal allottee in township records.",
+          "Step 4: Sub-Registrar Conveyance Deed: If the property is already registered with a Conveyance Deed, the transaction is executed as a registered Sale Deed at the SAS Nagar Sub-Registrar office upon payment of Punjab stamp duty (7% male, 5% female, 6% joint).",
+          "Step 5: Bank Loan Clearances: Verify whether an existing mortgage exists on the plot. Require an official List of Documents (LOD) and bank foreclosure letter prior to releasing final token payments.",
+        ],
+        links: [
+          {
+            label: "Check Property Document Verification Guide",
+            href: "/blog/verify-property-documents-mohali",
+            variant: "guide",
+          },
+          {
+            label: "Owner Checklist for Selling Property in Mohali",
+            href: "/blog/owner-checklist-selling-property-mohali",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading: "Consult Vedang Properties for Wave Estate purchases",
+        paragraphs: [
+          "At Vedang Properties (#171 MCC-2, GMADA Aerocity), our advisory team provides verified resale inventory in Wave Estate Sectors 85 and 99. We conduct end-to-end due diligence with Wave Infratech estate offices, ensure transparent price negotiations, and facilitate smooth deed registrations.",
+        ],
+        googleProfileCard: {
+          businessName: "Vedang Properties",
+          ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
+          address:
+            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+          profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          directionsUrl:
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          badge: "Verified Wave Estate Property Advisory Hub",
+        },
+        links: [
+          {
+            label: "Schedule a Wave Estate Inventory Tour",
+            href: "/contact",
+            variant: "primary",
+          },
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "Real Estate Regulatory Authority (RERA Punjab)",
+        href: "https://rera.punjab.gov.in/",
+      },
+      {
+        label: "GMADA Mega Housing Project Approvals & Portals",
+        href: "https://gmada.gov.in/en",
+      },
+      {
+        label: "District Administration SAS Nagar (Collector Rate Schedules)",
+        href: "https://sasnagar.punjab.gov.in/",
+      },
+      {
+        label: "Punjab State Power Corporation Limited (PSPCL)",
+        href: "https://pspcl.in/",
+      },
+    ],
+    map: {
+      title: "Wave Estate Mohali (Sectors 85 & 99)",
+      query: "Wave Estate Sector 85 99 Mohali Punjab",
+      href: "https://www.google.com/maps/search/?api=1&query=Wave+Estate+Mohali+Sector+85+99",
+    },
+    faqs: [
+      {
+        question: "What is Wave Estate Mohali?",
+        answer:
+          "Wave Estate is an integrated, 245-acre private gated mega-township developed by Wave Infratech across Sectors 85 and 99 in Mohali. It features freehold residential plots, luxury villas, group housing, underground utilities, and elite clubhouses.",
+      },
+      {
+        question: "What are the resale plot rates in Wave Estate Mohali in 2027?",
+        answer:
+          "Resale plot rates in Wave Estate range from ₹85,000 to ₹1,25,000 per sq yd depending on the sector (Sector 85 or 99), road width, and park-facing locations. A 150 sq yd plot trades at ₹1.30 Crore to ₹1.70 Crore, 250 sq yd at ₹2.15 Crore to ₹2.85 Crore, and 500 sq yd (1 Kanal) at ₹4.50 Crore to ₹6.25 Crore.",
+      },
+      {
+        question: "Is Wave Estate a gated community with boundary walls?",
+        answer:
+          "Yes. Wave Estate is a fully gated township with boundary walls, 24/7 CCTV surveillance, RFID-enabled security boom barriers at entrances, and dedicated mobile patrolling units.",
+      },
+      {
+        question: "Are plots in Wave Estate freehold?",
+        answer:
+          "Yes. Residential plots in Wave Estate are freehold properties that can be registered with clear title deeds at the Sub-Registrar office upon payment of applicable Punjab stamp duty.",
+      },
+      {
+        question: "Can I get a bank home loan for property in Wave Estate?",
+        answer:
+          "Yes. Leading financial institutions including State Bank of India (SBI), HDFC Bank, ICICI Bank, and Axis Bank readily approve home purchase and plot-plus-construction loans for Wave Estate properties.",
+      },
+      {
+        question: "What is the difference between Sector 85 and Sector 99 in Wave Estate?",
+        answer:
+          "Sector 85 (Blocks A-D) is more developed with high family occupancy, active local commercial markets, and direct connectivity to Sector 82 industrial/commercial area. Sector 99 (Blocks E-G) is a more tranquil enclave with larger plots (14 Marla & 1 Kanal), wide green parks, and luxury villas.",
+      },
+      {
+        question: "What utilities are underground in Wave Estate?",
+        answer:
+          "Wave Estate features 100% underground electrical cabling powered by a dedicated 66 kV indoor substation, underground optical fiber conduits for high-speed internet, municipal water lines, and an automated central sewage treatment plant (STP) that recycles water for landscaping.",
+      },
+      {
+        question: "How far is Wave Estate from Chandigarh and Airport Road?",
+        answer:
+          "Wave Estate is located approximately 3 minutes from Airport Road (PR-7) and approximately 10 minutes from Chandigarh (Sector 43 / Sector 44 entry).",
+      },
+    ],
+  },
+  {
     slug: "is-aerocity-mohali-good-investment-2027-guide",
     category: "Buyer Guide",
     title:
@@ -1987,7 +3351,7 @@ export const articles: Article[] = [
         ],
       },
     ],
-  },
+  }
 ];
 
 export const featuredArticles = articles.slice(0, 3);
