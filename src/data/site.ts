@@ -135,6 +135,301 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "pre-leased-commercial-property-mohali-cp67-airport-road-yield-guide",
+    category: "Buyer Guide",
+    title:
+      "Pre-Leased Commercial Property in Mohali (2026): CP67, Airport Road SCOs & Bank-Leased Retail Yield Guide",
+    metaTitle:
+      "Pre-Leased Commercial Property Mohali 2026: Rental Yields & SCO Guide",
+    metaDescription:
+      "Comprehensive 2026 guide to pre-leased commercial property in Mohali: CP67 Mall retail, PR-7 Airport Road SCOs, bank-leased units, 6%–8.5% net rental yields & GMADA legal checks.",
+    faqHeading:
+      "Frequently asked questions: Pre-leased commercial property, SCO yields & retail investments in Mohali (2026)",
+    excerpt:
+      "Detailed 2026 financial and legal guide to pre-leased commercial property in Mohali: CP67 Mall retail units, PR-7 Airport Road SCOs, Sector 82 bank leases, gross vs net yield modeling, 9-year corporate lease deeds, and GMADA compliance.",
+    date: "29 Nov 2026",
+    readTime: "15 min read",
+    image: "/images/pre-leased-commercial-property-mohali-hero.jpg",
+    imageAlt:
+      "Modern 4-storey commercial SCO high-street retail complex and CP67 Mall along PR-7 Airport Road in Mohali",
+    tags: [
+      "Commercial Property Mohali",
+      "Pre Leased Property",
+      "Airport Road Mohali",
+      "CP67 Mall",
+      "SCO Plots Mohali",
+      "Commercial Rental Yield",
+      "GMADA Commercial",
+      "Bank Leased Property Mohali",
+      "Mohali Real Estate Investment",
+    ],
+    sections: [
+      {
+        heading:
+          "The Pre-Leased Commercial Shift in Mohali: Why Smart Capital is Moving Away from Speculative SCOs",
+        paragraphs: [
+          "For decades, commercial real estate investment across the Chandigarh Tricity was driven by speculative bare-shell SCO (Shop-Cum-Office) purchases. Investors bought unconstructed plots or vacant concrete shells, absorbing 12 to 24 months of construction timelines followed by prolonged, unpredictable vacancy periods while hunting for retail tenants. In 2026, institutional capital, High-Net-Worth Individuals (HNIs), and NRI investors have decisively pivoted toward pre-leased commercial assets.",
+          "A pre-leased commercial property is an income-generating retail showroom, high-street double-storey booth, or corporate office floor sold with an active, legally registered lease deed already functioning from Day 1. Instead of underwriting future promises, the buyer purchases an operational physical asset with contractual monthly cash flow credited directly to their bank account.",
+          "This shift is powered by the rapid economic maturation of Mohali. The 200-foot-wide PR-7 Airport Road corridor has established itself as the undisputed commercial backbone of the region, connecting the international airport with Zirakpur, Panchkula, and the greater NH-5 highway network. With over 80,000 vehicles traversing this artery daily and dense residential clusters thriving across GMADA Aerocity, IT City, Wave Estate, and Sectors 66–70, national retail giants and scheduled commercial banks are competing aggressively for visible, ground-floor frontage.",
+          "While residential apartments in Mohali deliver net rental yields between 2.2% and 3.2%, Grade-A pre-leased commercial real estate in Mohali consistently commands net yields of 6.0% to 8.5% per annum, supplemented by steady annual capital appreciation of 8% to 12% on underlying GMADA commercial land.",
+        ],
+        bullets: [
+          "Immediate Day-1 Cash Flow: Eliminates tenant acquisition gestation, zero rent-free fitout surprises, and lost rental income.",
+          "Institutional Brand Covenants: Leased to publicly listed corporations, multinational QSRs (Tata Starbucks, McDonald's, Taco Bell), and scheduled commercial banks (HDFC, SBI, ICICI).",
+          "Inflation-Hedged Returns: Built-in contractual rent escalations of 15% every 3 years safeguard purchasing power against inflation.",
+          "High Capital Liquidity: Pre-leased assets with proven 3-to-5 year payment histories trade faster in secondary markets than vacant commercial shells.",
+        ],
+        links: [
+          {
+            label: "Explore Commercial Property in Mohali",
+            href: "/commercial-property-mohali",
+            variant: "primary",
+          },
+          {
+            label: "PR-7 Airport Road Corridor Overview",
+            href: "/areas/airport-road-mohali",
+            variant: "area",
+          },
+        ],
+      },
+      {
+        heading:
+          "Micro-Market Yield & Price Comparison: CP67 Mall vs PR-7 Airport Road vs Sector 82 JLPL vs Sector 70/79",
+        paragraphs: [
+          "Commercial real estate in Mohali is not monolithic. Yield spreads, ticket sizes, and tenant risk profiles vary substantially across distinct commercial pockets. An investor evaluating a luxury vanity retail unit in an air-conditioned mall requires a different underwriting lens than an investor purchasing a standalone highway SCO on PR-7.",
+          "The following micro-market matrix outlines actual ground transaction metrics across Mohali's premier commercial corridors in 2026:",
+        ],
+        bullets: [
+          "Sector 67 (CP67 Mall & Commercial Spine): Prime destination retail featuring international anchors (Birkenstock, Tata Starbucks, Taco Bell, PVR Luxe). Ticket sizes range from ₹2.25 Cr to ₹7.50 Cr for lockable retail units. Gross yields: 6.50%–7.25%; Net yields: 5.75%–6.50%. Characterized by immense weekend footfall, centralized multi-level parking, and high brand prestige.",
+          "PR-7 Airport Road Corridor & GMADA Aerocity (MCC-1 & MCC-2): High-street retail showrooms, standalone SCOs, and drive-throughs. Ticket sizes: ₹1.75 Cr to ₹4.50 Cr for individual floors/booths, and ₹6 Cr to ₹16 Cr for full standalone SCOs. Gross yields: 7.00%–8.50%; Net yields: 6.50%–7.80%. Fueled by heavy 24/7 airport transit traffic, 200 ft road prominence, and direct service-road parking.",
+          "Sector 82 JLPL Industrial & Commercial Zone: Enterprise IT back-offices, software tech hubs, automobile flagship dealerships, and cloud kitchens. Ticket sizes: ₹1.50 Cr to ₹5.00 Cr. Gross yields: 7.25%–8.75%; Net yields: 6.75%–8.00%. Offers high carpet-to-super-area efficiency (75%–82%) and steady B2B corporate occupancy.",
+          "Sector 70 & 79 Urban Core (Jubilee Walk & High Street): Established inner-city commercial hubs anchored by grocery supermarkets, diagnostic pathology chains, and jewelry retailers. Ticket sizes: ₹2.00 Cr to ₹6.00 Cr. Gross yields: 6.25%–7.20%; Net yields: 5.50%–6.40%. Highly resilient neighborhood footfall with exceptionally low tenant churn.",
+        ],
+        links: [
+          {
+            label: "GMADA Aerocity Commercial Belt",
+            href: "/areas/aerocity-mohali",
+            variant: "area",
+          },
+          {
+            label: "IT City Sector 82 & 83 Overview",
+            href: "/areas/it-city-mohali",
+            variant: "area",
+          },
+        ],
+      },
+      {
+        heading:
+          "The Anatomy of a Corporate Commercial Lease Deed: 9-Year Structure, Lock-Ins & Escalations",
+        paragraphs: [
+          "A commercial property is only as creditworthy as the legal lease deed that governs it. Sophisticated investors do not buy brick and mortar—they buy the legally binding enforceability of contractual cash flows. When evaluating a pre-leased proposal, four core contractual pillars dictate your investment security.",
+          "First is the Master Lease Tenure. Institutional tenants across Mohali standardize on a 9-year master lease agreement structured into three 3-year renewal periods (a 3 + 3 + 3 year model) or two periods (5 + 4 years). This guarantees multi-year operational predictability while providing structured renegotiation windows.",
+          "Second is the Lock-In Period. This clause specifies the mandatory duration during which neither the landlord nor the tenant can terminate the contract without paying liquidated damages equivalent to the rent for the remainder of the lock-in term. Grade-A corporate tenants typically commit to an initial 3-year lock-in period.",
+          "Third is the Escalation Mechanism. To protect real returns against inflation, lease deeds incorporate a standard 15% rent escalation every 3 years. This translates to an effective annual compound growth rate of ~4.77% on your rental revenue.",
+          "Finally, investors must audit the Security Deposit and Lease Assignment mechanics. Corporate tenants deposit between 3 and 6 months of gross monthly rent as an interest-free refundable deposit. Upon purchasing the property, the buyer must ensure that this security deposit balance is formally transferred to their bank account or offset against the final settlement price, alongside an executed Attornment Notice formally acknowledging the new ownership.",
+        ],
+        bullets: [
+          "9-Year Master Lease Structure: Three 3-year tranches (3+3+3) providing long-term occupancy stability with defined renewal milestones.",
+          "3-Year Hard Lock-In: Protects the landlord from premature vacancy; early departure triggers contractual forfeiture of the security deposit plus remaining rent.",
+          "15% Triennial Escalation: Compound rental growth of ~4.77% per year, consistently beating the historic retail inflation benchmark.",
+          "Security Deposit Transfer: Mandatory credit transfer of 3 to 6 months of tenant deposit to the buyer during closing.",
+          "Attornment Notice & Tri-Party Agreement: Formally executes the transfer of landlord rights, instructing the tenant to remit all future rent to the buyer's designated account.",
+        ],
+      },
+      {
+        heading:
+          "The Financial Modeling: Gross Rental Yield vs True Net In-Hand Yield",
+        paragraphs: [
+          "A common mistake among first-time commercial buyers in Punjab is accepting the seller's stated 'Gross Yield' as their actual take-home return. Gross yield simply divides the annual rent by the base property purchase price, completely ignoring statutory taxes, maintenance deficits, registration costs, and vacancy allowances.",
+          "To demonstrate the real-world mathematical difference, consider an audited financial model for a ₹4.00 Crore ground-floor high-street retail showroom located on PR-7 Airport Road Mohali, leased to a national food & beverage chain:",
+        ],
+        bullets: [
+          "Total Capital Outlay: Base negotiated price of ₹4,00,00,000 + 7% Punjab Stamp Duty and Registration (₹28,00,000) + Legal audit & GMADA transfer fees (₹2,00,000) = ₹4,30,00,000 true acquisition cost.",
+          "Gross Rental Inflow: Contractual gross monthly rent of ₹2,50,000 = ₹30,00,000 annual gross rent (7.50% gross yield on base cost).",
+          "Mandatory Annual Outflows: Municipal Corporation Mohali commercial property tax (₹24,000) + Building insurance & structural sinking reserve (₹1,00,000) + Prorated 5-year vacancy contingency allowance (₹50,000) = ₹1,74,000 annual deductions.",
+          "True Net In-Hand Cash Flow: ₹30,00,000 gross rent minus ₹1,74,000 outflows = ₹28,26,000 net annual cash income.",
+          "True Net Cash-on-Cash Yield: Calculated against total capital deployed (₹4.30 Cr), the true net in-hand yield is 6.57% per annum.",
+          "Year-4 Escalated Net Return: Following the 15% escalation in Month 37, gross monthly rent rises to ₹2,87,500 (₹34,50,000/yr), pushing true net yield to 7.55% on initial capital.",
+        ],
+        links: [
+          {
+            label: "Airport Road SCO Plots & Booths In-Depth Guide",
+            href: "/blog/commercial-property-airport-road-mohali-sco-plots-booths-guide",
+            variant: "guide",
+          },
+        ],
+      },
+      {
+        heading:
+          "Tenant Covenant Risk Evaluation & Uncovering the 'Builder Yield Trap'",
+        image: "/images/commercial-due-diligence-pr7-preview.png",
+        imageAlt:
+          "Commercial real estate due diligence checklist for PR-7 Airport Road Mohali",
+        imageCaption:
+          "Auditing registered lease deeds, tenant covenants, and GMADA compliance on PR-7 Airport Road.",
+        paragraphs: [
+          "In commercial real estate underwriting, the tenant covenant is the single greatest determinant of asset security. A property leased to a scheduled commercial bank or a multi-billion-dollar conglomerate carries an institutional risk profile, whereas a property leased to an unrated independent startup carries significant business failure and default risk.",
+          "Tier-1 Corporate Covenants include national QSR brands (Tata Starbucks, McDonald's, Domino's), scheduled commercial banks (SBI, HDFC Bank, ICICI), and national retail chains (Tata Croma, Reliance Smart, Birkenstock). These tenants execute centralized corporate agreements, rarely default on monthly obligations, and invest substantial capital (₹40 Lakhs to ₹2.5 Crores) into internal store fitouts, making premature departure economically irrational.",
+          "However, buyers must be vigilant against the rampant 'Builder Yield Trap'. In newly completed commercial plazas, developers struggling to sell vacant retail units often engineer artificial lease agreements with allied shell entities or third-party vendors. The builder advertises an inflated 9.0% or 10.0% rental yield by subsidizing a ₹180/sq ft lease deed, even though prevailing market rent in the sector is only ₹90/sq ft. Exactly 24 months later—the moment the builder's hidden subsidy ends—the tenant disappears, leaving the unsuspecting buyer with an asset yielding half the expected rent.",
+          "To defeat this trap, investors must independently survey identical adjoining SCO units to verify prevailing open-market lease rates per square foot. If neighboring retail units lease for ₹100/sq ft, an offering claiming ₹180/sq ft warrants immediate legal and forensic scrutiny.",
+        ],
+        bullets: [
+          "Tier-1 Blue Chip Tenants: Characterized by institutional balance sheets, multi-million-rupee fitout investments, and zero rent payment default history.",
+          "Fitout Investment Ratio: A tenant who has invested ₹5,000+ per sq ft in customized interiors is structurally disincentivized from vacating early.",
+          "Benchmark Rent per Sq Ft: Always cross-verify the contractual per-square-foot rent against actual operational leases in adjacent buildings.",
+          "Historical Bank Verification: Demand 6 to 12 months of certified bank statements showing cleared rental credits from the parent corporate entity—never accept cash vouchers or builder credit notes.",
+        ],
+      },
+      {
+        heading:
+          "Mandatory Legal Due Diligence: GMADA Commercial Bylaws & Statutory Approvals",
+        paragraphs: [
+          "Commercial properties in Mohali fall under the stringent regulatory framework of the Greater Mohali Area Development Authority (GMADA) and the Punjab Regional and Town Planning and Development Act, 1995. Overlooking statutory approvals can lead to commercial sealing, severe municipal penalties, or invalid lease covenants.",
+          "The first document to verify is the registered Conveyance Deed and GMADA Allotment Letter. Ensure that the original land allotment is fully paid up, with no outstanding installments, penal interest, or unapproved mortgage charges registered on the official GMADA citizen portal.",
+          "Second, verify the issuance of an unconditional Occupation Certificate (OC) or Completion Certificate (CC). Operating commercial retail or office spaces without an approved GMADA OC is strictly illegal in Punjab and invites disconnection of water, sewerage, and electricity utilities.",
+          "Third, confirm compliance with Section 17 of the Indian Registration Act, 1908. Any commercial lease deed exceeding an 11-month tenure must be formally registered with the local Sub-Registrar office, with applicable Punjab stamp duty and registration fees paid. A notarized agreement or an unregistered 'Agreement to Lease' has zero standing as primary evidence in a court of law.",
+          "Finally, audit the Punjab Fire Services Department Fire Safety NOC and the sanctioned commercial electricity load from Punjab State Power Corporation Limited (PSPCL). Commercial establishments such as bakeries, restaurants, and IT offices require substantial sanctioned kilowatt (KW) power loads; retrofitting power capacity after purchase can take months of administrative delays.",
+        ],
+        bullets: [
+          "Registered Lease Deed under Section 17: Mandatory registration with the Sub-Registrar; guarantees legal admissibility in tenant disputes.",
+          "GMADA Occupation Certificate (OC): Verification that the building strictly complies with approved architectural drawings and fire safety clearances.",
+          "PUDA / GMADA No Dues Certificate (NDC): Official confirmation that all development charges, extension fees, and ground rents are cleared to date.",
+          "PSPCL Sanctioned Commercial Electric Load: Adequate three-phase kilowatt capacity (15 KW to 50 KW+) dedicated to the specific commercial unit.",
+        ],
+        links: [
+          {
+            label: "Punjab Stamp Duty & Registry Charges (2026)",
+            href: "/blog/stamp-duty-and-property-registration-mohali-2026",
+            variant: "guide",
+          },
+          {
+            label: "Consult with Vedang Properties Experts",
+            href: "/property-consultant-mohali",
+            variant: "primary",
+          },
+        ],
+      },
+      {
+        heading:
+          "Taxation Framework: GST (18%), Section 194-I TDS & NRI FEMA Compliance",
+        paragraphs: [
+          "Commercial rental income in Punjab is governed by clear tax parameters under the Indian Income Tax Act and GST regulations. Understanding these rules ensures accurate cash flow forecasting and prevents unexpected tax liabilities.",
+          "Under the Goods and Services Tax (GST) regime, commercial leasing is classified as a supply of services. If the property owner's aggregate annual turnover across all taxable supplies exceeds ₹20 Lakhs, obtaining a GST registration is mandatory. Commercial rent attracts 18% GST, which is billed to and collected from the tenant over and above the contractual rent. Corporate tenants claim this 18% GST back as an Input Tax Credit (ITC), meaning it does not burden their operational bottom line.",
+          "Under Section 194-I of the Income Tax Act, corporate and business tenants are legally obligated to deduct 10% Tax Deducted at Source (TDS) on commercial rent paid to resident landlords if the annual rental exceeds ₹2,40,000. Landlords credit this 10% TDS against their annual income tax liability through Form 26AS and the Annual Information Statement (AIS).",
+          "For Non-Resident Indians (NRIs) residing in Canada, the UK, the United States, or the Gulf, commercial real estate in Mohali offers an outstanding wealth preservation vehicle. NRIs can freely acquire commercial property in India without Reserve Bank of India (RBI) approval under FEMA guidelines. Rental proceeds are credited directly to an NRO (Non-Resident Ordinary) bank account and can be repatriated overseas up to USD 1 Million per financial year upon submitting Form 15CA (online declaration) and Form 15CB (Chartered Accountant certificate).",
+        ],
+        bullets: [
+          "18% Commercial GST: Levied over and above base rent when annual turnover exceeds ₹20 Lakhs; fully recoverable as ITC by registered corporate tenants.",
+          "10% Section 194-I TDS: Deducted monthly by corporate tenants on resident landlords; fully offsettable against personal income tax filings.",
+          "NRI Section 195 TDS: Deducted at 30% plus surcharge unless the NRI landlord obtains a Lower Deduction Certificate (Form 13) from the tax assessing officer.",
+          "USD 1 Million Annual Repatriation: Seamless remittance of commercial rental income and capital gains abroad under RBI's Liberalised Remittance Scheme.",
+        ],
+      },
+      {
+        heading:
+          "Strategic Investor Rules & Vedang Properties Commercial Advisory",
+        paragraphs: [
+          "To maximize long-term capital compounding and eliminate tenant management friction, adhere to five non-negotiable rules when purchasing pre-leased commercial real estate in Mohali:",
+          "Rule 1: Always prioritize ground-floor frontage over upper levels. While upper floors offer nominally higher gross yields (8%–9%), ground-floor retail enjoys 3x higher footfall liquidity and significantly faster re-leasing velocity if a tenant departs.",
+          "Rule 2: Inspect parking access and road width. Retail corridors with 200 ft road prominence and wide service lanes (PR-7 Airport Road) or multi-level basements (CP67, MCC) consistently maintain occupancy rates above 95%.",
+          "Rule 3: Ensure an executed Tri-Party Attornment Agreement. The tenant corporate entity must formally countersign the ownership assignment, confirming bank account transition and acknowledging the new landlord.",
+          "Rule 4: Insist on independent sub-metering. Commercial electricity, water, and gas meters must be in the tenant's commercial name to prevent landlord utility liabilities.",
+          "Rule 5: Work with established on-ground corridor specialists rather than remote call centers or portal brokers. Physical verification of footfall, lease registrations, and GMADA file scrutiny cannot be replaced by online algorithms.",
+        ],
+        bullets: [
+          "Focus on 16–20 ft minimum ground-floor frontage for optimal retail visibility.",
+          "Demand 6 months of certified bank statements verifying cleared corporate rent credits.",
+          "Audit the building's physical occupancy rate; avoid isolated single-tenant islands in deserted plazas.",
+          "Verify that the tenant's security deposit is credited or adjusted in full at closing.",
+        ],
+        googleProfileCard: {
+          businessName: "Vedang Properties",
+          ratingText: "5.0 ★ Rating on Google (Verified Commercial Advisory Desk)",
+          address:
+            "#171, Second Floor, MCC-2, GMADA Aerocity, Airport Road, Mohali, Punjab 140306",
+          profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
+          directionsUrl:
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          badge: "Verified Airport Road Commercial Real Estate Desk",
+        },
+      },
+    ],
+    sources: [
+      {
+        label: "Punjab RERA Official Portal (Project & Agent Clearances)",
+        href: "https://rera.punjab.gov.in/",
+      },
+      {
+        label: "PUDA / GMADA Official Citizen Portal (NDC & Ownership Transfer)",
+        href: "https://puda.gov.in/",
+      },
+      {
+        label: "PSPCL Commercial Electricity Tariff Schedule",
+        href: "https://www.pspcl.in/",
+      },
+      {
+        label: "Municipal Corporation Mohali (Commercial Property Tax)",
+        href: "https://mcmohali.punjab.gov.in/",
+      },
+    ],
+    map: {
+      title: "Commercial Corridors: PR-7 Airport Road & CP67 Mohali",
+      query: "PR-7 Airport Road Mohali commercial real estate",
+      href: "https://www.google.com/maps/search/?api=1&query=PR-7+Airport+Road+Mohali+commercial",
+    },
+    faqs: [
+      {
+        question:
+          "What is the average net rental yield for pre-leased commercial property in Mohali?",
+        answer:
+          "Net rental yields for pre-leased commercial property in Mohali typically range from 6.0% to 8.5% per annum. Landmark destination retail in CP67 Mall yields between 5.75% and 6.50% net due to supreme capital preservation and lower risk. High-street commercial SCO floors along PR-7 Airport Road and Sector 82 deliver between 6.50% and 8.00% true net in-hand returns, supplemented by 8% to 12% annual capital appreciation.",
+      },
+      {
+        question:
+          "What happens if a corporate tenant vacates before the lease expiry?",
+        answer:
+          "If a corporate tenant vacates during the contractual lock-in period (typically 3 years), they are legally obligated to pay the rental dues for the remaining unexpired lock-in term or forfeit their 3-to-6-month security deposit as liquidated damages. After the lock-in expires, tenants must serve a 3-to-6-month contractual notice period, providing the property owner sufficient time to market and re-lease the premises.",
+      },
+      {
+        question:
+          "Who is responsible for paying Common Area Maintenance (CAM) and Municipal Property Tax?",
+        answer:
+          "Under standard commercial lease deeds in Mohali, 100% of Common Area Maintenance (CAM), power backup, and security charges are paid directly by the tenant to the facility management agency. Municipal Corporation Mohali commercial property tax is generally paid by the property owner, though premium commercial lease agreements can be structured to pass local commercial property taxes to the tenant.",
+      },
+      {
+        question:
+          "Can Non-Resident Indians (NRIs) legally buy pre-leased commercial property in Mohali?",
+        answer:
+          "Yes. Under RBI and FEMA regulations, NRIs and OCIs can freely acquire commercial real estate across Punjab without prior RBI approval. Rental proceeds are deposited into an NRO bank account and can be repatriated overseas up to USD 1 Million per financial year upon filing Form 15CA (online self-declaration) and Form 15CB (Chartered Accountant certification).",
+      },
+      {
+        question:
+          "How is commercial rental income taxed under GST in Punjab?",
+        answer:
+          "Commercial renting attracts 18% Goods and Services Tax (GST). If the landlord's total annual turnover from taxable services exceeds ₹20 Lakhs, obtaining a GST registration is mandatory. The 18% GST is billed over and above the base monthly rent and collected from the tenant. Registered corporate tenants claim this 18% GST back as an Input Tax Credit (ITC), meaning it does not increase their operational expense.",
+      },
+      {
+        question:
+          "How can an investor verify that a pre-leased commercial offer is genuine and not a builder trap?",
+        answer:
+          "Always demand: (1) A certified copy of the registered lease deed stamped by the Sub-Registrar under Section 17, (2) The tenant corporate entity's bank account statement showing at least 6 months of cleared rental payments, (3) The GMADA Occupation Certificate (OC) confirming legal occupancy, and (4) An independent rent-per-sq-ft survey of adjoining operational SCO units to verify that the advertised rent is consistent with prevailing open-market rates.",
+      },
+      {
+        question:
+          "What are the GMADA commercial transfer charges for SCOs in Mohali in 2026?",
+        answer:
+          "GMADA commercial transfer charges depend on whether the SCO is allotted directly by GMADA or in an approved private township (like JLPL or Wave Estate). For GMADA urban estates, transfer fees are calculated per square yard (ranging from ₹1,000 to ₹3,500/sq yd plus applicable administrative cess) alongside mandatory generation of an online No Dues Certificate (NDC) and clearance of all commercial ground rents.",
+      },
+      {
+        question:
+          "Is an unregistered Agreement to Lease legally valid for commercial properties in Punjab?",
+        answer:
+          "No. Under Section 17(1)(d) of the Indian Registration Act, 1908, any lease of immovable property exceeding one year (or reserving a yearly rent) must be compulsorily registered with the local Sub-Registrar. An unregistered lease agreement is inadmissible as primary evidence under Section 49 and leaves the property owner completely vulnerable during tenancy disputes or rent recovery proceedings.",
+      },
+    ],
+  },
+  {
     slug: "gmada-it-city-mohali-plot-rates-commercial-investment-guide",
     category: "Buyer Guide",
     title:
