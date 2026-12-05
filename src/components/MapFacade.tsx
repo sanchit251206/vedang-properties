@@ -84,6 +84,8 @@ export function MapFacade({
         <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
           {allowInteractive && (
             <button
+              data-analytics-action="map_load"
+              data-analytics-placement="map_preview"
               type="button"
               onClick={() => setIsLiveLoaded(true)}
               className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-md bg-[#d6a74e] px-3.5 py-2 text-xs font-semibold text-[#102f33] shadow-md transition hover:bg-[#e0b862] focus:outline-none focus:ring-4 focus:ring-[#d6a74e]/30"
@@ -96,6 +98,8 @@ export function MapFacade({
 
           <a
             href={directMapUrl}
+            data-analytics-action="map_open"
+            data-analytics-placement="map_preview"
             target="_blank"
             rel="noreferrer"
             className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-md border border-white/40 bg-black/40 px-3.5 py-2 text-xs font-semibold text-white backdrop-blur shadow-md transition hover:border-white hover:bg-white/20 focus:outline-none focus:ring-4 focus:ring-white/20"

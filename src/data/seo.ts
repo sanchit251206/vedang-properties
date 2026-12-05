@@ -14,6 +14,30 @@ export const siteUrl =
 
 export const absoluteUrl = (path: string) => new URL(path, siteUrl).toString();
 
+export const discoverRobotsMetadata = {
+  index: true,
+  follow: true,
+  "max-image-preview": "large" as const,
+  "max-snippet": -1,
+  "max-video-preview": -1,
+  googleBot: {
+    index: true,
+    follow: true,
+    "max-image-preview": "large" as const,
+    "max-snippet": -1,
+    "max-video-preview": -1,
+  },
+};
+
+export const rssFeedAlternateTypes = {
+  "application/rss+xml": [
+    {
+      url: "/feed.xml",
+      title: "Vedang Properties — Mohali Real Estate Guides & Market Notes RSS",
+    },
+  ],
+};
+
 export const coreSeoKeywords = [
   "Vedang Properties",
   "property consultants in Mohali",

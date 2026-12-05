@@ -6,7 +6,13 @@ import { MapFacade } from "@/components/MapFacade";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { articles, contact } from "@/data/site";
-import { absoluteUrl, coreSeoKeywords } from "@/data/seo";
+import {
+  absoluteUrl,
+  coreSeoKeywords,
+  discoverRobotsMetadata,
+  rssFeedAlternateTypes,
+  siteUrl,
+} from "@/data/seo";
 
 type BlogArticlePageProps = {
   params: Promise<{
@@ -37,12 +43,26 @@ export async function generateMetadata({
 
   const metaTitle = article.metaTitle || article.title;
   const metaDescription = article.metaDescription || article.excerpt;
+  const parsedPublished = new Date(article.date);
+  const publishedTime = !Number.isNaN(parsedPublished.getTime())
+    ? parsedPublished.toISOString()
+    : undefined;
+  const parsedModified = article.updatedDate
+    ? new Date(article.updatedDate)
+    : parsedPublished;
+  const modifiedTime = !Number.isNaN(parsedModified.getTime())
+    ? parsedModified.toISOString()
+    : publishedTime;
+  const authorName = article.author || "Vedang Properties";
 
   return {
     title: metaTitle,
     description: metaDescription,
+    robots: discoverRobotsMetadata,
+    authors: [{ name: authorName, url: absoluteUrl("/about") }],
     alternates: {
       canonical: `/blog/${article.slug}`,
+      types: rssFeedAlternateTypes,
     },
     keywords: [
       ...coreSeoKeywords,
@@ -55,6 +75,11 @@ export async function generateMetadata({
       title: `${metaTitle} | Vedang Properties`,
       description: metaDescription,
       type: "article",
+      publishedTime,
+      modifiedTime,
+      section: article.category,
+      tags: article.tags,
+      authors: [authorName],
       url: `/blog/${article.slug}`,
       images: [
         {
@@ -86,6 +111,13 @@ export default async function BlogArticlePage({
   const isoDate = !Number.isNaN(parsedDate.getTime())
     ? parsedDate.toISOString()
     : undefined;
+  const parsedUpdated = article.updatedDate
+    ? new Date(article.updatedDate)
+    : parsedDate;
+  const modifiedIsoDate = !Number.isNaN(parsedUpdated.getTime())
+    ? parsedUpdated.toISOString()
+    : isoDate;
+  const authorName = article.author || "Vedang Properties";
 
   const whatsappHref = `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(
     whatsappText,
@@ -107,21 +139,27 @@ export default async function BlogArticlePage({
         },
         headline: article.title,
         description: article.metaDescription || article.excerpt,
-        image: absoluteUrl(article.image),
+        image: [absoluteUrl(article.image)],
         datePublished: isoDate,
-        dateModified: isoDate,
+        dateModified: modifiedIsoDate,
+        inLanguage: "en-IN",
+        isAccessibleForFree: true,
         author: {
           "@type": "Organization",
-          name: "Vedang Properties",
-          url: absoluteUrl("/"),
+          "@id": `${siteUrl}/#localbusiness`,
+          name: authorName,
+          url: absoluteUrl("/about"),
         },
         publisher: {
           "@type": "Organization",
+          "@id": `${siteUrl}/#localbusiness`,
           name: "Vedang Properties",
           url: absoluteUrl("/"),
           logo: {
             "@type": "ImageObject",
             url: absoluteUrl("/images/vedang-logo-mark.png"),
+            width: 260,
+            height: 252,
           },
         },
         mainEntityOfPage: {
@@ -175,7 +213,7 @@ export default async function BlogArticlePage({
   };
 
   if (article.faqs && article.faqs.length > 0) {
-    (jsonLd["@graph"] as any[]).push({
+    (jsonLd["@graph"] as Record<string, unknown>[]).push({
       "@type": "FAQPage",
       "@id": `${articleUrl}#faq`,
       mainEntity: article.faqs.map((faq) => ({
@@ -221,6 +259,18 @@ export default async function BlogArticlePage({
               <p className="mt-6 max-w-3xl text-lg leading-8 text-white/75">
                 {article.excerpt}
               </p>
+              {article.webStorySlug ? (
+                <div className="mt-6 flex flex-wrap items-center gap-3">
+                  <a
+                    href={`/web-stories/${article.webStorySlug}`}
+                    data-analytics-placement="article_hero"
+                    className="inline-flex min-h-11 items-center gap-2 rounded-md bg-[#d6a74e] px-4 py-2.5 text-sm font-bold text-[#10383a] shadow-sm transition hover:bg-[#e0b862]"
+                  >
+                    <StoryDeckIcon />
+                    <span>Open Web Story</span>
+                  </a>
+                </div>
+              ) : null}
             </div>
 
             <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-white/10">
@@ -237,22 +287,11 @@ export default async function BlogArticlePage({
         </section>
 
         <section className="py-12 md:py-16">
-          <div className="mx-auto grid max-w-7xl gap-8 px-5 lg:grid-cols-[minmax(0,760px)_320px] md:px-8">
-            <div className="rounded-lg border border-black/10 bg-white p-6 shadow-sm md:p-8">
-              <div className="flex flex-wrap gap-2">
-                {article.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="rounded-md bg-[#edf3ef] px-2.5 py-1 text-xs font-semibold text-[#285846]"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-
-              <div className="mt-8 grid gap-9">
+          <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-5 md:px-8 lg:grid-cols-[minmax(0,760px)_320px]">
+            <div className="min-w-0 rounded-lg border border-black/10 bg-white p-5 shadow-sm sm:p-6 md:p-8">
+              <div className="grid grid-cols-1 gap-9">
                 {article.sections.map((section) => (
-                  <section key={section.heading}>
+                  <section key={section.heading} className="min-w-0">
                     <h2 className="text-2xl font-bold text-[#10383a]">
                       {section.heading}
                     </h2>
@@ -264,6 +303,83 @@ export default async function BlogArticlePage({
                         {paragraph}
                       </p>
                     ))}
+                    {section.table ? (
+                      <div className="mt-6">
+                        <div
+                          className="overflow-x-auto rounded-xl border border-slate-200 focus-visible:outline-2 focus-visible:outline-[#10383a]"
+                          role="region"
+                          aria-label={section.table.caption || section.heading}
+                          tabIndex={0}
+                        >
+                          <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
+                            {section.table.caption ? (
+                              <caption className="bg-[#edf3ef] px-4 py-3 text-left font-semibold text-[#10383a]">
+                                {section.table.caption}
+                              </caption>
+                            ) : null}
+                            <thead>
+                              <tr className="bg-[#10383a] text-white">
+                                {section.table.headers.map((header) => (
+                                  <th
+                                    key={header}
+                                    scope="col"
+                                    className="px-4 py-3 text-xs font-bold uppercase tracking-wider"
+                                  >
+                                    {header}
+                                  </th>
+                                ))}
+                              </tr>
+                            </thead>
+                            <tbody className="divide-y divide-slate-200">
+                              {section.table.rows.map((row, rowIndex) => (
+                                <tr
+                                  key={`${section.heading}-row-${rowIndex}`}
+                                  className={
+                                    rowIndex % 2 === 0 ? "bg-white" : "bg-[#faf8f2]"
+                                  }
+                                >
+                                  {row.map((cell, cellIndex) => (
+                                    <td
+                                      key={`${section.heading}-row-${rowIndex}-cell-${cellIndex}`}
+                                      className={`px-4 py-3 align-top leading-6 ${
+                                        cellIndex === 0
+                                          ? "font-semibold text-[#10383a]"
+                                          : "text-slate-700"
+                                      }`}
+                                    >
+                                      {cell}
+                                    </td>
+                                  ))}
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                        {section.table.note ? (
+                          <p className="mt-2 text-xs leading-5 text-slate-500">
+                            {section.table.note}
+                          </p>
+                        ) : null}
+                      </div>
+                    ) : null}
+                    {section.callout ? (
+                      <div
+                        className={`mt-6 rounded-lg border-l-4 p-4 sm:p-5 ${
+                          section.callout.tone === "warning"
+                            ? "border-[#b85f45] bg-[#fdf6f3]"
+                            : section.callout.tone === "tip"
+                              ? "border-[#10383a] bg-[#edf3ef]"
+                              : "border-[#d6a74e] bg-[#fbf8ed]"
+                        }`}
+                      >
+                        <p className="text-sm font-bold text-[#10383a]">
+                          {section.callout.title}
+                        </p>
+                        <p className="mt-1.5 text-sm leading-6 text-slate-800">
+                          {section.callout.body}
+                        </p>
+                      </div>
+                    ) : null}
                     {section.bullets ? (
                       <ul className="mt-4 grid gap-3">
                         {section.bullets.map((bullet) => (
@@ -354,6 +470,7 @@ export default async function BlogArticlePage({
                           {section.googleProfileCard.reviewsUrl ? (
                             <a
                               href={section.googleProfileCard.reviewsUrl}
+                              data-analytics-action="google_reviews"
                               target="_blank"
                               rel="noreferrer"
                               className="inline-flex h-9 items-center gap-1.5 rounded-md border border-slate-300 bg-white px-3.5 text-xs font-semibold text-[#10383a] transition hover:border-[#d6a74e] hover:bg-[#f7f3e8]"
@@ -394,6 +511,7 @@ export default async function BlogArticlePage({
                           </div>
                           <a
                             href={section.downloadCard.fileUrl}
+                            data-analytics-placement="article_download"
                             download={section.downloadCard.fileName}
                             target="_blank"
                             rel="noopener noreferrer"
@@ -448,6 +566,62 @@ export default async function BlogArticlePage({
                     ) : null}
                   </section>
                 ))}
+              </div>
+
+              <div className="mt-10 space-y-6 border-t border-slate-200/80 pt-8">
+                {article.keyTakeaways && article.keyTakeaways.length > 0 ? (
+                  <div className="rounded-xl border border-[#d6a74e]/50 bg-gradient-to-br from-[#fdfbf4] to-[#f7f0dc] p-5 md:p-6">
+                    <h2 className="text-base font-bold text-[#10383a]">Key takeaways</h2>
+                    <ul className="mt-4 grid gap-2.5">
+                      {article.keyTakeaways.map((takeaway) => (
+                        <li key={takeaway} className="flex items-start gap-2.5">
+                          <span className="mt-0.5 text-[#10383a]">
+                            <CheckCircleIcon />
+                          </span>
+                          <span className="text-sm leading-6 font-medium text-slate-900">
+                            {takeaway}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
+
+                <div className="flex items-start gap-3 rounded-xl border border-[#10383a]/15 bg-[#faf8f2] p-4">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#10383a] text-[#d6a74e]">
+                    <VerifiedShieldIcon />
+                  </div>
+                  <div>
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold text-slate-800">
+                      <span>Published by</span>
+                      <Link
+                        href="/about"
+                        className="font-bold text-[#10383a] underline decoration-[#d6a74e] underline-offset-4 hover:text-[#b85f45]"
+                      >
+                        {authorName}
+                      </Link>
+                      <span className="text-slate-300">•</span>
+                      <span className="text-slate-600">{contact.addressShort}</span>
+                    </div>
+                    <p className="mt-1 text-xs leading-5 text-slate-600">
+                      Published {article.date}
+                      {article.updatedDate ? ` • Updated ${article.updatedDate}` : ""}
+                    </p>
+                  </div>
+                </div>
+
+                {article.tags.length > 0 ? (
+                  <div className="flex flex-wrap gap-2">
+                    {article.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-md bg-[#edf3ef] px-2.5 py-1 text-xs font-semibold text-[#285846]"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                ) : null}
               </div>
 
               {article.faqs && article.faqs.length > 0 ? (
@@ -776,6 +950,61 @@ function MasterMapIcon() {
       <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
       <line x1="9" y1="3" x2="9" y2="18" />
       <line x1="15" y1="6" x2="15" y2="21" />
+    </svg>
+  );
+}
+
+function VerifiedShieldIcon() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      className="h-5 w-5 shrink-0"
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="2"
+    >
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      <path d="m9 12 2 2 4-4" />
+    </svg>
+  );
+}
+
+function CheckCircleIcon() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      className="h-5 w-5 shrink-0"
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="2"
+    >
+      <circle cx="12" cy="12" r="10" />
+      <path d="m9 12 2 2 4-4" />
+    </svg>
+  );
+}
+
+function StoryDeckIcon() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      className="h-4 w-4 shrink-0"
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="2"
+    >
+      <rect x="7" y="2" width="10" height="20" rx="2" />
+      <path d="M3 6v12" />
+      <path d="M21 6v12" />
     </svg>
   );
 }

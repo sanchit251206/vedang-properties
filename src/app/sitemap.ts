@@ -3,6 +3,7 @@ import { areaGuides } from "@/data/areas";
 import { listings } from "@/data/listings";
 import { serviceGuides } from "@/data/services";
 import { articles } from "@/data/site";
+import { webStories } from "@/data/webStories";
 import { absoluteUrl } from "@/data/seo";
 
 // lastModified is only set where a real date is known (articles). Setting every
@@ -37,6 +38,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: absoluteUrl("/listings"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: absoluteUrl("/master-plans"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -78,7 +84,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...articles.map((article) => ({
       url: absoluteUrl(`/blog/${article.slug}`),
-      lastModified: articleDate(article.date),
+      lastModified: articleDate(article.updatedDate || article.date),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+    {
+      url: absoluteUrl("/web-stories"),
+      lastModified: articleDate(
+        webStories.map((story) => story.date).sort().at(-1) || "",
+      ),
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+    },
+    ...webStories.map((story) => ({
+      url: absoluteUrl(`/web-stories/${story.slug}`),
+      lastModified: articleDate(story.date),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),

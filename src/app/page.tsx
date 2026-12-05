@@ -9,7 +9,11 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { areaGuides } from "@/data/areas";
 import { listings } from "@/data/listings";
 import { contact, featuredArticles } from "@/data/site";
-import { coreSeoKeywords } from "@/data/seo";
+import {
+  coreSeoKeywords,
+  discoverRobotsMetadata,
+  rssFeedAlternateTypes,
+} from "@/data/seo";
 
 const whatsappText =
   "Hello Vedang Properties, I want help comparing property options in Mohali.";
@@ -20,7 +24,9 @@ export const metadata: Metadata = {
     "Vedang Properties is a Mohali property consultant for residential homes, plots, commercial property, seller enquiries, and site-visit guidance across Aerocity, IT City, Kharar, Zirakpur, and New Chandigarh.",
   alternates: {
     canonical: "/",
+    types: rssFeedAlternateTypes,
   },
+  robots: discoverRobotsMetadata,
   keywords: coreSeoKeywords,
 };
 
@@ -75,12 +81,14 @@ const googleProfileActions = [
   },
   {
     title: "Read Google reviews",
+    analyticsAction: "google_reviews",
     copy: "Check Vedang Properties on Google before you call.",
     href: contact.googleMapsUrl,
     icon: StarIcon,
   },
   {
     title: "Review on Google",
+    analyticsAction: "google_reviews",
     copy: "Share feedback after a completed visit or consultation.",
     href: contact.googleReviewUrl,
     icon: EditIcon,
@@ -169,6 +177,7 @@ export default function Home() {
                 return (
                   <a
                     key={action.title}
+                    data-analytics-action={action.analyticsAction}
                     href={action.href}
                     target="_blank"
                     rel="noreferrer"
@@ -306,15 +315,24 @@ export default function Home() {
               title="Coverage across Mohali, Aerocity, IT City, and Tricity corridors"
               copy="Each area is compared by access, budget fit, daily convenience, and the buyer's purpose. These maps help visitors quickly understand the local focus."
             />
-            <a
-              href={whatsappHref}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-[#b85f45] px-5 text-base font-semibold text-white transition hover:bg-[#984a35] focus:outline-none focus:ring-4 focus:ring-[#b85f45]/25"
-            >
-              <MessageIcon />
-              Discuss an area
-            </a>
+            <div className="flex flex-wrap gap-3">
+              <Link
+                href="/master-plans"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-md border-2 border-[#10383a] bg-[#f7f3e8] px-5 text-base font-semibold text-[#10383a] transition hover:bg-[#10383a] hover:text-white"
+              >
+                All 9 GMADA Map PDFs
+                <ArrowIcon />
+              </Link>
+              <a
+                href={whatsappHref}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-[#b85f45] px-5 text-base font-semibold text-white transition hover:bg-[#984a35] focus:outline-none focus:ring-4 focus:ring-[#b85f45]/25"
+              >
+                <MessageIcon />
+                Discuss an area
+              </a>
+            </div>
           </div>
 
           <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -440,13 +458,21 @@ export default function Home() {
               title="Useful Mohali property notes, without hype"
               copy="Practical buyer education, owner checklists, and official-source reminders for people comparing Mohali and Tricity property options."
             />
-            <Link
-              href="/blog"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-[#10383a] px-5 text-base font-semibold text-white transition hover:bg-[#0c2b2d] focus:outline-none focus:ring-4 focus:ring-[#10383a]/25"
-            >
-              View all articles
-              <ArrowIcon />
-            </Link>
+            <div className="flex shrink-0 flex-wrap gap-3" data-analytics-placement="home_articles">
+              <Link
+                href="/blog"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-[#10383a] px-5 text-base font-semibold text-white transition hover:bg-[#0c2b2d] focus-visible:ring-4 focus-visible:ring-[#10383a]/25"
+              >
+                View all articles
+                <ArrowIcon />
+              </Link>
+              <Link
+                href="/web-stories"
+                className="inline-flex min-h-12 items-center justify-center rounded-md border border-[#10383a]/35 px-5 text-base font-semibold text-[#10383a] transition hover:bg-[#edf3ef] focus-visible:ring-4 focus-visible:ring-[#10383a]/25"
+              >
+                Web Stories
+              </Link>
+            </div>
           </div>
 
           <div className="mt-10 grid gap-5 lg:grid-cols-3">
@@ -490,7 +516,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="contact" className="reveal bg-[#102f33] py-16 text-white md:py-20">
+      <section id="contact" data-analytics-placement="home_contact" className="reveal bg-[#102f33] py-16 text-white md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 md:grid-cols-[0.9fr_1.1fr] md:px-8">
           <div>
             <p className="text-sm font-semibold uppercase text-[#d6a74e]">
@@ -532,6 +558,7 @@ export default function Home() {
               </a>
               <a
                 href={contact.googleMapsUrl}
+                data-analytics-action="google_reviews"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-white/30 px-5 text-base font-semibold text-white transition hover:border-white hover:bg-white/10"
@@ -542,7 +569,7 @@ export default function Home() {
             </div>
           </div>
 
-          <LeadForm whatsappNumber={contact.whatsapp} />
+          <LeadForm whatsappNumber={contact.whatsapp} placement="home_contact" />
         </div>
       </section>
 
@@ -619,7 +646,7 @@ function HeroSection({ whatsappHref }: { whatsappHref: string }) {
           </div>
 
           <div className="lg:self-center">
-            <LeadForm whatsappNumber={contact.whatsapp} compact />
+            <LeadForm whatsappNumber={contact.whatsapp} compact placement="home_hero" />
           </div>
         </div>
       </div>

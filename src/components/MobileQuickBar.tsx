@@ -11,6 +11,7 @@ export function MobileQuickBar() {
   return (
     <div
       aria-label="Mobile quick actions"
+      data-analytics-placement="mobile_quick_bar"
       className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 px-3 py-2 shadow-[0_-4px_16px_rgba(0,0,0,0.08)] backdrop-blur-md lg:hidden"
     >
       <div className="mx-auto flex max-w-lg items-center justify-between gap-2">

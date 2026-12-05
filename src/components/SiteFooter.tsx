@@ -126,8 +126,18 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/master-plans" className="transition hover:text-white">
+                  Master Plans &amp; 9 Map PDFs
+                </Link>
+              </li>
+              <li>
                 <Link href="/blog" className="transition hover:text-white">
                   Articles & Checklists
+                </Link>
+              </li>
+              <li>
+                <Link href="/web-stories" className="transition hover:text-white">
+                  Visual Web Stories
                 </Link>
               </li>
               <li>

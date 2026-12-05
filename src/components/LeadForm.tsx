@@ -2,10 +2,12 @@
 
 import { FormEvent, useState } from "react";
 import Link from "next/link";
+import { trackSiteEvent } from "@/data/analytics";
 
 type LeadFormProps = {
   whatsappNumber: string;
   compact?: boolean;
+  placement?: string;
 };
 
 type LeadState = {
@@ -26,7 +28,7 @@ const initialState: LeadState = {
   phone: "",
 };
 
-export function LeadForm({ whatsappNumber, compact = false }: LeadFormProps) {
+export function LeadForm({ whatsappNumber, compact = false, placement = "enquiry_form" }: LeadFormProps) {
   const [lead, setLead] = useState<LeadState>(initialState);
 
   function updateLead(field: keyof LeadState, value: string) {
@@ -39,6 +41,9 @@ export function LeadForm({ whatsappNumber, compact = false }: LeadFormProps) {
     const formData = new FormData(event.currentTarget);
     const honeypot = String(formData.get("hp_field") ?? "");
     const sourcePage = window.location.pathname;
+    if (honeypot) return;
+
+    trackSiteEvent("enquiry_submit", { cta_placement: placement });
 
     // Save the lead on the server first so it is not lost if the visitor never
     // sends the WhatsApp message. keepalive lets the request finish even though

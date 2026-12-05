@@ -38,6 +38,7 @@ export function SiteHeader({ variant = "hero" }: SiteHeaderProps) {
   const navLinks = [
     { label: "About", href: "/about" },
     { label: "Listings", href: "/listings" },
+    { label: "Master Plans", href: "/master-plans" },
     { label: "Services", href: "/#property-types" },
     { label: "Areas", href: "/#areas" },
     { label: "Blog", href: "/blog" },

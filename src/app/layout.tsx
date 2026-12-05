@@ -1,18 +1,33 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import Script from "next/script";
 import { MobileQuickBar } from "@/components/MobileQuickBar";
+import { SiteAnalytics } from "@/components/SiteAnalytics";
 import { businessHours, contact } from "@/data/site";
-import { absoluteUrl, coreSeoKeywords, siteUrl } from "@/data/seo";
+import { webStories } from "@/data/webStories";
+import {
+  absoluteUrl,
+  coreSeoKeywords,
+  discoverRobotsMetadata,
+  rssFeedAlternateTypes,
+  siteUrl,
+} from "@/data/seo";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin"],
+const inter = localFont({
+  src: "./fonts/InterVariable.woff2",
+  weight: "100 900",
   display: "swap",
   variable: "--font-inter",
 });
 
-const googleAnalyticsMeasurementId = "G-RK86ELKQ6C";
+const configuredAnalyticsId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim();
+const googleAnalyticsMeasurementId =
+  configuredAnalyticsId ?? (process.env.NODE_ENV === "production" ? "G-RK86ELKQ6C" : "");
+const analyticsEnabled = /^G-[A-Z0-9]+$/.test(googleAnalyticsMeasurementId);
+const storyArticlePaths = Object.fromEntries(
+  webStories.map((story) => [story.slug, `/blog/${story.articleSlug}`]),
+);
 
 export const viewport: Viewport = {
   themeColor: "#102f33",
@@ -124,6 +139,10 @@ export const metadata: Metadata = {
   description:
     "Vedang Properties helps buyers, sellers, and investors compare residential, plot, and commercial property options with local property consultants in Mohali.",
   keywords: coreSeoKeywords,
+  robots: discoverRobotsMetadata,
+  alternates: {
+    types: rssFeedAlternateTypes,
+  },
   openGraph: {
     title: "Property Consultants in Mohali | Vedang Properties",
     description:
@@ -174,6 +193,24 @@ export default function RootLayout({
       className={`h-full antialiased ${inter.variable}`}
       suppressHydrationWarning
     >
+      {analyticsEnabled ? (
+        <Script id="google-analytics-config" strategy="beforeInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function gtag(){window.dataLayer.push(arguments);};
+            window.gtag('js', new Date());
+            var gaId = ${JSON.stringify(googleAnalyticsMeasurementId)};
+            var canonicalHost = ${JSON.stringify(new URL(siteUrl).hostname.replace(/^www\./, ""))};
+            var currentHost = location.hostname.startsWith('www.') ? location.hostname.slice(4) : location.hostname;
+            var isCanonicalHost = currentHost === canonicalHost;
+            if (isCanonicalHost || ${Boolean(configuredAnalyticsId)}) {
+              window.gtag('config', gaId, {allow_google_signals: false, allow_ad_personalization_signals: false});
+            } else {
+              window['ga-disable-' + gaId] = true;
+            }
+          `}
+        </Script>
+      ) : null}
       <body
         className="flex min-h-full flex-col pb-16 font-sans lg:pb-0"
         suppressHydrationWarning
@@ -184,18 +221,13 @@ export default function RootLayout({
             __html: JSON.stringify([localBusinessJsonLd, websiteJsonLd]),
           }}
         />
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsMeasurementId}`}
-          strategy="lazyOnload"
-        />
-        <Script id="google-analytics" strategy="lazyOnload">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){window.dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${googleAnalyticsMeasurementId}');
-          `}
-        </Script>
+        {analyticsEnabled ? (
+          <Script
+            src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsMeasurementId}`}
+            strategy="afterInteractive"
+          />
+        ) : null}
+        <SiteAnalytics storyArticlePaths={storyArticlePaths} />
         {children}
         <MobileQuickBar />
       </body>

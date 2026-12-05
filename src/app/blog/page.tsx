@@ -4,7 +4,12 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { articles, contact, officialSourceLinks } from "@/data/site";
-import { absoluteUrl, coreSeoKeywords } from "@/data/seo";
+import {
+  absoluteUrl,
+  coreSeoKeywords,
+  discoverRobotsMetadata,
+  rssFeedAlternateTypes,
+} from "@/data/seo";
 
 export const metadata: Metadata = {
   title: "Mohali Property Guides and Real Estate Articles",
@@ -12,7 +17,9 @@ export const metadata: Metadata = {
     "Practical Mohali property guides, buyer checklists, seller notes, and area comparisons from Vedang Properties, property consultants in Mohali.",
   alternates: {
     canonical: "/blog",
+    types: rssFeedAlternateTypes,
   },
+  robots: discoverRobotsMetadata,
   keywords: [
     ...coreSeoKeywords,
     "Mohali property guide",
@@ -100,6 +107,20 @@ export default function BlogPage() {
             property consultants, and real estate options across Mohali and
             Tricity.
           </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link
+              href="/web-stories"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              Visual Web Stories →
+            </Link>
+            <Link
+              href="/master-plans"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-white/25 bg-white/10 px-4 text-xs font-bold uppercase tracking-wider text-white transition hover:border-[#d6a74e] hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              Master Plans Hub (9 PDFs) →
+            </Link>
+          </div>
         </div>
       </section>
 

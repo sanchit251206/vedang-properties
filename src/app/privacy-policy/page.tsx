@@ -213,10 +213,11 @@ export default function PrivacyPolicyPage() {
                 5. Cookies and Google Analytics
               </h2>
               <p className="mt-3">
-                Our website uses standard cookies and Google Analytics 4
-                (Measurement ID: G-RK86ELKQ6C) to gather aggregated, non-personally
-                identifiable traffic metrics. You can control or disable cookies
-                through your browser settings at any time.
+                We use cookies and Google Analytics 4 to understand how visitors
+                use the site, including which pages they view and which contact,
+                download, and Web Story links they use. Our website’s analytics
+                events do not include enquiry form values or WhatsApp message
+                text. You can control cookies through your browser settings.
               </p>
             </div>
 
