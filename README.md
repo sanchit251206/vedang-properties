@@ -28,7 +28,7 @@ With the local server running, open `/blog` for the articles or `/web-stories` f
 
 | Event | What it records | Detail available in reports |
 | --- | --- | --- |
-| `site_cta_click` | Clicks on call, WhatsApp, contact, map, directions, Google profile and review links, plus listing, article, Web Story, and PDF links | `cta_action`, `cta_placement`, and `cta_target` for content links |
+| `site_cta_click` | Clicks on call, WhatsApp, contact, map, directions, Google profile and review links, plus calculator, listing, article, Web Story, and PDF links | `cta_action` (including `calculator_open`), `cta_placement`, and `cta_target` for content links |
 | `enquiry_submit` | A visitor submits the website enquiry form, which attempts to open WhatsApp | `cta_placement` |
 | `story_article_visit` | The destination article loads via the final Web Story link | `story_slug` |
 

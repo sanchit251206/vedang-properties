@@ -6,9 +6,9 @@ import { contact } from "@/data/site";
 import { absoluteUrl } from "@/data/seo";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Vedang Properties Mohali",
+  title: "Privacy Policy & Data Protection",
   description:
-    "Read the Privacy Policy of Vedang Properties. Learn how we handle your personal data, lead inquiries, communication, and rights under Indian data protection laws.",
+    "Privacy Policy of Vedang Properties, Mohali: how property enquiry details, contact consent, analytics, and user rights are handled safely.",
   alternates: {
     canonical: "/privacy-policy",
   },

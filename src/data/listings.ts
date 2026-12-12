@@ -5,6 +5,16 @@ export type ListingFact = {
   value: string;
 };
 
+export type ListingCompliance = {
+  type: "Punjab RERA Record" | "GMADA Allotment" | "Revenue & CLU Check";
+  registrationNumber?: string;
+  promoterName?: string;
+  authorityLabel: string;
+  verificationPortalLabel: string;
+  verificationPortalUrl: string;
+  note: string;
+};
+
 export type PropertyListing = {
   slug: string;
   title: string;
@@ -15,6 +25,16 @@ export type PropertyListing = {
   location: string;
   locality: string;
   mapQuery: string;
+  geo: {
+    latitude: string;
+    longitude: string;
+  };
+  schemaType: "SingleFamilyResidence" | "Place";
+  additionalSchemaType?: "Apartment";
+  numberOfRooms?: number;
+  floorSizeValue: number;
+  floorSizeUnitCode: "FTK" | "YDK";
+  floorSizeText: string;
   price: string;
   priceNote: string;
   image: string;
@@ -22,53 +42,20 @@ export type PropertyListing = {
   summary: string;
   description: string[];
   facts: ListingFact[];
+  compliance: ListingCompliance;
   nearby: string[];
   verification: string[];
 };
 
+const SUMAN_RERA_RECORD =
+  "https://rera.punjab.gov.in/reraindex/PublicView/ProjectQuarterlyUpdatesSalesReport?QTRn=SecondQTR&QTRp=11721&QTRy=2025";
+const ATLANTIS_RERA_RECORD =
+  "https://rera.punjab.gov.in/pdf/registered-projects/List_of_Registered_Projects.pdf#page=110";
+const PUDA_PORTAL_URL = "https://puda.gov.in/";
+const GMADA_COLONIES_URL = "https://gmada.gov.in/en/approved-colonies";
+const PLRS_PORTAL_URL = "https://plrs.org.in/";
+
 export const listings: PropertyListing[] = [
-  {
-    slug: "green-lotus-utsav-2100-sqft-3bhk",
-    title: "3 BHK Flat at Green Lotus Utsav",
-    shortTitle: "Green Lotus Utsav · 2,100 sq ft",
-    category: "Flat",
-    status: "Ready to move",
-    transaction: "For sale",
-    location: "PR-7 Airport Road, Zirakpur",
-    locality: "Zirakpur",
-    mapQuery: "Green Lotus Utsav PR7 Zirakpur",
-    price: "On request",
-    priceNote: "Confirm the current asking price and availability before a visit.",
-    image: "/images/listings/green-lotus-utsav-2100-sqft.png",
-    imageAlt:
-      "Branded conceptual listing graphic for a 2100 sq ft 3 BHK flat at Green Lotus Utsav",
-    summary:
-      "A ready-to-move 3 BHK flat measuring approximately 2,100 sq ft on the 8th floor at Green Lotus Utsav.",
-    description: [
-      "This listing is for buyers comparing a ready-to-move three-bedroom home on the PR-7 Airport Road corridor in Zirakpur.",
-      "The exact unit condition, inclusions, maintenance position, parking, ownership documents and commercial terms should be confirmed before making a decision.",
-    ],
-    facts: [
-      { label: "Property type", value: "Residential flat" },
-      { label: "Configuration", value: "3 BHK" },
-      { label: "Size", value: "2,100 sq ft" },
-      { label: "Floor", value: "8th floor" },
-      { label: "Possession", value: "Ready to move" },
-      { label: "Transaction", value: "For sale" },
-    ],
-    nearby: [
-      "Chandigarh International Airport",
-      "Zirakpur Bus Stand and PR-7 connectivity",
-      "Paras Downtown and Cosmo Plaza",
-      "Schools, hospitals and daily-use markets across Zirakpur",
-      "Road access toward Chandigarh, Mohali and Panchkula",
-    ],
-    verification: [
-      "Confirm the exact flat number, parking allocation and included fixtures.",
-      "Check ownership, society dues, maintenance and transfer requirements.",
-      "Inspect the actual unit; the website image is a conceptual listing graphic.",
-    ],
-  },
   {
     slug: "suman-marvellous-1745-sqft-3bhk",
     title: "3 BHK Flat at Suman Marvellous",
@@ -79,10 +66,17 @@ export const listings: PropertyListing[] = [
     location: "VIP Junction Road area, Zirakpur",
     locality: "Zirakpur",
     mapQuery: "The Suman Marvelous Zirakpur",
+    geo: { latitude: "30.6512", longitude: "76.8266" },
+    schemaType: "SingleFamilyResidence",
+    additionalSchemaType: "Apartment",
+    numberOfRooms: 3,
+    floorSizeValue: 1745,
+    floorSizeUnitCode: "FTK",
+    floorSizeText: "1,745 sq ft",
     price: "Allotment price + premium",
     priceNote:
       "The complete price basis and premium must be confirmed before publishing or paying.",
-    image: "/images/listings/suman-marvellous-1745-sqft.png",
+    image: "/images/listings/suman-marvellous-1745-sqft.webp",
     imageAlt:
       "Branded conceptual listing graphic for a 1745 sq ft 3 BHK flat at Suman Marvellous",
     summary:
@@ -99,6 +93,15 @@ export const listings: PropertyListing[] = [
       { label: "Possession", value: "Confirm on enquiry" },
       { label: "Transaction", value: "For sale" },
     ],
+    compliance: {
+      type: "Punjab RERA Record",
+      registrationNumber: "PBRERA-SAS79-PR0893",
+      promoterName: "M/s Suman Divine Homes",
+      authorityLabel: "Punjab RERA: PBRERA-SAS79-PR0893",
+      verificationPortalLabel: "Open the Punjab RERA project report",
+      verificationPortalUrl: SUMAN_RERA_RECORD,
+      note: "Punjab RERA’s project report lists registration PBRERA-SAS79-PR0893 and validity through 23 December 2027. Check later filings, unit transfer consent, and amounts due.",
+    },
     nearby: [
       "Amcare Hospital and other Zirakpur healthcare options",
       "D-Mart, Best Price and local markets",
@@ -122,10 +125,16 @@ export const listings: PropertyListing[] = [
     location: "PR-7 Airport Road, Zirakpur",
     locality: "Zirakpur",
     mapQuery: "Atlantis 360 PR7 Zirakpur",
+    geo: { latitude: "30.6355", longitude: "76.8142" },
+    schemaType: "SingleFamilyResidence",
+    additionalSchemaType: "Apartment",
+    floorSizeValue: 2325,
+    floorSizeUnitCode: "FTK",
+    floorSizeText: "2,325 sq ft",
     price: "On request",
     priceNote:
       "Configuration, floor, price and current availability will be confirmed on enquiry.",
-    image: "/images/listings/atlantis-360-2325-sqft.png",
+    image: "/images/listings/atlantis-360-2325-sqft.webp",
     imageAlt:
       "Branded conceptual listing graphic for a 2325 sq ft flat at Atlantis 360",
     summary:
@@ -142,6 +151,15 @@ export const listings: PropertyListing[] = [
       { label: "Possession", value: "Confirm on enquiry" },
       { label: "Transaction", value: "For sale" },
     ],
+    compliance: {
+      type: "Punjab RERA Record",
+      registrationNumber: "PBRERA-SAS79-PR1159",
+      promoterName: "Krishna Builders & Developers",
+      authorityLabel: "Punjab RERA: PBRERA-SAS79-PR1159",
+      verificationPortalLabel: "Open Punjab RERA’s registered projects list",
+      verificationPortalUrl: ATLANTIS_RERA_RECORD,
+      note: "Punjab RERA’s 3 February 2026 list records Atlantis Three Sixty under PBRERA-SAS79-PR1159. Check the latest filing for the exact phase and tower.",
+    },
     nearby: [
       "Chandigarh International Airport",
       "PR-7 connectivity toward Aerocity and Mohali",
@@ -156,48 +174,6 @@ export const listings: PropertyListing[] = [
     ],
   },
   {
-    slug: "green-lotus-utsav-2525-sqft-3-plus-1-bhk",
-    title: "3+1 BHK Flat at Green Lotus Utsav",
-    shortTitle: "Green Lotus Utsav · 2,525 sq ft",
-    category: "Flat",
-    status: "Ready to move",
-    transaction: "For sale",
-    location: "PR-7 Airport Road, Zirakpur",
-    locality: "Zirakpur",
-    mapQuery: "Green Lotus Utsav PR7 Zirakpur",
-    price: "On request",
-    priceNote: "Confirm the current asking price and availability before a visit.",
-    image: "/images/listings/green-lotus-utsav-2525-sqft.png",
-    imageAlt:
-      "Branded conceptual listing graphic for a 2525 sq ft 3 plus 1 BHK flat at Green Lotus Utsav",
-    summary:
-      "A ready-to-move 3+1 BHK flat measuring approximately 2,525 sq ft is available on a middle floor.",
-    description: [
-      "The additional room may suit a study, guest space or another household requirement, subject to the actual approved layout and unit inspection.",
-      "Buyers should confirm the exact floor, unit condition, fixtures, parking, maintenance and transfer requirements before proceeding.",
-    ],
-    facts: [
-      { label: "Property type", value: "Residential flat" },
-      { label: "Configuration", value: "3+1 BHK" },
-      { label: "Size", value: "2,525 sq ft" },
-      { label: "Floor", value: "Middle floor" },
-      { label: "Possession", value: "Ready to move" },
-      { label: "Transaction", value: "For sale" },
-    ],
-    nearby: [
-      "Chandigarh International Airport",
-      "PR-7 connectivity toward Aerocity and Mohali",
-      "Paras Downtown, Cosmo Plaza and Elante Mall",
-      "Schools and healthcare options across the Tricity",
-      "Road access toward Chandigarh, Mohali and Panchkula",
-    ],
-    verification: [
-      "Confirm the exact flat number, floor and approved 3+1 layout.",
-      "Check ownership, parking, society dues, maintenance and transfer terms.",
-      "Inspect the actual unit; the interior shown in the website graphic is conceptual.",
-    ],
-  },
-  {
     slug: "mardapur-ghanaur-road-7-bigha-land",
     title: "7 Bigha Land at Mardapur",
     shortTitle: "Mardapur · 7 bigha",
@@ -207,9 +183,14 @@ export const listings: PropertyListing[] = [
     location: "Mardapur, Ghanaur Road, Rajpura",
     locality: "Rajpura",
     mapQuery: "Mardapur Ghanaur Road Rajpura Punjab",
+    geo: { latitude: "30.4642", longitude: "76.5974" },
+    schemaType: "Place",
+    floorSizeValue: 7056,
+    floorSizeUnitCode: "YDK",
+    floorSizeText: "7 bigha",
     price: "On request",
     priceNote: "Confirm the exact price, measurement and commercial terms on enquiry.",
-    image: "/images/listings/mardapur-ghanaur-road-7-bigha-only.png",
+    image: "/images/listings/mardapur-ghanaur-road-7-bigha-only.webp",
     imageAlt:
       "Branded conceptual listing graphic for 7 bigha of land at Mardapur on Ghanaur Road",
     summary:
@@ -226,6 +207,13 @@ export const listings: PropertyListing[] = [
       { label: "Region", value: "Rajpura" },
       { label: "Transaction", value: "For sale" },
     ],
+    compliance: {
+      type: "Revenue & CLU Check",
+      authorityLabel: "Revenue Jamabandi & CLU Check",
+      verificationPortalLabel: "Check Revenue Jamabandi on PLRS Punjab",
+      verificationPortalUrl: PLRS_PORTAL_URL,
+      note: "Raw land parcel (outside promoter group housing RERA registration). Verify Khasra-wise Fard (Jamabandi & Girdawari) on plrs.org.in, non-acquisition status, and PUDA CLU norms prior to token payment.",
+    },
     nearby: [
       "Ghanaur Road connectivity",
       "Rajpura town, markets and daily-use services",
@@ -249,9 +237,14 @@ export const listings: PropertyListing[] = [
     location: "Dharamgarh, Mohali",
     locality: "Mohali",
     mapQuery: "Dharamgarh Mohali Punjab",
+    geo: { latitude: "30.6184", longitude: "76.7621" },
+    schemaType: "Place",
+    floorSizeValue: 605,
+    floorSizeUnitCode: "YDK",
+    floorSizeText: "1 kanal (~605 sq yd)",
     price: "On request",
     priceNote: "Confirm the current price, exact site pin and ownership details.",
-    image: "/images/listings/dharamgarh-mohali-1-kanal-land.png",
+    image: "/images/listings/dharamgarh-mohali-1-kanal-land.webp",
     imageAlt:
       "Branded conceptual listing graphic for one kanal of land at Dharamgarh Mohali",
     summary:
@@ -268,6 +261,13 @@ export const listings: PropertyListing[] = [
       { label: "Exact pin", value: "Confirm on enquiry" },
       { label: "Transaction", value: "For sale" },
     ],
+    compliance: {
+      type: "Revenue & CLU Check",
+      authorityLabel: "PLRS Revenue Fard & Master Plan Check",
+      verificationPortalLabel: "Verify Khasra Record on PLRS Punjab",
+      verificationPortalUrl: PLRS_PORTAL_URL,
+      note: "Verify exact Khasra revenue trail on plrs.org.in, GMADA Master Plan / SIA notifications on gmada.gov.in, and PAPRA Section 20 sub-division limits before paying any earnest money.",
+    },
     nearby: [
       "Expo City and airport-region planning context",
       "Airport Road and Aerocity corridor",
@@ -291,9 +291,14 @@ export const listings: PropertyListing[] = [
     location: "E Block, Aerocity, Mohali",
     locality: "Mohali",
     mapQuery: "E Block Aerocity Mohali",
+    geo: { latitude: "30.6542", longitude: "76.7875" },
+    schemaType: "SingleFamilyResidence",
+    floorSizeValue: 300,
+    floorSizeUnitCode: "YDK",
+    floorSizeText: "300 sq yd",
     price: "On request",
     priceNote: "The asking price is negotiable, as stated in the supplied listing.",
-    image: "/images/listings/aerocity-e-block-300-sqyd-plot.png",
+    image: "/images/listings/aerocity-e-block-300-sqyd-plot.webp",
     imageAlt:
       "Branded conceptual listing graphic for a 300 square yard residential resale plot in E Block Aerocity Mohali",
     summary:
@@ -310,6 +315,13 @@ export const listings: PropertyListing[] = [
       { label: "Price", value: "On request · negotiable" },
       { label: "Transaction", value: "Resale" },
     ],
+    compliance: {
+      type: "GMADA Allotment",
+      authorityLabel: "GMADA Planned Sector Plot · e-Property NDC",
+      verificationPortalLabel: "Verify GMADA Allotment & NDC on PUDA Portal",
+      verificationPortalUrl: PUDA_PORTAL_URL,
+      note: "Individual GMADA-allotted sector resale plot (exempt from developer RERA marketing registration under Section 3(2)). Always inspect original GMADA Re-allotment / Conveyance Deed, UPN No Dues Certificate, and extension fee ledger via puda.gov.in.",
+    },
     nearby: [
       "Chandigarh International Airport",
       "ISBT Sector 43 Chandigarh",
@@ -333,10 +345,15 @@ export const listings: PropertyListing[] = [
     location: "Sector 83, IT City, Mohali",
     locality: "Mohali",
     mapQuery: "Sector 83 IT City Mohali Punjab",
+    geo: { latitude: "30.6596", longitude: "76.7694" },
+    schemaType: "Place",
+    floorSizeValue: 15000,
+    floorSizeUnitCode: "FTK",
+    floorSizeText: "15,000 sq ft",
     price: "On request",
     priceNote:
       "Lease rent, maintenance terms, security deposit, and lock-in period to be confirmed on enquiry based on furnishing selection.",
-    image: "/images/listings/it-city-sector-83-15000-sqft-lease.png",
+    image: "/images/listings/it-city-sector-83-15000-sqft-lease.webp",
     imageAlt:
       "Branded conceptual listing graphic for 15,000 sq ft commercial office space for lease in Sector 83 IT City Mohali",
     summary:
@@ -354,6 +371,13 @@ export const listings: PropertyListing[] = [
       { label: "Possession", value: "Available immediately" },
       { label: "Transaction", value: "For lease" },
     ],
+    compliance: {
+      type: "GMADA Allotment",
+      authorityLabel: "GMADA IT City Sector 83 · Verify OC & Usage",
+      verificationPortalLabel: "Check GMADA Citizen Services",
+      verificationPortalUrl: "https://gmada.gov.in/en/citizen-services",
+      note: "Verify GMADA Occupation Certificate, fire NOC, permitted IT/ITES commercial land-use zoning, and registered lease stamp duty requirements before signing a lease deed.",
+    },
     nearby: [
       "Chandigarh International Airport (IXC) via Airport Road",
       "Sector 82 Industrial Area & Aerocity commercial hub",
@@ -377,10 +401,15 @@ export const listings: PropertyListing[] = [
     location: "Banur–Tepla Road, near Rajpura / Mohali corridor",
     locality: "Banur",
     mapQuery: "Banur Tepla Road Punjab",
+    geo: { latitude: "30.5519", longitude: "76.7212" },
+    schemaType: "Place",
+    floorSizeValue: 5544,
+    floorSizeUnitCode: "YDK",
+    floorSizeText: "5.5 bigha",
     price: "On request",
     priceNote:
       "Confirm asking rate per bigha, total consideration, and payment timeline directly on enquiry.",
-    image: "/images/listings/banur-tepla-road-5-5-bigha-plot.png",
+    image: "/images/listings/banur-tepla-road-5-5-bigha-plot.webp",
     imageAlt:
       "Branded conceptual listing graphic for 5.5 bigha plot on Banur Tepla Road",
     summary:
@@ -398,6 +427,13 @@ export const listings: PropertyListing[] = [
       { label: "Potential use", value: "Warehousing · Industrial · Commercial · Investment" },
       { label: "Transaction", value: "For sale" },
     ],
+    compliance: {
+      type: "Revenue & CLU Check",
+      authorityLabel: "Revenue Jamabandi, NHAI Access & CLU Check",
+      verificationPortalLabel: "Check Land Records on PLRS Punjab",
+      verificationPortalUrl: PLRS_PORTAL_URL,
+      note: "Verify Khasra Jamabandi ownership on plrs.org.in, industrial/warehousing CLU eligibility under PUDA Master Plan zoning, and road-access NOC prior to transaction.",
+    },
     nearby: [
       "Banur–Tepla Road industrial and warehousing corridor",
       "Chandigarh–Patiala National Highway connectivity",
@@ -421,10 +457,15 @@ export const listings: PropertyListing[] = [
     location: "Amellia Kothi, Mohali",
     locality: "Mohali",
     mapQuery: "Amellia Kothi Mohali Punjab",
+    geo: { latitude: "30.6928", longitude: "76.7169" },
+    schemaType: "SingleFamilyResidence",
+    floorSizeValue: 150,
+    floorSizeUnitCode: "YDK",
+    floorSizeText: "150 sq yd",
     price: "On request",
     priceNote:
       "Asking price is negotiable, confirm availability and terms upon enquiry.",
-    image: "/images/listings/amellia-kothi-150-sqyd-brochure.png",
+    image: "/images/listings/amellia-kothi-150-sqyd-brochure.webp",
     imageAlt:
       "Branded conceptual listing graphic for a 150 square yard residential resale plot in Amellia Kothi Mohali",
     summary:
@@ -443,6 +484,13 @@ export const listings: PropertyListing[] = [
       { label: "Transaction", value: "Resale" },
       { label: "Proximity", value: "100m to Grecian Hospital" },
     ],
+    compliance: {
+      type: "GMADA Allotment",
+      authorityLabel: "Approved Colony / Resale Conveyance Check",
+      verificationPortalLabel: "Check GMADA Approved Colonies Directory",
+      verificationPortalUrl: GMADA_COLONIES_URL,
+      note: "Individual residential resale plot. Confirm GMADA colony approval/regularisation status on gmada.gov.in, registered Sale Deed chain, and MC property tax UPID clearance before earnest payment.",
+    },
     nearby: [
       "Grecian Super Specialty Mohali (0.1 km / 100 metres)",
       "IVY Hospital Kharar Road Mohali (0.7 km)",

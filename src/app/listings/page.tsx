@@ -5,19 +5,20 @@ import { ListingsFooter } from "@/components/ListingsFooter";
 import { ListingsHeader } from "@/components/ListingsHeader";
 import { listings } from "@/data/listings";
 import { contact } from "@/data/site";
-import { absoluteUrl } from "@/data/seo";
+import { absoluteUrl, discoverRobotsMetadata } from "@/data/seo";
 
 export const metadata: Metadata = {
   title: "Property Listings in Mohali & Tricity",
   description:
-    "Browse current flats, residential plots, commercial office spaces, and land listings from Vedang Properties across Mohali, Aerocity, IT City, Zirakpur, Banur, and Rajpura.",
+    "Browse vetted flats, GMADA Aerocity & IT City plots, commercial office spaces, and land listings from Vedang Properties in Mohali & Tricity.",
+  robots: discoverRobotsMetadata,
   alternates: { canonical: "/listings" },
   openGraph: {
     title: "Property Listings in Mohali & Tricity | Vedang Properties",
     description:
       "Current flats, plots, commercial offices, and land options with practical details, location context and direct enquiry support.",
     url: "/listings",
-    images: [absoluteUrl("/images/listings/aerocity-e-block-300-sqyd-plot.png")],
+    images: [absoluteUrl("/images/listings/aerocity-e-block-300-sqyd-plot.webp")],
   },
 };
 
@@ -64,9 +65,23 @@ export default function ListingsPage() {
             </h1>
             <p className="mt-5 max-w-3xl text-lg leading-8 text-white/75">
               Compare available flats, plots and land across Zirakpur, Mohali
-              and the Rajpura region. Each listing clearly separates supplied
-              information from details that still need confirmation.
+              and the Rajpura region. Check the project’s RERA reference or use the
+              GMADA and land-record links before you arrange a visit.
             </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link
+                href="/tools/stamp-duty-calculator"
+                className="inline-flex min-h-10 items-center rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+              >
+                Stamp Duty &amp; Registry Calculator →
+              </Link>
+              <Link
+                href="/blog/punjab-real-estate-laws-papra-rera-stamp-act-registry-guide"
+                className="inline-flex min-h-10 items-center rounded-md border border-white/25 bg-white/10 px-4 text-xs font-bold uppercase tracking-wider text-white transition hover:border-[#d6a74e] hover:bg-[#d6a74e] hover:text-[#102f33]"
+              >
+                Punjab RERA &amp; Property Laws Guide →
+              </Link>
+            </div>
           </div>
           <div className="rounded-xl border border-white/15 bg-white/8 p-5">
             <p className="text-4xl font-semibold text-[#d6a74e]">

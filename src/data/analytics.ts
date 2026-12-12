@@ -13,6 +13,7 @@ type ClickAction =
   | "story_browse"
   | "article_browse"
   | "listing_browse"
+  | "calculator_open"
   | "pdf_download";
 
 const explicitActions = new Set<string>([
@@ -76,6 +77,7 @@ export function getClickAction(element: Element, origin: string): ClickAction | 
     if (element.pathname === "/web-stories") return "story_browse";
     if (element.pathname === "/blog") return "article_browse";
     if (element.pathname === "/listings") return "listing_browse";
+    if (element.pathname === "/tools/stamp-duty-calculator") return "calculator_open";
     if (element.pathname === "/contact" || element.hash === "#contact") return "enquire";
     return;
   }

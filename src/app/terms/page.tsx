@@ -6,9 +6,9 @@ import { contact } from "@/data/site";
 import { absoluteUrl } from "@/data/seo";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | Vedang Properties Mohali",
+  title: "Terms of Service & Website Usage",
   description:
-    "Review the Terms of Service and Website Usage Agreement for Vedang Properties, Mohali. Understand advisory scope, due diligence requirements, and jurisdiction.",
+    "Terms of Service and Website Usage Policy for Vedang Properties, Mohali covering advisory scope, third-party portal links, and SAS Nagar jurisdiction.",
   alternates: {
     canonical: "/terms",
   },

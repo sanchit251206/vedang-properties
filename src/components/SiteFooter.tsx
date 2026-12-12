@@ -131,8 +131,24 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link
+                  href="/tools/stamp-duty-calculator"
+                  className="transition hover:text-white"
+                >
+                  Stamp Duty Calculator
+                </Link>
+              </li>
+              <li>
                 <Link href="/blog" className="transition hover:text-white">
                   Articles & Checklists
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/blog/punjab-real-estate-laws-papra-rera-stamp-act-registry-guide"
+                  className="transition hover:text-white"
+                >
+                  Punjab Property Laws
                 </Link>
               </li>
               <li>

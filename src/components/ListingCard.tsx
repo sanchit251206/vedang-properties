@@ -65,6 +65,13 @@ export function ListingCard({ listing }: { listing: PropertyListing }) {
 
         <p className="mt-4 text-sm leading-6 text-slate-600">{listing.summary}</p>
 
+        <div className="mt-4 rounded-lg border border-[#10383a]/15 bg-[#edf3ef] px-3 py-2 text-xs font-semibold text-[#10383a]">
+          <span className="inline-flex items-center gap-1.5">
+            <ShieldIcon />
+            <span>{listing.compliance.authorityLabel}</span>
+          </span>
+        </div>
+
         <div className="mt-auto pt-5">
           <div className="flex items-end justify-between gap-3 border-t border-slate-200 pt-4">
             <div>
@@ -116,6 +123,24 @@ function LocationIcon() {
     >
       <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
       <circle cx="12" cy="10" r="2.5" />
+    </svg>
+  );
+}
+
+function ShieldIcon() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      className="h-4 w-4 shrink-0 text-[#285846]"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+      <path d="m9 12 2 2 4-4" />
     </svg>
   );
 }

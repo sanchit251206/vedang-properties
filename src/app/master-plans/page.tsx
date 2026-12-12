@@ -14,10 +14,9 @@ import {
 } from "@/data/seo";
 
 export const metadata: Metadata = {
-  title:
-    "Mohali & New Chandigarh Official GMADA Master Plans & Layout Maps (9 PDFs)",
+  title: "GMADA Master Plans & Layout Maps Hub (9 PDFs)",
   description:
-    "Download 9 official GMADA & Town Planning layout-cum-numbering PDF maps for Mohali and New Chandigarh: Eco City 1, Eco City 2 (Sec 11), Eco City 2 Ext (Sec 8), MediCity, New Chandigarh 2031, Aerocity, IT City, Sectors 88–89 & S.A.S. Nagar Master Plan.",
+    "Download 9 official GMADA PDF maps for Mohali & New Chandigarh: Eco City 1–2, MediCity, Aerocity, IT City 82A/83A/101A, Sectors 88–89 & S.A.S. Nagar.",
   alternates: {
     canonical: "/master-plans",
     types: rssFeedAlternateTypes,

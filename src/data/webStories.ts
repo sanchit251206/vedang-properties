@@ -17,17 +17,93 @@ export type WebStory = {
   description: string;
   category: string;
   date: string;
+  updatedDate?: string;
   poster: string;
   ctaLabel: string;
   slides: WebStorySlide[];
 };
 
+const zirakpurKhararPoster = "/images/web-story-zirakpur-kharar";
 const ecoCityPoster = "/images/web-story-new-chandigarh-eco-city";
 const sectorPoster = "/images/web-story-sector-88-89-mohali";
 const commercialPoster = "/images/web-story-pre-leased-commercial";
 const itCityPoster = "/images/web-story-gmada-it-city";
 
 export const webStories: WebStory[] = [
+  {
+    slug: "zirakpur-pr7-kharar-sector-115-guide",
+    articleSlug: "zirakpur-pr7-kharar-sector-115-flat-rates-collector-rate-buyers-guide",
+    title: "Zirakpur PR-7 vs Kharar Sec 115: 2026 Sub-₹1 Cr Rates & RERA",
+    description:
+      "Compare Zirakpur PR-7 & VIP Road against Kharar Sector 115 & Sunny Enclave (123–125): ₹38L–₹95L flat rates, collector floors, NHAI bypass & RERA checks.",
+    category: "Zirakpur & Kharar",
+    date: "2026-12-07",
+    poster: zirakpurKhararPoster,
+    updatedDate: "2026-12-12",
+    ctaLabel: "Read corridor guide",
+    slides: [
+      {
+        id: "cover",
+        kicker: "Sub-₹1 Cr Tricity Corridors",
+        headline: "Zirakpur PR-7 vs Kharar Sector 115 in 2026–2027",
+        summary:
+          "Compare clubhouse high-rises on PR-7 against spacious low-rise floors in Kharar before locking your home budget.",
+        image: `${zirakpurKhararPoster}.jpg`,
+        imageAlt:
+          "Twilight multi-lane PR-7 boulevard flanked by modern Tricity apartment towers",
+        imageWidth: 900,
+        imageHeight: 1200,
+      },
+      {
+        id: "zirakpur-pr7",
+        kicker: "Zirakpur PR-7 & VIP Rd",
+        headline: "₹5,500–₹8,500+/Sq Ft Mivan High-Rise Towers",
+        summary:
+          "For any PR-7 project, use the Punjab RERA portal to check the exact phase and any extension orders.",
+        image: "/images/area-zirakpur.jpg",
+        imageAlt:
+          "Modern gated residential apartment community along PR-7 Zirakpur",
+        imageWidth: 1400,
+        imageHeight: 1400,
+      },
+      {
+        id: "kharar-115",
+        kicker: "Kharar Sec 115 & 123–125",
+        headline: "2–3 BHK Flats & Floors at ₹38L–₹85L+",
+        summary:
+          "Sector 115 & Sunny Enclave maximize carpet space under ₹1 Cr—verify GMADA colony approval, CLU & PSEB domestic meters.",
+        image: "/images/area-kharar.jpg",
+        imageAlt:
+          "Independent family floors and residential avenue in Kharar Sector 115",
+        imageWidth: 1400,
+        imageHeight: 934,
+      },
+      {
+        id: "bypass-reality",
+        kicker: "NHAI & GMADA Links",
+        headline: "NH-205A PR-07 Spur vs Zirakpur Bypass Revisions",
+        summary:
+          "Track the 10.3-km NH-205A greenfield spur & Kharar-Landran widening alongside HC tree-alignment updates on the 19.2-km bypass.",
+        image: "/images/zirakpur-pr7-kharar-corridor-hero.jpg",
+        imageAlt:
+          "Elevated multi-lane Airport Road PR-7 highway corridor across Zirakpur and Greater Mohali",
+        imageWidth: 1376,
+        imageHeight: 768,
+      },
+      {
+        id: "tax-and-collector",
+        kicker: "Registry & Tax Portals",
+        headline: "Check Collector Floor & UPID Dues Before Biana",
+        summary:
+          "Check the municipal property-tax receipt and the applicable collector schedule. Use the latest registry challan to confirm charges.",
+        image: `${zirakpurKhararPoster}.jpg`,
+        imageAlt:
+          "Evening skyline and clean residential boulevard along PR-7 Zirakpur",
+        imageWidth: 900,
+        imageHeight: 1200,
+      },
+    ],
+  },
   {
     slug: "new-chandigarh-eco-city-maps-guide",
     articleSlug: "new-chandigarh-eco-city-1-2-3-4-layout-map-pdf-rates-guide",
@@ -37,7 +113,8 @@ export const webStories: WebStory[] = [
     category: "New Chandigarh",
     date: "2026-12-05",
     poster: ecoCityPoster,
-    ctaLabel: "Open 5 Map PDFs & Guide",
+    updatedDate: "2026-12-12",
+    ctaLabel: "Read map guide",
     slides: [
       {
         id: "cover",
@@ -60,8 +137,8 @@ export const webStories: WebStory[] = [
         image: "/images/gmada-eco-city-1-layout-preview.jpg",
         imageAlt:
           "Official GMADA Revised Layout-cum-Numbering Plan for Eco City Phase 1 Sectors 5 and 6",
-        imageWidth: 2000,
-        imageHeight: 1350,
+        imageWidth: 1600,
+        imageHeight: 1080,
         fit: "contain",
       },
       {
@@ -85,8 +162,8 @@ export const webStories: WebStory[] = [
         image: "/images/gmada-medicity-new-chandigarh-preview.jpg",
         imageAlt:
           "Official GMADA Layout Plan for MediCity Phase 1 and 2 New Chandigarh",
-        imageWidth: 2500,
-        imageHeight: 1875,
+        imageWidth: 1600,
+        imageHeight: 1200,
         fit: "contain",
       },
       {
@@ -111,6 +188,7 @@ export const webStories: WebStory[] = [
     category: "Plot guide",
     date: "2026-12-05",
     poster: sectorPoster,
+    updatedDate: "2026-12-12",
     ctaLabel: "Read map guide",
     slides: [
       {
@@ -130,8 +208,8 @@ export const webStories: WebStory[] = [
         summary: "Match the block, plot number, and dimensions to the seller’s documents. Mark the adjoining plots and approach road.",
         image: "/images/gmada-sector-88-89-layout-map-preview.jpg",
         imageAlt: "GMADA’s layout-cum-numbering plan for Sectors 88 and 89",
-        imageWidth: 2000,
-        imageHeight: 1334,
+        imageWidth: 1600,
+        imageHeight: 1067,
         fit: "contain",
       },
       {
@@ -216,6 +294,7 @@ export const webStories: WebStory[] = [
     category: "Buyer guide",
     date: "2026-12-01",
     poster: itCityPoster,
+    updatedDate: "2026-12-12",
     ctaLabel: "Read IT City guide",
     slides: [
       {
@@ -245,8 +324,8 @@ export const webStories: WebStory[] = [
         summary: "Check the dimensions, adjoining uses, and road shown on the map. Then compare what you see on site.",
         image: "/images/gmada-it-city-master-plan-preview.jpg",
         imageAlt: "GMADA IT City’s numbered layout plan",
-        imageWidth: 1400,
-        imageHeight: 2027,
+        imageWidth: 1105,
+        imageHeight: 1600,
         fit: "contain",
       },
       {

@@ -1,5 +1,5 @@
 import { articles } from "@/data/site";
-import { absoluteUrl } from "@/data/seo";
+import { absoluteUrl, articleDateTime } from "@/data/seo";
 
 function escapeXml(value: string): string {
   return value
@@ -26,8 +26,8 @@ export function GET() {
   const sortedArticles = articles
     .map((article) => ({
       article,
-      published: new Date(article.date),
-      modified: new Date(article.updatedDate || article.date),
+      published: new Date(articleDateTime(article.date) ?? ""),
+      modified: new Date(articleDateTime(article.updatedDate) ?? ""),
     }))
     .filter(({ published }) => Number.isFinite(published.getTime()))
     .sort((a, b) => b.published.getTime() - a.published.getTime());

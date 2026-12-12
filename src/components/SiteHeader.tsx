@@ -42,7 +42,6 @@ export function SiteHeader({ variant = "hero" }: SiteHeaderProps) {
     { label: "Services", href: "/#property-types" },
     { label: "Areas", href: "/#areas" },
     { label: "Blog", href: "/blog" },
-    { label: "FAQs", href: "/faqs" },
     { label: "Contact", href: "/contact" },
   ];
 
@@ -120,8 +119,11 @@ export function SiteHeader({ variant = "hero" }: SiteHeaderProps) {
       {/* Mobile Navigation Drawer */}
       <div
         id="mobile-menu"
-        className={`fixed inset-y-0 right-0 z-50 flex w-[85vw] max-w-sm flex-col bg-[#102f33] p-6 text-white shadow-2xl transition-transform duration-300 ease-in-out lg:hidden ${
-          isOpen ? "translate-x-0" : "translate-x-full"
+        aria-hidden={!isOpen}
+        className={`fixed inset-y-0 right-0 z-50 flex w-[85vw] max-w-sm flex-col bg-[#102f33] p-6 text-white shadow-2xl transition-all duration-300 ease-in-out lg:hidden ${
+          isOpen
+            ? "visible translate-x-0 pointer-events-auto"
+            : "invisible translate-x-full pointer-events-none"
         }`}
       >
         <div className="flex items-center justify-between border-b border-white/15 pb-4">

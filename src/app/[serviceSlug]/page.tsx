@@ -7,7 +7,11 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { serviceGuides } from "@/data/services";
 import { contact } from "@/data/site";
-import { absoluteUrl, coreSeoKeywords } from "@/data/seo";
+import {
+  absoluteUrl,
+  coreSeoKeywords,
+  discoverRobotsMetadata,
+} from "@/data/seo";
 
 type ServicePageProps = {
   params: Promise<{ serviceSlug: string }>;
@@ -28,6 +32,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   return {
     title: service.metaTitle,
     description: service.metaDescription,
+    robots: discoverRobotsMetadata,
     keywords: [
       service.title,
       "property consultants in Mohali",
@@ -39,7 +44,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
       canonical: `/${service.slug}`,
     },
     openGraph: {
-      title: service.metaTitle,
+      title: `${service.metaTitle} | Vedang Properties`,
       description: service.metaDescription,
       url: absoluteUrl(`/${service.slug}`),
       images: [
@@ -50,6 +55,12 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
           alt: service.imageAlt,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${service.metaTitle} | Vedang Properties`,
+      description: service.metaDescription,
+      images: [absoluteUrl(service.image)],
     },
   };
 }
@@ -254,6 +265,56 @@ export default async function ServicePage({ params }: ServicePageProps) {
           </div>
         </div>
       </section>
+
+      {service.comparisonTable ? (
+        <section className="border-t border-slate-200 bg-white py-14 md:py-16">
+          <div className="mx-auto max-w-7xl px-5 md:px-8">
+            <div className="max-w-3xl">
+              <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+                {service.comparisonTable.eyebrow}
+              </p>
+              <h2 className="mt-3 text-3xl font-semibold md:text-4xl">
+                {service.comparisonTable.heading}
+              </h2>
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                {service.comparisonTable.copy}
+              </p>
+            </div>
+            <div className="mt-7 overflow-x-auto rounded-xl border border-slate-200">
+              <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                <thead className="bg-[#10383a] text-white">
+                  <tr>
+                    {service.comparisonTable.headers.map((header) => (
+                      <th key={header} className="px-4 py-3 font-semibold">
+                        {header}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200 bg-white">
+                  {service.comparisonTable.rows.map((row) => (
+                    <tr key={row[0]} className="hover:bg-[#faf8f2]">
+                      {row.map((cell, idx) => (
+                        <td
+                          key={`${row[0]}-${idx}`}
+                          className={`px-4 py-3 ${idx === 0 ? "font-bold text-[#10383a]" : "text-slate-700"}`}
+                        >
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {service.comparisonTable.note ? (
+              <p className="mt-3 text-xs leading-5 text-slate-500">
+                {service.comparisonTable.note}
+              </p>
+            ) : null}
+          </div>
+        </section>
+      ) : null}
 
       <section className="bg-white py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 md:px-8 lg:grid-cols-[1fr_0.85fr]">

@@ -5,10 +5,9 @@ export const collectorRateAndTaxGuide: Article = {
   category: "Buyer Guide",
   title:
     "Mohali Collector Rate 2026 (SAS Nagar) & MC Mohali Online Property Tax Guide: Sector-Wise Rates, Formula & mSeva Steps",
-  metaTitle:
-    "Mohali Collector Rate 2026 & MC Mohali Online Property Tax Guide",
+  metaTitle: "Mohali Collector Rate 2026 & MC Property Tax Guide",
   metaDescription:
-    "Official DC S.A.S. Nagar Mohali Collector Rates in force for 2026 (Order No. 1550 & June 2026 Sector 62 Order 1338: ₹55,000/sq yd urban, ₹36k–₹55k IT City/Aerocity, ₹4,700–₹7,000/sq ft flats) + MC Mohali mSeva Property Tax formula, 125 sq yd exemption & rebate guide.",
+    "DC S.A.S. Nagar Mohali Collector Rates 2026 (Order 1550: ₹55k urban, ₹36k IT City 83A, ₹4.7k–₹7k/sq ft flats) + MC Mohali mSeva tax formula & exemptions.",
   faqHeading:
     "Frequently asked questions: SAS Nagar Mohali Collector Rates 2026 & MC Mohali property tax online",
   excerpt:

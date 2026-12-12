@@ -12,14 +12,28 @@ import {
 } from "@/data/seo";
 
 export const metadata: Metadata = {
-  title: "Mohali Real Estate Visual Web Stories",
+  title: "Mohali & Tricity Real Estate Web Stories",
   description:
-    "Tap-through property guides on GMADA Sectors 88 and 89, IT City plots, and pre-leased commercial property in Mohali.",
+    "Visual Web Stories covering Zirakpur PR-7 & Kharar Sector 115, New Chandigarh Eco City 1–4, Sectors 88–89 maps, IT City plots & SCO rental yields.",
   alternates: {
     canonical: "/web-stories",
     types: rssFeedAlternateTypes,
   },
   robots: discoverRobotsMetadata,
+  openGraph: {
+    title: "Mohali & Tricity Real Estate Web Stories | Vedang Properties",
+    description:
+      "Visual Web Stories covering Zirakpur PR-7 & Kharar Sector 115, New Chandigarh Eco City 1–4, Sectors 88–89 maps, IT City plots & SCO rental yields.",
+    url: "/web-stories",
+    images: [absoluteUrl("/images/web-story-zirakpur-kharar-landscape.jpg")],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mohali & Tricity Real Estate Web Stories | Vedang Properties",
+    description:
+      "Visual Web Stories covering Zirakpur PR-7, Kharar Sec 115, New Chandigarh, Sectors 88–89 & IT City Mohali.",
+    images: [absoluteUrl("/images/web-story-zirakpur-kharar-landscape.jpg")],
+  },
   keywords: [
     ...coreSeoKeywords,
     "Mohali real estate web stories",

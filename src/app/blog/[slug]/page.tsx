@@ -8,7 +8,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { articles, contact } from "@/data/site";
 import {
   absoluteUrl,
-  coreSeoKeywords,
+  articleDateTime,
   discoverRobotsMetadata,
   rssFeedAlternateTypes,
   siteUrl,
@@ -43,43 +43,31 @@ export async function generateMetadata({
 
   const metaTitle = article.metaTitle || article.title;
   const metaDescription = article.metaDescription || article.excerpt;
-  const parsedPublished = new Date(article.date);
-  const publishedTime = !Number.isNaN(parsedPublished.getTime())
-    ? parsedPublished.toISOString()
-    : undefined;
-  const parsedModified = article.updatedDate
-    ? new Date(article.updatedDate)
-    : parsedPublished;
-  const modifiedTime = !Number.isNaN(parsedModified.getTime())
-    ? parsedModified.toISOString()
-    : publishedTime;
+  const publishedTime = articleDateTime(article.date);
+  const modifiedTime = articleDateTime(article.updatedDate) ?? publishedTime;
   const authorName = article.author || "Vedang Properties";
 
   return {
     title: metaTitle,
     description: metaDescription,
     robots: discoverRobotsMetadata,
+    keywords: null,
     authors: [{ name: authorName, url: absoluteUrl("/about") }],
     alternates: {
       canonical: `/blog/${article.slug}`,
       types: rssFeedAlternateTypes,
     },
-    keywords: [
-      ...coreSeoKeywords,
-      ...article.tags,
-      metaTitle,
-      article.title,
-      "Mohali real estate guide",
-    ],
     openGraph: {
       title: `${metaTitle} | Vedang Properties`,
       description: metaDescription,
       type: "article",
+      siteName: "Vedang Properties",
+      locale: "en_IN",
       publishedTime,
       modifiedTime,
       section: article.category,
       tags: article.tags,
-      authors: [authorName],
+      authors: [absoluteUrl("/about")],
       url: `/blog/${article.slug}`,
       images: [
         {
@@ -92,7 +80,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${metaTitle} | Vedang Properties`,
       description: metaDescription,
-      images: [absoluteUrl(article.image)],
+      images: [{ url: absoluteUrl(article.image), alt: article.imageAlt }],
     },
   };
 }
@@ -107,41 +95,79 @@ export default async function BlogArticlePage({
     notFound();
   }
 
-  const parsedDate = new Date(article.date);
-  const isoDate = !Number.isNaN(parsedDate.getTime())
-    ? parsedDate.toISOString()
-    : undefined;
-  const parsedUpdated = article.updatedDate
-    ? new Date(article.updatedDate)
-    : parsedDate;
-  const modifiedIsoDate = !Number.isNaN(parsedUpdated.getTime())
-    ? parsedUpdated.toISOString()
-    : isoDate;
+  const isoDate = articleDateTime(article.date);
+  const modifiedIsoDate = articleDateTime(article.updatedDate) ?? isoDate;
   const authorName = article.author || "Vedang Properties";
 
   const whatsappHref = `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(
     whatsappText,
   )}`;
 
+  const textFragments: string[] = [
+    article.title,
+    article.excerpt,
+    ...(article.keyTakeaways || []),
+    ...(article.faqs || []).flatMap((faq) => [faq.question, faq.answer]),
+    ...article.sections.flatMap((section) => [
+      section.heading,
+      ...(section.paragraphs || []),
+      ...(section.bullets || []),
+      ...(section.callout ? [section.callout.title, section.callout.body] : []),
+      ...(section.table
+        ? [
+            section.table.caption || "",
+            ...section.table.headers,
+            ...section.table.rows.flat(),
+            section.table.note || "",
+          ]
+        : []),
+    ]),
+  ];
+  const wordCount = textFragments
+    .join(" ")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+
+  const currentIdx = articles.findIndex((item) => item.slug === article.slug);
+  const articleTags = new Set(article.tags.map((t) => t.toLowerCase()));
+  const relatedArticles = articles
+    .filter((item) => item.slug !== article.slug)
+    .map((item, offset) => {
+      const overlap = item.tags.filter((t) =>
+        articleTags.has(t.toLowerCase()),
+      ).length;
+      return { item, score: overlap * 10 + (offset % 3) };
+    })
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 3)
+    .map((entry) => entry.item);
+
+  // Also ensure ring-neighbor connectivity so no guide sits isolated in crawl graphs.
+  const nextGuide =
+    currentIdx >= 0 ? articles[(currentIdx + 1) % articles.length] : undefined;
+  const sidebarGuides =
+    nextGuide && !relatedArticles.some((r) => r.slug === nextGuide.slug)
+      ? [nextGuide, ...relatedArticles.slice(0, 2)]
+      : relatedArticles;
+
+  const citationUrls = (article.sources || []).map((source) => source.href);
+
   const articleUrl = absoluteUrl(`/blog/${article.slug}`);
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Article",
+        "@type": "BlogPosting",
         "@id": `${articleUrl}#article`,
-        isPartOf: {
-          "@type": "WebPage",
-          "@id": `${articleUrl}#webpage`,
-          url: articleUrl,
-          name: article.title,
-          description: article.excerpt,
-        },
+        url: articleUrl,
+        isPartOf: { "@id": `${absoluteUrl("/blog")}#blog` },
         headline: article.title,
         description: article.metaDescription || article.excerpt,
         image: [absoluteUrl(article.image)],
         datePublished: isoDate,
         dateModified: modifiedIsoDate,
+        wordCount,
         inLanguage: "en-IN",
         isAccessibleForFree: true,
         author: {
@@ -168,6 +194,7 @@ export default async function BlogArticlePage({
         },
         keywords: article.tags.join(", "),
         articleSection: article.category,
+        ...(citationUrls.length > 0 ? { citation: citationUrls } : {}),
       },
       {
         "@type": "BreadcrumbList",
@@ -191,23 +218,6 @@ export default async function BlogArticlePage({
             item: articleUrl,
           },
         ],
-      },
-      {
-        "@type": "RealEstateAgent",
-        "@id": `${absoluteUrl("/")}#realestateagent`,
-        name: "Vedang Properties",
-        url: absoluteUrl("/"),
-        logo: absoluteUrl("/images/vedang-logo-mark.png"),
-        telephone: "+91-8264630736",
-        priceRange: "₹₹₹",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "171, MCC - 2, GMADA Aerocity",
-          addressLocality: "Sahibzada Ajit Singh Nagar, Mohali",
-          addressRegion: "Punjab",
-          postalCode: "140306",
-          addressCountry: "IN",
-        },
       },
     ],
   };
@@ -249,7 +259,7 @@ export default async function BlogArticlePage({
               <div className="mt-8 flex flex-wrap items-center gap-2 text-xs font-semibold uppercase text-[#d6a74e]">
                 <span>{article.category}</span>
                 <span className="text-white/30">/</span>
-                <span>{article.date}</span>
+                <time dateTime={isoDate}>{article.date}</time>
                 <span className="text-white/30">/</span>
                 <span>{article.readTime}</span>
               </div>
@@ -289,16 +299,16 @@ export default async function BlogArticlePage({
         <section className="py-12 md:py-16">
           <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-5 md:px-8 lg:grid-cols-[minmax(0,760px)_320px]">
             <div className="min-w-0 rounded-lg border border-black/10 bg-white p-5 shadow-sm sm:p-6 md:p-8">
-              <div className="grid grid-cols-1 gap-9">
+              <div className="grid min-w-0 grid-cols-1 gap-9">
                 {article.sections.map((section) => (
                   <section key={section.heading} className="min-w-0">
-                    <h2 className="text-2xl font-bold text-[#10383a]">
+                    <h2 className="text-2xl font-bold text-[#10383a] [overflow-wrap:anywhere]">
                       {section.heading}
                     </h2>
                     {section.paragraphs?.map((paragraph) => (
                       <p
                         key={paragraph}
-                        className="mt-4 leading-8 text-slate-900 text-base"
+                        className="mt-4 text-base leading-8 text-slate-900 [overflow-wrap:anywhere]"
                       >
                         {paragraph}
                       </p>
@@ -364,7 +374,7 @@ export default async function BlogArticlePage({
                     ) : null}
                     {section.callout ? (
                       <div
-                        className={`mt-6 rounded-lg border-l-4 p-4 sm:p-5 ${
+                        className={`mt-6 min-w-0 rounded-lg border-l-4 p-4 sm:p-5 ${
                           section.callout.tone === "warning"
                             ? "border-[#b85f45] bg-[#fdf6f3]"
                             : section.callout.tone === "tip"
@@ -372,20 +382,20 @@ export default async function BlogArticlePage({
                               : "border-[#d6a74e] bg-[#fbf8ed]"
                         }`}
                       >
-                        <p className="text-sm font-bold text-[#10383a]">
+                        <p className="text-sm font-bold text-[#10383a] [overflow-wrap:anywhere]">
                           {section.callout.title}
                         </p>
-                        <p className="mt-1.5 text-sm leading-6 text-slate-800">
+                        <p className="mt-1.5 text-sm leading-6 text-slate-800 [overflow-wrap:anywhere]">
                           {section.callout.body}
                         </p>
                       </div>
                     ) : null}
                     {section.bullets ? (
-                      <ul className="mt-4 grid gap-3">
+                      <ul className="mt-4 grid grid-cols-1 gap-3">
                         {section.bullets.map((bullet) => (
-                          <li key={bullet} className="flex gap-3">
+                          <li key={bullet} className="flex min-w-0 gap-3">
                             <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#b85f45]" />
-                            <span className="leading-7 text-slate-900 text-base whitespace-pre-line">
+                            <span className="min-w-0 whitespace-pre-line text-base leading-7 text-slate-900 [overflow-wrap:anywhere]">
                               {bullet}
                             </span>
                           </li>
@@ -527,9 +537,17 @@ export default async function BlogArticlePage({
                     {section.links && section.links.length > 0 ? (
                       <div className="mt-6 rounded-lg border border-slate-200 bg-[#faf8f2] p-4">
                         <p className="text-xs font-bold uppercase tracking-wider text-[#b85f45]">
-                          {section.googleProfileCard
-                            ? "Direct guides & verified links:"
-                            : "Verified business profile & links:"}
+                          {section.googleProfileCard ||
+                          section.links.some(
+                            (l) =>
+                              l.variant === "google" ||
+                              l.variant === "direction" ||
+                              l.variant === "review",
+                          )
+                            ? "Direct guides & verified profile links:"
+                            : section.links.some((l) => l.isExternal)
+                              ? "Official portals & related guides:"
+                              : "Related guides & next steps:"}
                         </p>
                         <div className="mt-3 flex flex-wrap gap-2">
                           {section.links.map((link) =>
@@ -538,7 +556,13 @@ export default async function BlogArticlePage({
                                 key={link.label}
                                 href={link.href}
                                 target="_blank"
-                                rel="noreferrer nofollow"
+                                rel={
+                                  /\.(gov\.in|nic\.in|org\.in)\b|puda\.enivida\.com|mczirakpur\.org|pspcl\.in|shcilestamp\.com/i.test(
+                                    link.href,
+                                  )
+                                    ? "noopener noreferrer"
+                                    : "noreferrer nofollow"
+                                }
                                 className="inline-flex items-center gap-1.5 rounded-md border border-[#10383a]/20 bg-white px-3 py-1.5 text-xs font-semibold text-[#10383a] transition hover:border-[#10383a] hover:bg-[#10383a] hover:text-white"
                               >
                                 {link.variant === "google" ? (
@@ -568,17 +592,17 @@ export default async function BlogArticlePage({
                 ))}
               </div>
 
-              <div className="mt-10 space-y-6 border-t border-slate-200/80 pt-8">
+              <div className="mt-10 min-w-0 space-y-6 border-t border-slate-200/80 pt-8">
                 {article.keyTakeaways && article.keyTakeaways.length > 0 ? (
-                  <div className="rounded-xl border border-[#d6a74e]/50 bg-gradient-to-br from-[#fdfbf4] to-[#f7f0dc] p-5 md:p-6">
+                  <div className="min-w-0 rounded-xl border border-[#d6a74e]/50 bg-gradient-to-br from-[#fdfbf4] to-[#f7f0dc] p-5 md:p-6">
                     <h2 className="text-base font-bold text-[#10383a]">Key takeaways</h2>
-                    <ul className="mt-4 grid gap-2.5">
+                    <ul className="mt-4 grid grid-cols-1 gap-2.5">
                       {article.keyTakeaways.map((takeaway) => (
-                        <li key={takeaway} className="flex items-start gap-2.5">
-                          <span className="mt-0.5 text-[#10383a]">
+                        <li key={takeaway} className="flex min-w-0 items-start gap-2.5">
+                          <span className="mt-0.5 shrink-0 text-[#10383a]">
                             <CheckCircleIcon />
                           </span>
-                          <span className="text-sm leading-6 font-medium text-slate-900">
+                          <span className="min-w-0 text-sm leading-6 font-medium text-slate-900 [overflow-wrap:anywhere]">
                             {takeaway}
                           </span>
                         </li>
@@ -587,11 +611,11 @@ export default async function BlogArticlePage({
                   </div>
                 ) : null}
 
-                <div className="flex items-start gap-3 rounded-xl border border-[#10383a]/15 bg-[#faf8f2] p-4">
+                <div className="flex min-w-0 items-start gap-3 rounded-xl border border-[#10383a]/15 bg-[#faf8f2] p-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#10383a] text-[#d6a74e]">
                     <VerifiedShieldIcon />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold text-slate-800">
                       <span>Published by</span>
                       <Link
@@ -604,8 +628,10 @@ export default async function BlogArticlePage({
                       <span className="text-slate-600">{contact.addressShort}</span>
                     </div>
                     <p className="mt-1 text-xs leading-5 text-slate-600">
-                      Published {article.date}
-                      {article.updatedDate ? ` • Updated ${article.updatedDate}` : ""}
+                      Published <time dateTime={isoDate}>{article.date}</time>
+                      {article.updatedDate && modifiedIsoDate !== isoDate && (
+                        <> • Updated <time dateTime={modifiedIsoDate}>{article.updatedDate}</time></>
+                      )}
                     </p>
                   </div>
                 </div>
@@ -625,8 +651,8 @@ export default async function BlogArticlePage({
               </div>
 
               {article.faqs && article.faqs.length > 0 ? (
-                <section className="mt-10 border-t border-slate-200/80 pt-8">
-                  <div className="flex items-center gap-2">
+                <section className="mt-10 min-w-0 border-t border-slate-200/80 pt-8">
+                  <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded bg-[#10383a] px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-[#d6a74e]">
                       Buyer FAQs
                     </span>
@@ -634,20 +660,20 @@ export default async function BlogArticlePage({
                       Frequently Asked Questions
                     </span>
                   </div>
-                  <h2 className="mt-2 text-2xl font-bold text-[#10383a]">
+                  <h2 className="mt-2 text-2xl font-bold text-[#10383a] [overflow-wrap:anywhere]">
                     {article.faqHeading ||
                       "Frequently asked questions: luxury apartments on Airport Road Mohali"}
                   </h2>
-                  <div className="mt-6 grid gap-4">
+                  <div className="mt-6 grid grid-cols-1 gap-4">
                     {article.faqs.map((faq) => (
                       <div
                         key={faq.question}
-                        className="rounded-lg border border-slate-200 bg-[#faf8f2] p-5 shadow-xs"
+                        className="min-w-0 rounded-lg border border-slate-200 bg-[#faf8f2] p-5 shadow-xs"
                       >
-                        <h3 className="text-base font-bold text-[#10383a]">
+                        <h3 className="text-base font-bold text-[#10383a] [overflow-wrap:anywhere]">
                           {faq.question}
                         </h3>
-                        <p className="mt-2 text-sm leading-7 text-slate-700 whitespace-pre-line">
+                        <p className="mt-2 whitespace-pre-line text-sm leading-7 text-slate-700 [overflow-wrap:anywhere]">
                           {faq.answer}
                         </p>
                       </div>
@@ -688,7 +714,7 @@ export default async function BlogArticlePage({
               ) : null}
             </div>
 
-            <aside className="h-fit rounded-lg border border-black/10 bg-white p-5 shadow-sm">
+            <aside className="h-fit min-w-0 rounded-lg border border-black/10 bg-white p-5 shadow-sm">
               <p className="text-sm font-semibold uppercase text-[#b85f45]">
                 Careful guidance
               </p>
@@ -701,21 +727,40 @@ export default async function BlogArticlePage({
               </p>
 
               {article.sources ? (
-                <div className="mt-5 border-t border-slate-200 pt-5">
+                <div className="mt-5 min-w-0 border-t border-slate-200 pt-5">
                   <p className="text-sm font-semibold text-slate-900">
                     Official references
                   </p>
-                  <div className="mt-3 grid gap-2">
+                  <div className="mt-3 grid grid-cols-1 gap-2">
                     {article.sources.map((source) => (
                       <a
                         key={source.href}
                         href={source.href}
                         target="_blank"
-                        rel="noreferrer"
-                        className="rounded-md border border-slate-200 px-3 py-2 text-sm font-semibold text-[#10383a] transition hover:border-[#d6a74e] hover:bg-[#f7f3e8]"
+                        rel="noopener noreferrer"
+                        className="min-w-0 rounded-md border border-slate-200 px-3 py-2 text-sm font-semibold text-[#10383a] [overflow-wrap:anywhere] transition hover:border-[#d6a74e] hover:bg-[#f7f3e8]"
                       >
                         {source.label}
                       </a>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
+
+              {sidebarGuides.length > 0 ? (
+                <div className="mt-5 min-w-0 border-t border-slate-200 pt-5">
+                  <p className="text-sm font-semibold text-slate-900">
+                    Related property guides
+                  </p>
+                  <div className="mt-3 grid grid-cols-1 gap-2">
+                    {sidebarGuides.map((guide) => (
+                      <Link
+                        key={guide.slug}
+                        href={`/blog/${guide.slug}`}
+                        className="min-w-0 rounded-md border border-slate-200 px-3 py-2 text-xs font-semibold leading-5 text-[#10383a] [overflow-wrap:anywhere] transition hover:border-[#d6a74e] hover:bg-[#f7f3e8]"
+                      >
+                        {guide.metaTitle || guide.title}
+                      </Link>
                     ))}
                   </div>
                 </div>

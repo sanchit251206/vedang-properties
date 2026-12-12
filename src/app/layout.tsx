@@ -137,7 +137,7 @@ export const metadata: Metadata = {
     template: "%s | Vedang Properties",
   },
   description:
-    "Vedang Properties helps buyers, sellers, and investors compare residential, plot, and commercial property options with local property consultants in Mohali.",
+    "Vedang Properties: local Mohali property consultants for luxury flats, GMADA plots, commercial SCOs & buyer verification in Tricity.",
   keywords: coreSeoKeywords,
   robots: discoverRobotsMetadata,
   alternates: {
@@ -146,7 +146,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Property Consultants in Mohali | Vedang Properties",
     description:
-      "Local Mohali property consultants for residential, plot, commercial, buyer, seller, and investment guidance.",
+      "Local Mohali property consultants for residential homes, plots, commercial property, buyer & seller guidance across Tricity.",
     url: siteUrl,
     siteName: "Vedang Properties",
     images: [
@@ -189,7 +189,8 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="en-IN"
+      data-scroll-behavior="smooth"
       className={`h-full antialiased ${inter.variable}`}
       suppressHydrationWarning
     >

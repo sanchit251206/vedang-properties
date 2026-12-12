@@ -14,6 +14,15 @@ export const siteUrl =
 
 export const absoluteUrl = (path: string) => new URL(path, siteUrl).toString();
 
+export function articleDateTime(value?: string) {
+  if (!value) return undefined;
+
+  // Editorial dates are calendar dates in India, regardless of the build host.
+  const day = new Date(`${value} UTC`);
+  if (!Number.isFinite(day.getTime())) return undefined;
+  return `${day.toISOString().slice(0, 10)}T00:00:00+05:30`;
+}
+
 export const discoverRobotsMetadata = {
   index: true,
   follow: true,
@@ -50,10 +59,24 @@ export const coreSeoKeywords = [
   "real estate agent in Mohali",
   "property dealer in Aerocity Mohali",
   "Aerocity Mohali property consultant",
+  "aero city zirakpur",
+  "ready to move 3 BHK in Aero City Zirakpur",
+  "Aerotropolis Mohali plots",
+  "commercial plots for sale in Mohali",
+  "registry fee in punjab 2026",
   "residential property consultant Mohali",
   "commercial property consultant Mohali",
   "plot dealer in Mohali",
   "Kharar property consultant",
   "Zirakpur property consultant",
   "New Chandigarh property consultant",
+  "flats in Zirakpur PR-7",
+  "ready to move flats in Zirakpur",
+  "flats in Kharar Sector 115",
+  "plots in Kharar Sunny Enclave",
+  "GMADA plot transfer fee NDC",
+  "Mohali Collector Rate 2026",
+  "Punjab RERA project check",
+  "Jamabandi Punjab Fard check",
+  "MC Zirakpur property tax",
 ];

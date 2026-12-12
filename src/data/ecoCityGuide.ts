@@ -5,10 +5,9 @@ export const ecoCityNewChandigarhGuide: Article = {
   category: "Buyer Guide",
   title:
     "New Chandigarh & GMADA Eco City 1, 2, 3 & 4 (2026–2027): Layout Map PDFs, MediCity, Collector Rates & PLPA Checks",
-  metaTitle:
-    "New Chandigarh & Eco City 1–4 Mohali: Layout Map PDFs & 2026 Rates",
+  metaTitle: "New Chandigarh Eco City 1–4: Map PDFs & 2026 Rates",
   metaDescription:
-    "Complete 2026–2027 guide to New Chandigarh & GMADA Eco City 1, 2, 2 Ext, 3 & 4: download official D.T.P. PDF maps (Sec 5, 6, 8, 11 & MediCity), Majri ₹60,000/sq yd collector rates, plot resale prices & PLPA checks.",
+    "Download 5 official GMADA D.T.P. PDF maps for New Chandigarh Eco City 1, 2, 2 Ext & MediCity, compare ₹60k/sq yd Majri collector rates & check PLPA rules.",
   faqHeading:
     "Frequently asked questions: New Chandigarh, Eco City 1–4 map PDFs, collector rates & PLPA legal checks (2026–2027)",
   excerpt:

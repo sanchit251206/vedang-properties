@@ -5,10 +5,9 @@ export const sector88And89Guide: Article = {
   category: "Buyer Guide",
   title:
     "GMADA Sectors 88 and 89, Mohali (2026–2027): Official Layout Map PDF, Purab Premium, Hero Homes & Plot Resale Rates",
-  metaTitle:
-    "GMADA Sectors 88 and 89 Mohali: Layout Map PDF, Purab Premium & Plot Rates",
+  metaTitle: "Sectors 88 & 89 Mohali: Map PDF, Purab & Hero",
   metaDescription:
-    "Official GMADA Sector 88 & 89 Mohali buyer guide (PIN 140308): download layout-cum-numbering PDF (DTP S 2319/18), all 2,127 plot numbers & sizes, Purab Premium NCDRC CC & ₹3.8 Cr seepage update, Hero Homes RERA, and ₹55,000/sq yd collector rate.",
+    "Download GMADA Sector 88–89 layout PDF (2,127 plots), compare Hero Homes RERA & Purab Premium NCDRC updates, and check ₹55,000/sq yd collector floors.",
   faqHeading:
     "Frequently asked questions: GMADA Sectors 88 and 89 layout map, Purab Premium, Hero Homes & plot rates",
   excerpt:

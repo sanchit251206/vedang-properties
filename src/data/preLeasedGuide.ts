@@ -1,20 +1,20 @@
 import type { Article } from "./site";
+import { registrySources } from "./propertyRegistry";
 
 export const preLeasedCommercialGuide: Article = {
   slug: "pre-leased-commercial-property-mohali-cp67-airport-road-yield-guide",
   category: "Buyer Guide",
   title:
     "Pre-Leased Commercial Property in Mohali (2026–2027): CP67, Airport Road SCOs, Net Yields & GST/TDS Rules",
-  metaTitle:
-    "Pre-Leased Commercial Property Mohali: CP67, SCO Yields & Tax Rules",
+  metaTitle: "Pre-Leased Commercial Mohali: CP67, SCOs & Yields",
   metaDescription:
-    "Detailed 2026–2027 guide to pre-leased commercial property in Mohali: CP67 Sector 67, PR-7 Airport Road SCOs, Jubilee Walk & Sector 82 JLPL rents, net yield math after stamp duty/CAM/vacancy, 0% OC GST & Section 194-I TDS.",
+    "Compare pre-leased shops and offices in Mohali, from CP67 to PR-7. Work out net yield after vacancy and maintenance, and check rent GST and TDS.",
   faqHeading:
     "Frequently asked questions: Pre-leased commercial property, SCO yields & GST/TDS in Mohali",
   excerpt:
-    "Compare pre-leased retail, bank, and office spaces across CP67 (Sector 67), PR-7 Airport Road SCOs, Jubilee Walk, and Sector 82 using verified market rentals, true net yield math (post stamp duty, CAM & vacancy), 0% Occupancy Certificate GST rules, and Section 194-I TDS.",
+    "Compare pre-leased retail, bank and office spaces in CP67, PR-7 Airport Road, Jubilee Walk and Sector 82. Estimate net yield after acquisition costs, maintenance and vacancy, and check how GST and withholding affect cash flow.",
   date: "05 Dec 2026",
-  updatedDate: "05 Dec 2026",
+  updatedDate: "12 Dec 2026",
   author: "Vedang Properties",
   webStorySlug: "pre-leased-commercial-mohali-yields",
   readTime: "13 min read",
@@ -29,13 +29,13 @@ export const preLeasedCommercialGuide: Article = {
     "Net Rental Yield Mohali",
     "Jubilee Walk Sector 70",
     "Sector 82 JLPL",
-    "Commercial GST & 194-I TDS",
+    "Commercial Rent GST and TDS",
   ],
   keyTakeaways: [
     "Pre-leased commercial assets across CP67 (Sector 67), PR-7 Airport Road, Jubilee Walk, and Sector 82 generate 6.0%–8.5% gross yields vs roughly 1.5%–3.5% for Tricity residential flats.",
-    "Always compute True Net Yield using total acquisition outlay (including 5%–7% Punjab Stamp Duty + 1% Registration) minus MC Mohali commercial property tax (10% of Annual Value), CAM gaps, insurance, and realistic vacancy buffers.",
-    "Ready pre-leased units carrying a valid GMADA Occupancy Certificate (OC) attract 0% GST on purchase, whereas under-construction commercial units trigger upfront GST.",
-    "Commercial rent attracts 18% GST (Forward Charge or tenant Reverse Charge Mechanism under Notification 13/2017 if landlord is unregistered) and 10% TDS under Section 194-I when annual rent exceeds ₹2,40,000.",
+    "Divide annual rent after operating expenses and vacancy by the total cost of buying the property, including stamp duty and registration.",
+    "Check the building’s completion or first-occupation date and the payment history to determine whether GST applies to the purchase.",
+    "Confirm who accounts for GST on the lease and which rent withholding rule applies to the tenant.",
     "Defeat inflated 'builder minimum guarantee' traps by validating 6+ months of actual cleared tenant bank credits, Registered Section 17 Lease Deeds (3+3+3 years, 15% escalation), and neighboring market rents per sq ft.",
   ],
   sections: [
@@ -130,7 +130,7 @@ export const preLeasedCommercialGuide: Article = {
       heading:
         "Gross vs True Net Rental Yield: Worked Financial Model & Vacancy Stress Test",
       paragraphs: [
-        "Most sellers quote an oversimplified 'Gross Yield' calculated solely by dividing annual rent by headline purchase price. Real investors compute Net Yield after adding Punjab registration outlay (7% Stamp Duty + 1% Registration for male buyers / 5%–6% + 1% for women or joint deeds) to capital deployed, and subtracting non-recoverable owner expenses and realistic tenant-churn reserves.",
+        "Gross yield uses the purchase price and annual rent. Net yield also accounts for stamp duty, registration and other acquisition costs, plus operating expenses and vacancy.",
         "Consider a practical ₹4.00 Crore pre-leased commercial acquisition on Airport Road earning ₹2.50 Lakh/month (₹30.00 Lakh gross/year), with ₹30 Lakh budgeted for stamp duty and transfer closing costs (₹4.30 Crore total invested capital):",
       ],
       table: {
@@ -158,7 +158,7 @@ export const preLeasedCommercialGuide: Article = {
     },
     {
       heading:
-        "Purchase 0% GST Rule, 18% Commercial Rent GST (RCM) & Section 194-I 10% TDS Explained",
+        "GST, Rent Withholding and Registration Costs",
       paragraphs: [
         "Commercial real estate taxation differs substantially from residential housing. Understanding purchase GST, monthly rental GST, and mandatory income-tax TDS prevents surprise cash-flow deductions after handover:",
       ],
@@ -169,26 +169,26 @@ export const preLeasedCommercialGuide: Article = {
         rows: [
           [
             "GST on Commercial Property Purchase",
-            "0% GST if OC issued | Applicable GST if Under-Construction",
-            "Ready pre-leased units with a valid GMADA Occupancy Certificate (OC) attract 0% GST—verify OC before signing.",
+            "Completed building sale may fall outside GST",
+            "Check whether the seller received the entire consideration after the completion certificate, where required, or first occupation, whichever came earlier.",
           ],
           [
             "GST on Commercial Monthly Rent & CAM",
-            "18% GST on commercial rent & maintenance",
-            "Charged extra by GST-registered landlord (Forward Charge). If landlord is unregistered & tenant is GST-registered corporate/bank, tenant pays 18% GST directly under Reverse Charge (RCM, Notification 13/2017-CT).",
+            "Commercial rent is generally taxed at 18%",
+            "Check the landlord and tenant’s GST registration and scheme to determine who accounts for GST. Review maintenance charges separately.",
           ],
           [
-            "Income Tax TDS under Section 194-I",
-            "10% TDS on land/building rent if annual rent > ₹2,40,000",
-            "Business tenants deduct 10% (₹20,000+/month threshold), deposit PAN-wise by the 7th of next month, and issue quarterly Form 16A—factor this into monthly cash flow.",
+            "Rent TDS under Section 393(1)",
+            "For specified payers, 10% on land or building rent paid to a resident when rent exceeds ₹50,000 for a month or part of a month",
+            "Other payer categories follow different rules. Confirm the tenant’s category and how withholding affects the amount received.",
           ],
           [
             "Punjab Stamp Duty & Registration",
-            "7% Male | 5% Female | 6% Joint + 1% Registration",
-            "Paid on agreed purchase price or Sector DC Collector Rate (₹84k–₹1.54L/sq yd / mall floor rates), whichever is higher.",
+            "Depends on ownership and applicable valuation",
+            "Use the higher of the agreed price and applicable stamp-duty valuation. Check the current charges and registration fee cap in the linked guide.",
           ],
         ],
-        note: "GST-registered tenants normally claim Input Tax Credit (ITC) on commercial rent GST used for business operations. Consult your Chartered Accountant on personal GST threshold & Section 194-I credit reconciliation.",
+        note: "Check the current GST charge, credit eligibility, and withholding treatment for the specific lease.",
       },
       links: [
         {
@@ -212,7 +212,7 @@ export const preLeasedCommercialGuide: Article = {
       bullets: [
         "1. Registered Lease Deed (Section 17) & Amendments: Verify tenure (typically 9 years / 3+3+3), exact unexpired lock-in period, fixed 15% triennial escalation date, and exit/notice penalties.",
         "2. Bank Credit Proof & Arrears Ledger: Check at least 6 months of bank statement credits, CAM ledgers (especially in mall units like CP67 or Jubilee Walk), and electricity bills to confirm zero hidden arrears or rent concessions.",
-        "3. GMADA Occupancy Certificate (OC) & Sanctioned Use: Confirm valid OC (confirming 0% purchase GST eligibility), Fire NOC, and whether commercial retail/banking/F&B operation complies with GMADA sanctioned zoning (e.g., SCF vs SCO vs DSB vs IT commercial floor rules).",
+        "3. GMADA Occupancy Certificate (OC) and sanctioned use. Check the OC, fire NOC and whether the business use matches the sanctioned zoning. Review GST on the purchase separately.",
         "4. PUDA/GMADA No Dues Certificate (NDC) & MC Commercial Tax Receipt: Confirm zero pending GMADA extension/conversion charges and cleared MC Mohali commercial property tax up to the latest cycle.",
         "5. PSPCL Commercial Load & Water/Exhaust Clearance: Verify sanctioned commercial kilowatt (kW) load for QSR/bank AC plant loads and legal exhaust/signage rights.",
         "6. Security Deposit Transfer & Written Attornment Letter: Deduct or transfer the 3–6 month refundable security deposit cleanly at sale-deed closing and issue a formal tripartite intimation/attornment notice redirecting future rent + Form 16A TDS to your PAN and bank account.",
@@ -243,6 +243,9 @@ export const preLeasedCommercialGuide: Article = {
     },
   ],
   sources: [
+    { label: "Income Tax Department guidance on rent withholding under Section 393", href: registrySources.rentTds },
+    { label: "CBIC guidance on GST and the sale of completed buildings", href: registrySources.gstBuildingSales },
+    { label: "GST Council notifications on commercial rent and reverse charge", href: registrySources.gstRentReverseCharge },
     {
       label: "GMADA Official Approved Layout & Zoning Plans",
       href: "https://gmada.gov.in/en/information/zoning-layout-plans",
@@ -270,7 +273,7 @@ export const preLeasedCommercialGuide: Article = {
       question:
         "What net rental yield do pre-leased properties in CP67 and Airport Road Mohali actually deliver?",
       answer:
-        "While seller brochures advertise 6.0% to 8.5% gross yields, true net yields after factoring 5%–7% Punjab Stamp Duty + 1% Registration, MC Mohali commercial property tax, insurance, CAM gaps, and vacancy reserves usually settle between 5.75% and 7.80% depending on corridor and escalation timing.",
+        "Calculate net yield from the signed lease and recent payments. Deduct property tax, insurance, unrecovered maintenance and vacancy from annual rent, then divide by the price plus acquisition costs.",
     },
     {
       question:
@@ -282,13 +285,13 @@ export const preLeasedCommercialGuide: Article = {
       question:
         "Do buyers pay GST on a ready pre-leased commercial shop or office with an Occupancy Certificate?",
       answer:
-        "No. Ready-to-move commercial properties that have already received a valid Occupancy Certificate (OC) from GMADA or the competent authority attract 0% GST on the purchase price—saving significant capital compared to under-construction commercial bookings.",
+        "A completed building sale falls outside GST when the entire consideration is received after the completion certificate, where required, or first occupation, whichever comes earlier. Check both the dates and the payment history.",
     },
     {
       question:
-        "How do 18% GST and 10% Section 194-I TDS work on monthly commercial rent in Mohali?",
+        "How do GST and TDS apply to monthly commercial rent in Mohali?",
       answer:
-        "Commercial rent and CAM attract 18% GST (billed by a GST-registered landlord, or payable directly by a GST-registered business tenant under Reverse Charge Mechanism if the landlord is unregistered under Notification 13/2017-CT). Separately, business tenants must deduct 10% TDS under Section 194-I on rent exceeding ₹2,40,000 per financial year and issue quarterly Form 16A.",
+        "Commercial rent is generally taxed at 18% GST. Check the parties’ registrations to determine who pays it. Under Section 393(1), specified tenants generally withhold 10% on land or building rent paid to a resident when it exceeds ₹50,000 for a month or part of a month.",
     },
     {
       question:

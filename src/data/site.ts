@@ -1,5 +1,9 @@
 import { mohaliGuides } from "./mohaliGuides";
 import { preLeasedCommercialGuide } from "./preLeasedGuide";
+import { registrySources } from "./propertyRegistry";
+import { punjabRealEstateLawsGuide } from "./punjabRealEstateLawsGuide";
+import { upgradedBuyerChecklists } from "./upgradedBuyerChecklists";
+import { upgradedMarketSellerGuides } from "./upgradedMarketSellerGuides";
 
 const vedangGoogleQuery =
   "Vedang Properties 171 MCC 2 GMADA Aerocity Mohali";
@@ -157,16 +161,16 @@ export type Article = {
 
 export const articles: Article[] = [
   ...mohaliGuides,
+  punjabRealEstateLawsGuide,
   preLeasedCommercialGuide,
   {
     slug: "gmada-it-city-mohali-plot-rates-commercial-investment-guide",
     category: "Buyer Guide",
     title:
       "GMADA IT City Mohali (Sectors 82-A, 83-A & 101-A): 2027 Plot Rates, Commercial Hubs & Investment Guide",
-    metaTitle:
-      "GMADA IT City Mohali: 2027 Plot Rates, Master Plan & Investment Guide",
+    metaTitle: "GMADA IT City Mohali (2027): Plot Rates & Map PDF",
     metaDescription:
-      "Comprehensive 2027 investment guide to GMADA IT City Mohali (Sectors 82-A, 83-A & 101-A): verified plot rates (100–500 sq yd), circle rates, Infosys IT campus, master plan PDF & due diligence.",
+      "2027 guide to GMADA IT City Mohali (82A, 83A & 101A): verified plot rates (100–500 sq yd), ₹36k–₹55k collector floor, Infosys campus & master plan PDF.",
     faqHeading:
       "Frequently asked questions: GMADA IT City Mohali plot rates, allotment & investment (2027)",
     excerpt:
@@ -485,10 +489,9 @@ export const articles: Article[] = [
     category: "Buyer Guide",
     title:
       "GMADA Aerotropolis Mohali: Pockets A to D, Land Pooling LOI & Ground-Floor Investment Guide (2027)",
-    metaTitle:
-      "GMADA Aerotropolis Mohali: Pockets A-D & Land Pooling Guide",
+    metaTitle: "GMADA Aerotropolis Mohali: Land Pooling & LOI 2027",
     metaDescription:
-      "Detailed 2027 investor analysis of GMADA Aerotropolis Mohali (5,500 acres): Pockets A to D layout, land pooling LOI mechanics, price trends & due diligence.",
+      "2027 investor analysis of GMADA Aerotropolis Mohali (5,500 acres): Pockets A–D layout, land-pooling LOI rates, village pools & verification checklist.",
     faqHeading:
       "Frequently asked questions: GMADA Aerotropolis Mohali land pooling, pockets & allotment (2027)",
     excerpt:
@@ -783,9 +786,9 @@ export const articles: Article[] = [
     category: "Buyer Guide",
     title:
       "Independent Builder Floors vs. High-Rise Luxury Apartments in Mohali: Which Should You Buy in 2027?",
-    metaTitle: "Builder Floors vs Luxury Apartments Mohali: 2027 Guide",
+    metaTitle: "Builder Floors vs Apartments Mohali (2027 Guide)",
     metaDescription:
-      "Compare independent builder floors vs luxury high-rise apartments in Mohali: land ownership (UDS), maintenance costs, amenities, rental yield & resale liquidity.",
+      "Compare independent builder floors vs luxury high-rise apartments in Mohali: UDS land ownership, monthly CAM, rental yields & resale liquidity.",
     faqHeading:
       "Frequently asked questions: Builder floors vs luxury apartments in Mohali (2027)",
     excerpt:
@@ -826,11 +829,6 @@ export const articles: Article[] = [
             label: "Read Luxury Apartments Guide on Airport Road Mohali",
             href: "/blog/luxury-apartments-airport-road-mohali-marbella-homeland-falcon-hero-homes",
             variant: "guide",
-          },
-          {
-            label: "View 3BHK Luxury Flat in Green Lotus Utsav",
-            href: "/listings/green-lotus-utsav-2100-sqft-3bhk",
-            variant: "primary",
           },
         ],
       },
@@ -1025,14 +1023,15 @@ export const articles: Article[] = [
     category: "Buyer Guide",
     title:
       "Commercial Property on Airport Road Mohali (PR-7): SCO Plots, Booths & Retail Showrooms Investment Guide",
-    metaTitle: "Commercial Property Airport Road Mohali: SCOs & Retail Guide",
+    metaTitle: "Airport Road SCOs & Retail Property Mohali (2027)",
     metaDescription:
-      "2027 investment guide to commercial SCO plots, double-storey booths & retail showrooms on Airport Road Mohali (PR-7): rental yields (6-8%), footfall & pricing.",
+      "2027 commercial guide for PR-7 Airport Road Mohali: SCO plots, booths & showrooms, 6%–8% yields, corporate footfall, collector floor & due diligence.",
     faqHeading:
       "Frequently asked questions: Commercial property & SCO plots on Airport Road Mohali (2027)",
     excerpt:
       "Comprehensive 2027 investor roadmap for commercial real estate on Airport Road Mohali (PR-7): GMADA SCO plots, double-storey shop booths, rental yields (6-8%), LRD financing, and due diligence.",
     date: "09 Nov 2026",
+    updatedDate: "12 Dec 2026",
     readTime: "14 min read",
     image: "/images/gallery-commercial.jpg",
     imageAlt:
@@ -1061,7 +1060,7 @@ export const articles: Article[] = [
           "Standard Commercial Lease Terms: 9-year long-term registered lease deed with a 3-year initial lock-in period and pre-agreed 15% rent escalation every 3 years.",
           "Capital Pricing Spectrum: Raw GMADA SCO plots trade at ₹4.5 Cr to ₹7.5 Cr; ready built-up multi-storey SCO buildings range from ₹7.0 Cr to ₹14 Cr; commercial shop booths trade at ₹1.10 Cr to ₹2.60 Cr.",
           "Financial Leverage (LRD): Pre-leased commercial units allow investors to secure Lease Rental Discounting (LRD) bank loans at competitive corporate interest rates (8.25% to 9.25%).",
-          "GST Nuance: Ready-to-move commercial properties holding an official GMADA Occupancy Certificate (OC) attract 0% GST (completely exempt).",
+          "Purchase GST: Check whether the full consideration was received after the completion certificate, where required, or first occupation, whichever came earlier.",
         ],
         links: [
           {
@@ -1103,7 +1102,7 @@ export const articles: Article[] = [
         paragraphs: [
           "Evaluating high-ticket commercial properties on Airport Road requires assessing operational infrastructure beyond basic title papers. Frontage service lane accessibility, dedicated customer parking bays, and municipal egress determine whether national retail brands will lease your building.",
         ],
-        image: "/images/commercial-due-diligence-pr7-preview.png",
+        image: "/images/commercial-due-diligence-pr7-preview.webp",
         imageAlt:
           "Commercial property due diligence framework covering parking, service lanes, tenant covenants, and GMADA compliance",
         imageCaption:
@@ -1130,7 +1129,7 @@ export const articles: Article[] = [
           "Mandatory 3-Year Lock-In: National corporate and retail tenants must be bound to a 3-year minimum lock-in period. If a tenant terminates early, they are legally liable for remaining rent during the lock-in term.",
           "Compounding Escalation Formula: Standard leases mandate a 15% rent escalation every 3 years. This triennial compounding model yields significantly higher net cash flow over a 9-year tenure compared to flat 5% annual increments.",
           "Fit-Out Rent-Free Period Norms: 30 days for bare-shell retail shops; 60 to 90 days for major restaurant/QSR anchors requiring heavy MEP, gas bank, and HVAC fit-outs.",
-          "Section 194-I Tax Deduction at Source (TDS): Corporate tenants deduct 10% TDS on commercial rent exceeding ₹2.40 Lakh annually. Landlords receive quarterly Form 16A certificates to claim tax offsets against overall annual liabilities.",
+          "Rent withholding under Section 393(1): Specified payers generally withhold 10% on land or building rent paid to a resident when it exceeds ₹50,000 for a month or part of a month. Check the payer category and filing requirements.",
         ],
       },
       {
@@ -1162,7 +1161,7 @@ export const articles: Article[] = [
           "Service Lane Access & Parking Sanction: Ensure the commercial complex has dedicated, approved ingress and egress cuts from the 200ft main highway to the service road. Buildings without approved service road cuts face frequent municipal barricading and severe tenant churn.",
           "Floor Area Ratio (FAR) & Basement Sanction: Inspect GMADA-sanctioned architectural drawings to verify whether basement space is legally approved for commercial storage/retail or strictly restricted to mechanical parking/services.",
           "Fire Department NOC & Structural Stability: Ensure multi-storey commercial buildings possess active Punjab Fire Services NOCs, functioning fire hydrants, dual exit stairwells, and structural stability certifications.",
-          "GST Compliance: Ready-to-move commercial properties holding an official GMADA Occupancy Certificate (OC) are completely exempt from GST (0% GST). Under-construction commercial properties attract 18% GST with input tax credit nuances.",
+          "GST: Review the completion documents and payment history before budgeting for purchase GST. Under-construction units may have different treatment depending on the project and the transaction.",
         ],
         links: [
           {
@@ -1208,6 +1207,8 @@ export const articles: Article[] = [
         label: "GMADA Commercial Building Regulations & Guidelines",
         href: "https://gmada.gov.in/en",
       },
+      { label: "Income Tax Department guidance on rent withholding under Section 393", href: registrySources.rentTds },
+      { label: "CBIC guidance on GST and the sale of completed buildings", href: registrySources.gstBuildingSales },
       {
         label: "Punjab Municipal Commercial Building Bye-Laws",
         href: "https://puda.gov.in/",
@@ -1274,9 +1275,9 @@ export const articles: Article[] = [
     category: "Buyer Guide",
     title:
       "Wave Estate Mohali (Sectors 85 & 99): Resale Plot Prices, Luxury Villas & Township Review (2026–2027)",
-    metaTitle: "Wave Estate Mohali Sectors 85 & 99: Plot Rates & Review",
+    metaTitle: "Wave Estate Sectors 85 & 99 Mohali: Rates & Review",
     metaDescription:
-      "In-depth review of Wave Estate Mohali (Sectors 85 & 99): 2027 resale plot rates (150–500 sq yd), luxury villas, maintenance, possession status & due diligence.",
+      "2027 review of Wave Estate Mohali (Sectors 85 & 99): 150–500 sq yd plot prices, luxury villas, ₹4,000/sq ft circle floor & developer transfer checks.",
     faqHeading:
       "Frequently asked questions: Wave Estate Mohali Sector 85 & 99 resale rates & amenities (2027)",
     excerpt:
@@ -1529,10 +1530,9 @@ export const articles: Article[] = [
     category: "Buyer Guide",
     title:
       "Is Aerocity Mohali a Good Place to Invest in 2027? (Plot Rates, Blocks A–J & Due Diligence Guide)",
-    metaTitle:
-      "Is Aerocity Mohali Good to Invest in 2027? (Plot Rates & Blocks)",
+    metaTitle: "Aerocity Mohali Investment 2027: Rates & Blocks",
     metaDescription:
-      "Detailed 2027 GMADA Aerocity Mohali investment analysis: block-wise plot rates (A–J), plots vs builder floors, PR-7 connectivity, extension fees & due diligence.",
+      "2027 GMADA Aerocity Mohali investment guide: Blocks A–J plot rates, PR-7/PR-9 connectivity, ₹55,000 collector floor, NDC transfer fees & resale outlook.",
     faqHeading:
       "Frequently asked questions: GMADA Aerocity Mohali property investment & plot rates (2027)",
     excerpt:
@@ -1597,7 +1597,7 @@ export const articles: Article[] = [
       {
         heading:
           "Unmatched connectivity: PR-7, PR-9 Southern Bypass & International Airport nexus",
-        image: "/images/map-aerocity-2027.png",
+        image: "/images/map-aerocity-2027.webp",
         imageAlt:
           "GMADA Aerocity Mohali Master Plan Map showing PR-7 Airport Road, PR-9 Bypass and Blocks A through J",
         imageCaption:
@@ -1652,7 +1652,7 @@ export const articles: Article[] = [
         bullets: [
           "1. GMADA Freehold Residential Plots (Land Ownership):\n• Ownership: 100% undisputed freehold title over the underlying land plot, fully registered with GMADA and the Punjab Revenue Department.\n• Capital Outlay: ₹70 Lakhs (for 100 sq. yd.) to ₹4.50+ Crore (for 500 sq. yd. / 1 Kanal).\n• ROI & Yield: Zero immediate rental income until developed, but yields the highest long-term unearned capital appreciation and multigenerational wealth preservation.\n• Ideal For: HNIs, NRIs, and long-term land bankers seeking absolute title security.",
           "2. Independent Builder Floors (Stilt + 3 Floors):\n• Ownership: Freehold floor ownership with undivided proportionate share (UDS) of land and dedicated covered stilt car parking.\n• Capital Outlay: ₹65 Lakhs to ₹85 Lakhs (for 150–200 sq. yd. 3 BHK) up to ₹1.10 Cr – ₹1.45 Cr (for 300–500 sq. yd. luxury 4 BHK floors with private elevator access).\n• ROI & Yield: Strong 3.5% to 4.5% gross annual rental yield driven by corporate and tech tenants; exceptional resale turnover speed.\n• Ideal For: Working professionals, nuclear families, and investors seeking immediate recurring cash flow.",
-          "3. High-Rise Luxury Apartments (Peripheral Aerocity Societies):\n• Societies: High-rise societies along Airport Road (e.g., Marbella Grand in 82A, Falcon View in 66A, Green Lotus Utsav).\n• Capital Outlay: ₹1.60 Cr to ₹4.50+ Cr.\n• ROI & Yield: 3.0% to 3.8% rental yield; comprehensive gated amenities (swimming pool, multi-tier security, clubhouse, power backup), but limited individual land ownership.\n• Ideal For: Buyers desiring resort-style community recreation with minimal property maintenance responsibilities.",
+          "3. High-Rise Luxury Apartments (Peripheral Aerocity Societies):\n• Societies: High-rise societies along Airport Road include Marbella Grand in 82A and Falcon View in 66A.\n• Capital Outlay: ₹1.60 Cr to ₹4.50+ Cr.\n• ROI & Yield: 3.0% to 3.8% rental yield; comprehensive gated amenities (swimming pool, multi-tier security, clubhouse, power backup), but limited individual land ownership.\n• Ideal For: Buyers desiring resort-style community recreation with minimal property maintenance responsibilities.",
         ],
       },
       {
@@ -1703,7 +1703,7 @@ export const articles: Article[] = [
       {
         heading:
           "How Vedang Properties guides your Aerocity property acquisition",
-        image: "/images/vedang-aerocity-advisory-desk.png",
+        image: "/images/vedang-aerocity-advisory-desk.webp",
         imageAlt:
           "Vedang Properties Real Estate Advisory Office at #171 MCC-2 GMADA Aerocity Mohali",
         imageCaption:
@@ -1856,6 +1856,9 @@ export const articles: Article[] = [
     category: "Buyer Guide",
     title:
       "Luxury Flats on Airport Road Mohali: Marbella Grand, Homeland, Falcon View & Hero Homes (2026 Price List & Guide)",
+    metaTitle: "Luxury Flats Airport Road Mohali: 2026 Price Guide",
+    metaDescription:
+      "Compare 2026 resale prices, floor plans & DC collector rates for Marbella Grand, Homeland Heights, Falcon View & Hero Homes on Airport Road Mohali.",
     excerpt:
       "Compare 2026 resale prices, floor plans, appreciation rates & verified location highlights for Marbella Grand, Homeland Heights, Falcon View & Hero Homes in Mohali.",
     date: "01 Nov 2026",
@@ -1956,7 +1959,7 @@ export const articles: Article[] = [
       {
         heading:
           "2. Homeland Heights (Sector 70) – Verified resale price list, price growth & location",
-        image: "/images/homeland-heights-resale-price-list.png",
+        image: "/images/homeland-heights-resale-price-list.webp",
         imageAlt:
           "Homeland Heights Sector 70 Mohali Resale Price List and Price Growth",
         imageCaption:
@@ -2071,7 +2074,7 @@ export const articles: Article[] = [
       {
         heading:
           "How Vedang Properties helps you buy apartments in these projects",
-        image: "/images/vedang-luxury-advisory-mohali-2026.png",
+        image: "/images/vedang-luxury-advisory-mohali-2026.webp",
         imageAlt:
           "Vedang Properties (vedangproperties.in) Luxury Residential Projects Advisory Mohali",
         imageCaption:
@@ -2188,9 +2191,14 @@ export const articles: Article[] = [
     category: "Market Notes",
     title:
       "Top 10 property dealers and real estate consultants in Mohali (2026 selection & due diligence guide)",
+    metaTitle: "Top Property Dealers in Mohali (2026 Guide)",
+    metaDescription:
+      "Compare Mohali, Aerocity & IT City property dealers and consultants by Punjab RERA status, collector-rate clarity, local office proof & verification checks.",
     excerpt:
       "A practical, verified guide to the top property dealers and real estate consultants in Mohali, SAS Nagar, and Aerocity—categorized by micro-market specialization, RERA compliance, and buyer due diligence.",
     date: "22 Oct 2026",
+    updatedDate: "08 Dec 2026",
+    author: "Vedang Properties",
     readTime: "14 min read",
     image: "/images/blog-area-comparison.jpg",
     imageAlt:
@@ -2262,7 +2270,7 @@ export const articles: Article[] = [
       {
         heading:
           "1. Vedang Properties – GMADA Aerocity, IT City & Airport Road Plotted Specialist",
-        image: "/images/vedang-properties-areas-we-serve-landscape.png",
+        image: "/images/vedang-properties-areas-we-serve-landscape.webp",
         imageAlt:
           "Vedang Properties - Verified Google Business Profile & Mohali Advisory",
         imageCaption:
@@ -2561,7 +2569,7 @@ export const articles: Article[] = [
       {
         heading:
           "How Vedang Properties delivers grounded advisory in GMADA Aerocity",
-        image: "/images/vedang-properties-introduction.png",
+        image: "/images/vedang-properties-introduction.webp",
         imageAlt:
           "Vedang Properties In-Person Consultation Hub in Aerocity Mohali",
         imageCaption:
@@ -2599,28 +2607,75 @@ export const articles: Article[] = [
         ],
       },
     ],
+    faqHeading:
+      "Frequently asked questions: choosing property dealers & consultants in Mohali",
+    keyTakeaways: [
+      "Prefer a verified local Mohali office (like GMADA Aerocity, IT City, Sector 70, or Sector 82) with Punjab RERA clarity over anonymous phone brokers.",
+      "Every genuine consultant separates market asking prices from official DC Collector Rates (Order No. 1550) and explains 5%–7% stamp duty + 1% registration upfront.",
+      "Inspect original GMADA Allotment / Conveyance Deeds, PLRS Jamabandi Fard, and active RERA status before signing any Biana or paying token money.",
+      "Avoid unregistered General Power of Attorney (GPA) shortcuts or urgent-cash token pressure without advocate verification timelines.",
+    ],
+    faqs: [
+      {
+        question: "How do I verify whether a property dealer in Mohali is trustworthy?",
+        answer:
+          "Confirm a physical local office address in S.A.S. Nagar, Punjab RERA agent/project transparency, clear sharing of exact plot/sector numbers before visiting, and willingness to provide original allotment/deed documents for independent advocate verification.",
+      },
+      {
+        question: "What brokerage or advisory structure is typical in Mohali real estate?",
+        answer:
+          "Standard brokerage varies between resale transactions, plotted allotments, and primary developer launches—always get commission percentages, included documentation support, and payment milestones confirmed in writing before site visits.",
+      },
+      {
+        question: "Why should Mohali buyers check RERA and GMADA portals independently too?",
+        answer:
+          "Even when working with an experienced consultant, cross-checking rera.punjab.gov.in, gmada.gov.in Approved Colonies, and plrs.org.in protects you from lapsed project registrations, pending recovery decrees, or boundary mismatches.",
+      },
+      {
+        question: "What areas do property consultants in GMADA Aerocity usually cover?",
+        answer:
+          "Most Aerocity-based advisors handle Aerocity Blocks A–J, IT City (66B, 82A, 83A, 101A), Sectors 76–89, Airport Road (PR-7), Aerotropolis Pockets A–J, Zirakpur, Kharar, and New Chandigarh Eco City 1–4.",
+      },
+    ],
   },
   {
     slug: "stamp-duty-and-property-registration-mohali-2026",
     category: "Buyer Guide",
-    title:
-      "Punjab stamp duty and property registration charges in Mohali (2026 statutory guide)",
+    title: "Punjab Stamp Duty and Property Registration in Mohali",
+    metaTitle: "Punjab Stamp Duty and Registry Fees in Mohali",
+    metaDescription:
+      "Understand Mohali property registration, including basic stamp duty, infrastructure charges, the registration fee cap, collector valuations and Easy Registry.",
     excerpt:
-      "A complete, mathematically worked-out statutory guide to Punjab stamp duty rates, women's concessions, SAS Nagar collector rates, NGDRS online portal procedures, and GMADA transfer fees.",
+      "A complete, mathematically worked-out statutory guide to the 2026 registry fee in Punjab, stamp duty rates, women's concessions, ₹2 lakh registration fee ceiling, SAS Nagar collector rates, Easy Registry / NGDRS online procedures, and GMADA transfer fees.",
     date: "16 Oct 2026",
+    updatedDate: "12 Dec 2026",
+    author: "Vedang Properties",
     readTime: "12 min read",
     image: "/images/blog-verify-documents.jpg",
     imageAlt:
       "Official property registration and document verification in Mohali Punjab",
     tags: [
+      "Registry fee in Punjab 2026",
       "Stamp duty Mohali",
       "Punjab property registry",
+      "Easy Registry Punjab",
       "NGDRS Punjab",
       "Collector rates SAS Nagar",
       "GMADA transfer fee",
       "Legal due diligence",
     ],
+    keyTakeaways: [
+      "Budget separately for basic stamp duty, infrastructure charges, and the registration fee. The fee for an ordinary sale deed is generally 1% of the applicable value with a ₹2 lakh cap.",
+      "Under Section 47-A of the Indian Stamp Act, duties always apply on whichever is HIGHER: your actual agreement price or the active District Collector Rate under DC Order No. 1550.",
+      "Punjab's Easy Registry system (easyregistry.punjab.gov.in) integrated with NGDRS delivers a 48-hour digital draft deed pre-check before payment and flexible Sub-Registrar slot choice across S.A.S. Nagar district desks.",
+      "Executing the Sale Deed does not automatically update revenue or authority ownership—complete PLRS Intkal (Mutation) on plrs.org.in and GMADA Re-Allotment endorsement on puda.gov.in immediately afterward.",
+    ],
     sources: [
+      { label: "CAG report on Punjab stamp duty and registration fees", href: registrySources.punjabFees },
+      {
+        label: "Punjab Easy Registry Portal (easyregistry.punjab.gov.in)",
+        href: "https://easyregistry.punjab.gov.in/",
+      },
       {
         label: "NGDRS Punjab (Official Registration & Appointment Portal)",
         href: "https://punjab.ngdrs.gov.in/",
@@ -2666,13 +2721,22 @@ export const articles: Article[] = [
           "Under the Indian Stamp Act, 1899 (as amended by the State of Punjab), stamp duty is a mandatory state tax payable on instruments of conveyance, sale, gift, and exchange. Punjab revenue rules offer progressive, gender-differentiated duty tiers specifically to encourage property ownership among women:",
         ],
         bullets: [
-          "Sole Female Buyer: 5% Total Duty — Includes 3% Basic Stamp Duty (with a 2% statutory state concession for women), plus 1% Punjab Social Security Fund (PSSF) Cess, and 1% Punjab Rural Infrastructure Development Board (PRIDB) Cess.",
-          "Sole Male Buyer: 7% Total Duty — Includes 5% Basic Stamp Duty, plus 1% PSSF Cess, and 1% PRIDB Cess.",
-          "Joint Ownership (Male + Female, e.g., Husband & Wife): 6% Total Duty — Blended 4% Basic Stamp Duty, plus 1% PSSF Cess, and 1% PRIDB Cess (yielding an effective 1% net saving across the transaction).",
-          "Joint Ownership (Female + Female): 5% Total Duty — Retains the full 2% statutory concession across the entire consideration.",
-          "Joint Ownership (Male + Male): 7% Total Duty — Standard rate applied across the entire valuation.",
-          "Registration Fee: Flat 1% of the total transaction or collector value (levied uniformly across all categories by the Punjab Revenue Department).",
-          "Pasting / Computer Facilitation Fee: ₹500 to ₹1,000 per deed at the Sub-Registrar counter.",
+          "For the ordinary sale examples below, the basic stamp duty assumptions are 3% for a sole female buyer, 4% for joint male and female buyers, and 5% at the standard rate. Confirm the concession for the deed with the Sub-Registrar.",
+          "The CAG report records a 1% Social Infrastructure Cess, 1% Infrastructure Development Fee, and 0.25% Special Infrastructure Development Fee on applicable purchases.",
+          "Registration Fee: 1% of the total transaction or collector value, capped at a statutory maximum ceiling of ₹2,00,000 per deed across Punjab.",
+          "Check the official challan for any further charges and exemptions.",
+        ],
+        links: [
+          {
+            label: "Open Live Punjab Stamp Duty & Registry Calculator →",
+            href: "/tools/stamp-duty-calculator",
+            variant: "primary",
+          },
+          {
+            label: "Punjab Real Estate Laws Guide (PAPRA, RERA & Sec 47-A)",
+            href: "/blog/punjab-real-estate-laws-papra-rera-stamp-act-registry-guide",
+            variant: "guide",
+          },
         ],
       },
       {
@@ -2699,12 +2763,12 @@ export const articles: Article[] = [
         heading:
           "Worked Calculation 1: 3 BHK Apartment in Sector 82 / Airport Road (₹80 Lakhs)",
         paragraphs: [
-          "Consider a buyer purchasing a 3-bedroom luxury flat near Airport Road with an agreed market and collector valuation of ₹80,00,000 (₹80 Lakhs). Here is the exact mathematical comparison of government charges based on deed structuring:",
+          "For an illustrative ₹80 lakh valuation, the figures below include basic stamp duty, the 2.25% combined infrastructure charges, and registration. Check the actual challan for any other charges.",
         ],
         bullets: [
-          "Option A: Registered solely in Husband's name (Male)\n• Stamp Duty (7%): ₹5,60,000\n• Registration Fee (1%): ₹80,000\n• Total Government Registry Outlay: ₹6,40,000",
-          "Option B: Registered solely in Wife's name (Female)\n• Stamp Duty (5%): ₹4,00,000\n• Registration Fee (1%): ₹80,000\n• Total Government Registry Outlay: ₹4,80,000\n• Direct Financial Saving: ₹1,60,000 (A direct 2.0% cash saving on total purchase cost).",
-          "Option C: Joint Registration (Husband & Wife)\n• Stamp Duty (6%): ₹4,80,000\n• Registration Fee (1%): ₹80,000\n• Total Government Registry Outlay: ₹5,60,000\n• Direct Financial Saving: ₹80,000 (A balanced compromise combining legal co-ownership and stamp savings).",
+          "Standard rate: ₹4,00,000 basic stamp duty + ₹1,80,000 infrastructure charges + ₹80,000 registration = ₹6,60,000.",
+          "Sole female buyer: ₹2,40,000 basic stamp duty + ₹1,80,000 infrastructure charges + ₹80,000 registration = ₹5,00,000.",
+          "Joint male and female buyers: ₹3,20,000 basic stamp duty + ₹1,80,000 infrastructure charges + ₹80,000 registration = ₹5,80,000.",
         ],
       },
       {
@@ -2715,25 +2779,26 @@ export const articles: Article[] = [
           "When executing a Freehold Registered Sale Deed on a 200 sq. yard plot with an evaluated value of ₹1,50,00,000 (₹1.50 Crore):",
         ],
         bullets: [
-          "Male Sole Buyer: 7% Stamp Duty (₹10,50,000) + 1% Registration (₹1,50,000) = ₹12,00,000 Total Statutory Dues.",
-          "Female Sole Buyer: 5% Stamp Duty (₹7,50,000) + 1% Registration (₹1,50,000) = ₹9,00,000 Total Statutory Dues (₹3,00,000 saved).",
-          "Joint (Husband + Wife): 6% Stamp Duty (₹9,00,000) + 1% Registration (₹1,50,000) = ₹10,50,000 Total Statutory Dues (₹1,50,000 saved).",
+          "Standard rate: ₹12,37,500 including basic duty, infrastructure charges, and registration.",
+          "Sole female buyer: ₹9,37,500 on the same assumptions.",
+          "Joint male and female buyers: ₹10,87,500 on the same assumptions.",
           "GMADA Transfer Permission (Unregistered Plot Rights): If buying an un-conveyed allotment, transfer occurs through GMADA/PUDA citizen e-services. GMADA levies an administrative transfer fee (subject to current PUDA policy notifications) rather than immediate full Sub-Registrar stamp duty. Once the allotment is fully paid up, the final buyer executes the Conveyance Deed paying applicable stamp duty.",
         ],
       },
       {
         heading:
-          "The 6-step Mohali property registration workflow on NGDRS Punjab",
+          "Punjab Easy Registry: 48-hour pre-check & flexible SAS Nagar Sub-Registrar desks",
         paragraphs: [
-          "Property registration in Mohali (SAS Nagar) is executed digitally through the National Generic Document Registration System (NGDRS Punjab portal at punjab.ngdrs.gov.in). The practical workflow consists of six mandatory steps:",
+          "Property registration in Mohali (SAS Nagar) is executed digitally through Punjab's Easy Registry framework integrated with NGDRS (easyregistry.punjab.gov.in / punjab.ngdrs.gov.in), giving buyers district-wide Sub-Registrar desk flexibility across Mohali, Kharar, Dera Bassi, Zirakpur, Majri, and Banur plus a 48-hour online pre-registration document scrutiny window before final fee lock-in.",
+          "Once approved digitally, buyer and seller attend one streamlined biometric execution visit (~35 minutes on site) followed by automated status tracking:",
         ],
         bullets: [
-          "Step 1: Document Due Diligence & Clearance — Verify chain deeds, title clearance, GMADA No Dues Certificate (NDC), or Municipal Corporation SAS Nagar property tax clearance receipts.",
+          "Step 1: Document Due Diligence & Clearance — Verify chain deeds, title clearance, GMADA No Dues Certificate (NDC), or Municipal Corporation SAS Nagar / Kharar / Zirakpur property tax clearance receipts.",
           "Step 2: Sale Deed Drafting — Have a licensed Punjab document writer or property advocate draft the conveyance deed, specifying exact Khasra/Khatauni numbers, plot coordinates, carpet area, consideration breakdown, and boundary schedules.",
           "Step 3: Procuring e-Stamp Certificate — Purchase the e-Stamp certificate through authorized Stock Holding Corporation of India (SHCIL) branches, approved Punjab banks, or directly via NGDRS online net-banking payment.",
-          "Step 4: NGDRS Online Entry & Appointment Scheduling — Upload the deed draft, buyer/seller demographic details, Aadhaar credentials, and property valuations onto punjab.ngdrs.gov.in, and schedule a physical appointment slot at Tehsil SAS Nagar.",
-          "Step 5: Physical Execution at Sub-Registrar Office — Buyer, seller, and two independent adult witnesses visit the Sub-Registrar Office (Tehsil Complex at the District Administrative Complex, Sector 76, Mohali). Biometric thumbprints and digital webcam photographs are captured before the Sub-Registrar.",
-          "Step 6: Document Endorsement & Collection — The Sub-Registrar reviews the deed and authorizes digital registration. The certified registered deed is signed, assigned a unique registration number/volume/page, and handed over or made downloadable within 24 to 48 hours.",
+          "Step 4: Easy Registry / NGDRS 48-Hour Pre-Check & Slot Booking — Upload the draft deed, Aadhaar credentials, and valuations onto easyregistry.punjab.gov.in, clear digital pre-scrutiny within 48 hours, and pick your preferred S.A.S. Nagar Sub-Registrar slot.",
+          "Step 5: Physical Execution at Sub-Registrar Office — Buyer, seller, and two independent adult witnesses appear once with originals for biometric thumbprints and digital webcam photographs before the Sub-Registrar.",
+          "Step 6: Document Endorsement & Collection — The Sub-Registrar reviews the deed and authorizes digital registration. The certified registered deed is signed, assigned a unique registration number/volume/page, and made downloadable.",
         ],
       },
       {
@@ -2769,627 +2834,38 @@ export const articles: Article[] = [
         ],
       },
     ],
-  },
-  {
-    slug: "mohali-property-search-trends-2026",
-    category: "Market Notes",
-    title: "Mohali property search trends in 2026: what buyers are really comparing",
-    excerpt:
-      "A practical look at the search phrases, locality questions, and buyer priorities shaping Mohali property decisions in 2026.",
-    date: "14 Jul 2026",
-    readTime: "9 min read",
-    image: "/images/blog-area-comparison.jpg",
-    imageAlt:
-      "Modern commercial building visual for Mohali property search trends",
-    tags: [
-      "Property consultants in Mohali",
-      "2026 trends",
-      "Locality guide",
-    ],
-    sources: officialSourceLinks,
-    map: {
-      title: "Mohali and airport-side search context",
-      query: "Mohali Aerocity IT City Airport Road",
-      href: "https://www.google.com/maps/search/?api=1&query=Mohali%20Aerocity%20IT%20City%20Airport%20Road",
-    },
-    sections: [
+    faqHeading:
+      "Frequently asked questions: Punjab stamp duty, Easy Registry & registration fees in Mohali",
+    faqs: [
       {
-        heading: "Search terms are getting more local",
-        paragraphs: [
-          "A buyer rarely searches only for property in Mohali anymore. The useful searches are more specific: property consultants in Mohali, best property dealers in Mohali, property dealer in Aerocity Mohali, plots in Mohali, commercial property in Mohali, Kharar property consultant, Zirakpur property consultant, or flats near Airport Road Mohali.",
-          "These phrases show intent, not certainty. A person typing best property dealers in Mohali is usually looking for a trustworthy local advisor, quick response, location knowledge, and practical shortlisting. The website should answer that intent with useful guidance, not with exaggerated claims.",
-        ],
+        question: "What is the current Punjab stamp duty and registry fee in Mohali in 2026?",
+        answer:
+          "Check the eligible ownership category and the applicable valuation. The registration fee for an ordinary sale deed is generally 1% with a ₹2 lakh cap. Stamp duty and infrastructure charges appear separately on the challan.",
       },
       {
-        heading: "The main buyer questions behind the keywords",
-        paragraphs: [
-          "Most search phrases are really shorthand for a question. Property consultants in Mohali means the visitor wants someone who can compare areas and filter options. Plot dealer in Mohali means they may need help with location, paperwork comfort, access road, and development status. Commercial property Mohali usually means frontage, parking, permitted use, visibility, and tenant practicality.",
-          "Good local SEO should match these questions clearly. That is why a real estate website should include area guides, buyer checklists, document-check notes, seller preparation articles, and direct contact paths through phone and WhatsApp.",
-        ],
+        question: "How much can families save by registering property in a woman's or joint name?",
+        answer:
+          "In the examples, the sole female buyer pays 2 percentage points less in basic duty than the standard rate. Joint male and female buyers pay 1 percentage point less in basic duty. Confirm the concession for the exact deed.",
       },
       {
-        heading: "Connectivity is shaping shortlists",
-        paragraphs: [
-          "Across Indian real estate coverage in 2026, connectivity keeps appearing as a major buyer filter. In Mohali, that translates into practical interest around Aerocity, IT City, Airport Road, Kharar, Zirakpur, New Chandigarh, and other Tricity movement corridors.",
-          "Connectivity should still be checked on the ground. A location can look close on a map but feel different because of traffic turns, road width, last-mile access, parking, daily market distance, or construction activity. The right question is not only how far it is, but how usable the route is for the buyer's daily routine.",
-        ],
+        question: "What is the Punjab Easy Registry system in District S.A.S. Nagar?",
+        answer:
+          "Easy Registry (easyregistry.punjab.gov.in) paired with NGDRS provides 48-hour digital pre-scrutiny of unsigned draft deeds before fee payment, transparent single-visit biometric completion, and Sub-Registrar slot choice across designated S.A.S. Nagar offices.",
       },
       {
-        heading: "Premium demand does not remove budget discipline",
-        paragraphs: [
-          "Recent housing-market commentary has highlighted buyer interest in premium and better-located homes, but that does not mean every premium-looking property is automatically a better decision. In Mohali, buyers should compare the actual apartment, floor, plot, or commercial unit instead of reacting only to the word premium.",
-          "A stronger decision checks layout, usable area, parking, lift quality, maintenance expectations, possession status, approach road, legal comfort, and how much extra money may be needed after purchase.",
-        ],
+        question: "What happens if someone registers below the Mohali Collector Rate?",
+        answer:
+          "Under Section 47-A of the Indian Stamp Act, the Sub-Registrar impounds under-valued deeds and refers them to the Collector for deficit duty recovery with penal interest (typically 12%–18% p.a.) and statutory fines.",
       },
       {
-        heading: "Useful keyword groups for Mohali pages",
-        bullets: [
-          "Advisor intent: property consultants in Mohali, real estate consultant in Mohali, property dealer Mohali, best property dealers in Mohali.",
-          "Residential intent: flats in Mohali, independent floors in Mohali, villas in Mohali, premium homes in Mohali, residential property consultant Mohali.",
-          "Plot intent: plots in Mohali, plot dealer in Mohali, Aerocity plot consultant, GMADA Aerocity plot guidance.",
-          "Commercial intent: commercial property in Mohali, SCO in Mohali, office space Mohali, Airport Road commercial property.",
-          "Location intent: Aerocity Mohali, IT City Mohali, Airport Road Mohali, Kharar, Zirakpur, New Chandigarh.",
-        ],
-      },
-      {
-        heading: "How buyers should use search results",
-        paragraphs: [
-          "Search results are only the first filter. After finding a property consultant or dealer, buyers should still check response quality, local clarity, whether the advisor asks useful questions, and whether the options shared match the buyer's budget and purpose.",
-          "A good advisor should slow down the process when needed. If documentation, possession, pricing, or location clarity is weak, the next step should be verification, not pressure.",
-        ],
-      },
-      {
-        heading: "A practical shortlisting process",
-        bullets: [
-          "Write the exact purpose: self-use, rental income, office, shop, resale, plot holding, or family home.",
-          "Pick two or three location belts instead of searching the whole Tricity at once.",
-          "Compare options using the same points: budget, access, paperwork comfort, parking, surroundings, and future usability.",
-          "Ask for recent photos, location clarity, and basic payment breakup before travelling.",
-          "Use official portals and legal review before token, agreement, or transfer decisions.",
-        ],
-      },
-      {
-        heading: "How Vedang Properties can use this search intent",
-        paragraphs: [
-          "Vedang Properties can serve search visitors best by answering practical questions quickly: which locality fits their use case, what kind of property they want, what budget range is realistic, and what should be verified before a visit.",
-          "The goal is not to claim that every option is perfect. The goal is to help buyers and sellers in Mohali compare real choices with cleaner information and fewer wasted visits.",
-        ],
+        question: "Does registration end the legal transfer process in Mohali?",
+        answer:
+          "No. After executing the Sale Deed, immediately file for Intkal (Mutation) via plrs.org.in / local Sewa Kendra and complete GMADA ownership endorsement on puda.gov.in (for sector allotments), alongside PSPCL electricity and MC property tax UPID updates.",
       },
     ],
   },
-  {
-    slug: "premium-homes-mohali-2026-checklist",
-    category: "Buyer Guide",
-    title: "Premium homes in Mohali: how to judge luxury, location, and livability",
-    excerpt:
-      "A detailed checklist for buyers comparing premium apartments, villas, independent floors, and higher-budget homes in Mohali.",
-    date: "14 Jul 2026",
-    readTime: "9 min read",
-    image: "/images/blog-premium-homes.jpg",
-    imageAlt: "Premium home exterior visual for Mohali luxury home guidance",
-    tags: ["Premium homes", "Buyer checklist", "Mohali"],
-    map: {
-      title: "Premium home search context in Mohali",
-      query: "Premium homes Mohali Aerocity IT City Sector 126",
-      href: "https://www.google.com/maps/search/?api=1&query=Premium%20homes%20Mohali%20Aerocity%20IT%20City%20Sector%20126",
-    },
-    sections: [
-      {
-        heading: "Premium should mean practical quality",
-        paragraphs: [
-          "Premium homes in Mohali are often searched as luxury flats in Mohali, villas in Mohali, independent floors in Mohali, or premium residential property near Aerocity and IT City. The words sound attractive, but a buyer should translate them into measurable points.",
-          "A premium home should offer better daily comfort, stronger location logic, cleaner maintenance, useful parking, better construction feel, sensible layout, and a more reliable ownership or project context. If these are missing, the premium may be more about marketing than livability.",
-        ],
-      },
-      {
-        heading: "Start with the buyer profile",
-        paragraphs: [
-          "A family buying for self-use should judge a premium home differently from an investor or an NRI buyer looking for easier management. Self-use depends on commute, schools, markets, security, maintenance, room sizes, sunlight, and long-term comfort. Investment decisions depend more on tenant profile, holding cost, resale audience, documentation, and exit timing.",
-          "Before comparing properties, write down the non-negotiables: location belt, minimum usable space, parking requirement, floor preference, lift requirement, possession timeline, and budget ceiling after registry, interiors, and maintenance deposits.",
-        ],
-      },
-      {
-        heading: "Location: premium on map versus premium in real life",
-        paragraphs: [
-          "A property may be close to Airport Road, Aerocity, IT City, Kharar, or Zirakpur on the map, but the real experience depends on the exact approach road, traffic flow, nearby development, parking behavior, and day-to-day convenience.",
-          "Visit the surrounding area, not just the sample flat or house. Check how the entry feels, whether the road is comfortable at busy hours, whether nearby shops and services are practical, and whether ongoing construction may affect daily living for the next few years.",
-        ],
-      },
-      {
-        heading: "Layout and usable space",
-        bullets: [
-          "Check room dimensions, not only super area or headline size.",
-          "Look at storage, kitchen utility, balcony use, ventilation, and natural light.",
-          "For villas and floors, check stair comfort, parking placement, roof rights, and privacy.",
-          "For apartments, check lift count, corridor width, tower density, and floor plan efficiency.",
-          "Ask what is included: wardrobes, modular kitchen, air-conditioning, fixtures, parking, clubhouse, or other amenities.",
-        ],
-      },
-      {
-        heading: "Amenities should match usage",
-        paragraphs: [
-          "A long amenity list can look impressive, but it should be checked against real use. Buyers should ask whether the clubhouse, gym, park, pool, security, power backup, visitor parking, and maintenance team are operational, planned, or only promised.",
-          "Maintenance cost matters. Premium amenities can increase monthly charges, so buyers should understand what they are paying for and whether the facilities will actually be used by the family or tenant.",
-        ],
-      },
-      {
-        heading: "Premium budget should include after-purchase costs",
-        paragraphs: [
-          "A higher-budget home can still feel financially tight if the buyer only plans for the sale price. Registry, stamp duty, interiors, furniture, electrical work, parking, maintenance deposits, loan processing, shifting, and repairs should be estimated before final decision.",
-          "For ready homes, inspect seepage, flooring, bathrooms, woodwork, electrical load, air-conditioning points, lift condition, and society maintenance. For under-construction or new inventory, understand payment schedule, possession timeline, and what happens if completion or handover takes longer than expected.",
-        ],
-      },
-      {
-        heading: "Builder, society, and paperwork comfort",
-        bullets: [
-          "Ask for project, ownership, allotment, registry, or transfer details based on property type.",
-          "For covered projects, check RERA applicability and project information where relevant.",
-          "For resale units, understand ownership chain, loan status, dues, and possession condition.",
-          "For independent floors or villas, clarify land share, access, parking, roof rights, and construction approvals where applicable.",
-          "Use a qualified legal professional before token, agreement, or final transfer.",
-        ],
-      },
-      {
-        heading: "Investment expectations need caution",
-        paragraphs: [
-          "Premium housing can attract attention, but no property consultant should promise fixed appreciation or guaranteed returns. The safer discussion is about location quality, rental audience, holding period, maintenance cost, property condition, and the likely future buyer or tenant profile.",
-          "If rental income is important, compare the tenant type that would realistically choose the property. A premium home with weak access, high maintenance, or poor daily convenience may be harder to rent than a simpler but better-located option.",
-        ],
-      },
-      {
-        heading: "Site visit checklist for premium homes",
-        bullets: [
-          "Visit during daylight and, if possible, once during a busier traffic window.",
-          "Check entry, parking, lift, security, maintenance, common areas, and nearby construction.",
-          "Ask for written clarity on inclusions, possession, dues, charges, and handover condition.",
-          "Compare at least two location belts before assuming one project is the obvious choice.",
-          "Do not let premium branding replace legal, financial, and practical checks.",
-        ],
-      },
-      {
-        heading: "How Vedang Properties can help",
-        paragraphs: [
-          "Vedang Properties can help premium-home buyers compare options across Mohali and nearby corridors by use case: family living, investment, rental, resale, villa, independent floor, or apartment.",
-          "The advisory focus is to filter options before visits, organize questions, compare practical strengths and limitations, and help the buyer move toward professional document review with better clarity.",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "buying-plot-mohali-shortlisting-checks",
-    category: "Buyer Guide",
-    title: "Buying a plot in Mohali: checks before shortlisting",
-    excerpt:
-      "A practical plot-buying guide for checking location, access, development status, paperwork comfort, and budget before making a site visit.",
-    date: "03 Jul 2026",
-    readTime: "7 min read",
-    image: "/images/blog-plot-checks.jpg",
-    imageAlt: "Independent home exterior used for Mohali plot buying guidance",
-    tags: ["Plots", "Buyer checklist", "Mohali"],
-    map: {
-      title: "Aerocity and nearby plot context",
-      query: "Aerocity Mohali",
-      href: "https://www.google.com/maps/search/?api=1&query=Aerocity%20Mohali",
-    },
-    sections: [
-      {
-        heading: "Start with the purpose of the plot",
-        paragraphs: [
-          "A plot for building a family home should be judged differently from a plot kept for long-term holding. For self-use, road access, surrounding development, daily convenience, school or office movement, and immediate livability matter more. For a longer-horizon decision, paperwork comfort, locality growth, holding cost, and future exit options become more important.",
-          "Before visiting, write down the preferred location belt, approximate size, budget range, expected possession or transfer timeline, and whether construction is planned soon. This avoids wasting time on plots that look attractive on price but do not match the buyer's actual plan.",
-        ],
-      },
-      {
-        heading: "Check access before checking only rate",
-        paragraphs: [
-          "The quoted rate is only one part of the decision. A buyer should also understand the approach road, road width, corner or non-corner position, nearby built-up activity, drainage condition, parking comfort, and whether the immediate surroundings support the intended use.",
-          "For residential use, it helps to visit during different times if possible. A location may feel open during the day but behave differently during office hours, evenings, or weekends. Nearby construction, traffic movement, market distance, and noise can change the real experience of the location.",
-        ],
-      },
-      {
-        heading: "Understand the shape and usability",
-        bullets: [
-          "Confirm the approximate plot dimensions, frontage, depth, and access side.",
-          "Check whether the plot shape supports the kind of home or commercial use being imagined.",
-          "Ask if there are setbacks, road widening concerns, or layout conditions that affect construction planning.",
-          "Compare corner, park-facing, main-road, and inner-lane plots by usability, not only by premium.",
-        ],
-      },
-      {
-        heading: "Ask for paperwork early",
-        paragraphs: [
-          "Plot decisions need careful document review. Buyers should ask for the ownership or allotment trail, approval or colony context where applicable, dues status, transfer process, and any conditions attached to the plot before moving toward payment.",
-          "Do not treat a forwarded photo, location pin, or verbal assurance as enough. A qualified legal professional should review the relevant documents before token, agreement, transfer, or construction-related decisions.",
-        ],
-      },
-      {
-        heading: "Budget beyond the plot price",
-        paragraphs: [
-          "A plot budget should include more than the headline price. Registry or transfer charges, legal review, possible authority dues, boundary work, site clearing, construction planning, and future holding costs can all affect the final comfort level.",
-          "If the plan is to construct soon, also consider the cost of approvals, architect or contractor input, utilities, boundary wall, temporary site arrangements, and time needed before actual construction can start.",
-        ],
-      },
-      {
-        heading: "Questions before paying token",
-        bullets: [
-          "Who is the current owner or allottee, and what documents can be shown for review?",
-          "Are there any dues, loans, disputes, or transfer conditions that should be disclosed?",
-          "What exactly is included in the quoted amount, and what is payable separately?",
-          "Is the plot vacant, demarcated, and visitable without confusion?",
-          "What is the expected timeline from token to agreement, document review, and final transfer?",
-        ],
-      },
-      {
-        heading: "How Vedang can help",
-        paragraphs: [
-          "Vedang Properties can help buyers filter plot options by location, purpose, budget comfort, and visit-worthiness before they spend time travelling across multiple pockets. The goal is to compare practical options and slow down where paperwork or site conditions need more clarity.",
-          "Final legal, financial, and construction-related decisions should still be taken after professional review. The advisory role is to organize the early comparison and make the buyer's next questions sharper.",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "commercial-property-mohali-visit-checks",
-    category: "Market Notes",
-    title: "Commercial property in Mohali: what to check before a visit",
-    excerpt:
-      "A clear commercial-property checklist covering frontage, parking, access, usage, visibility, paperwork, and rental practicality.",
-    date: "03 Jul 2026",
-    readTime: "7 min read",
-    image: "/images/blog-commercial-checks.jpg",
-    imageAlt: "Commercial building visual for Mohali commercial property guidance",
-    tags: ["Commercial", "SCO", "Mohali"],
-    map: {
-      title: "Airport Road commercial context",
-      query: "Airport Road Mohali",
-      href: "https://www.google.com/maps/search/?api=1&query=Airport%20Road%20Mohali",
-    },
-    sections: [
-      {
-        heading: "Commercial use needs a different checklist",
-        paragraphs: [
-          "A commercial property should not be compared only by size and price. The practical value depends on access, visibility, permitted use, frontage, parking comfort, surrounding activity, fit-out cost, and whether the location suits the intended business or tenant.",
-          "Before a visit, define the use case clearly: self-use, rental income, showroom, office, clinic, food-related use, storage, service business, or long-term investment. Each use case has different site requirements.",
-        ],
-      },
-      {
-        heading: "Frontage and visibility",
-        paragraphs: [
-          "For many commercial spaces, frontage and visibility can matter as much as covered area. A wider frontage may support signage and customer entry better, while a hidden or awkward entry can reduce practical value even if the price looks attractive.",
-          "During a visit, stand across the road and look at how the property appears from normal traffic movement. Check whether signboards, trees, poles, parking, turns, or neighboring buildings affect visibility.",
-        ],
-      },
-      {
-        heading: "Parking and access",
-        bullets: [
-          "Check customer parking, staff parking, loading or unloading comfort, and entry or exit flow.",
-          "Observe whether vehicles can stop safely without blocking the road.",
-          "Look at traffic movement during business hours, not only during a quiet visit window.",
-          "For upper-floor offices, check lift access, staircase comfort, signage visibility, and common-area maintenance.",
-        ],
-      },
-      {
-        heading: "Permitted use and fit-out planning",
-        paragraphs: [
-          "Not every commercial-looking space is suitable for every business. Buyers and tenants should ask about permitted usage, society or market rules, authority conditions where applicable, and whether the planned business needs separate approvals or licenses.",
-          "Fit-out cost can change the deal. Flooring, electrical load, air-conditioning, washroom condition, frontage work, signage, partitions, and compliance requirements should be considered before comparing only rent or sale price.",
-        ],
-      },
-      {
-        heading: "Rental and investment thinking",
-        paragraphs: [
-          "For rental-focused decisions, ask who the likely tenant would be and why that tenant would choose the location. A property may look good on paper but still take time to lease if the frontage, access, parking, or market catchment is weak.",
-          "Avoid fixed return assumptions unless they are backed by actual lease terms and proper documentation. A better approach is to compare realistic tenant demand, holding ability, maintenance cost, fit-out expectations, and exit options.",
-        ],
-      },
-      {
-        heading: "Documents and deal clarity",
-        bullets: [
-          "Ask for ownership, allotment, registry, transfer, or lease-related documents depending on the property type.",
-          "Clarify dues, maintenance, tax, society charges, parking rights, and common-area responsibilities.",
-          "Confirm possession status and whether the property is vacant, leased, or owner-occupied.",
-          "Keep written clarity on price, rent, lock-in, deposit, handover condition, and fit-out permissions.",
-        ],
-      },
-      {
-        heading: "What to note after the visit",
-        paragraphs: [
-          "After visiting, compare each commercial option on the same points: access, visibility, parking, permitted use, paperwork comfort, rent or sale price, fit-out cost, and future tenant or buyer profile.",
-          "Vedang Properties can help organize commercial visits and compare the practical details, but legal and financial decisions should be reviewed independently before commitment.",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "mohali-buyer-site-visit-checklist",
-    category: "Buyer Guide",
-    title: "Mohali buyer checklist before a site visit",
-    excerpt:
-      "A practical checklist for buyers comparing apartments, builder floors, plots, or commercial property in Mohali and nearby areas.",
-    date: "19 Jun 2026",
-    readTime: "7 min read",
-    image: "/images/blog-site-visit.jpg",
-    imageAlt: "Home key visual for a Mohali buyer checklist",
-    tags: ["Site visit", "Buyer checklist", "Mohali"],
-    sections: [
-      {
-        heading: "Before choosing options",
-        paragraphs: [
-          "Start with a clear requirement instead of visiting every available option. Note the preferred location, budget range, property type, possession preference, and whether the purchase is for self-use, rental income, or long-term holding.",
-          "Ask for current availability and basic details before travelling: approximate area, floor or plot size, access road, parking, possession status, and whether the quoted amount includes common charges or other payable items.",
-        ],
-      },
-      {
-        heading: "Clarify your real budget",
-        paragraphs: [
-          "Many buyers begin with a headline budget but later discover additional costs that affect the final decision. Before visiting, keep a working estimate for registry, taxes, maintenance deposits, parking, interiors, loan processing, shifting, and immediate repairs.",
-          "A practical budget also includes flexibility. If two properties are close in price, compare what each one saves or costs over time: commute, maintenance, fit-out work, parking comfort, and resale or rental practicality.",
-        ],
-      },
-      {
-        heading: "Questions to ask before travelling",
-        bullets: [
-          "Is the property currently available, and who is coordinating the visit?",
-          "What is the exact location, sector, society, plot number, or nearby landmark?",
-          "What is included in the quoted amount, and what is excluded?",
-          "Is the property ready, under construction, rented, vacant, or owner-occupied?",
-          "Are photos recent, and can a short video be shared before the visit?",
-        ],
-      },
-      {
-        heading: "During the visit",
-        bullets: [
-          "Check road access, parking, lifts, water supply, power backup, and visible maintenance quality.",
-          "Compare the surroundings at different times if possible, especially traffic, market access, and noise.",
-          "For plots, confirm boundaries, approach road, nearby construction, and basic development status.",
-          "Do not rely only on sample flats, brochures, or verbal promises; ask what is included in writing.",
-        ],
-      },
-      {
-        heading: "Check the surrounding area",
-        paragraphs: [
-          "A property is not only the building or plot. The surrounding lane, access road, nearby construction, open drains, market distance, school or office commute, and evening activity can change the daily experience.",
-          "For end-use, walk or drive around the immediate area before finalizing your opinion. For investment, think about who the future tenant or buyer would be and whether the location will make sense to them too.",
-        ],
-      },
-      {
-        heading: "After the visit",
-        paragraphs: [
-          "Shortlist only the options where the documentation, location, budget, and practical usage all make sense. Final legal verification should always be done before payment or agreement.",
-        ],
-      },
-      {
-        heading: "Warning signs to slow down",
-        bullets: [
-          "Pressure to pay immediately without time for document checks.",
-          "Large difference between what was promised on call and what is shown on site.",
-          "Unclear ownership, unclear possession, or changing price breakups.",
-          "No written detail for important commitments.",
-          "The site condition, access, or surroundings do not match your actual use case.",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "verify-property-documents-mohali",
-    category: "Buyer Guide",
-    title: "How to verify property details in Mohali",
-    excerpt:
-      "A careful, non-technical guide to the checks buyers should request before moving ahead with a property decision.",
-    date: "19 Jun 2026",
-    readTime: "8 min read",
-    image: "/images/blog-verify-documents.jpg",
-    imageAlt: "Premium home exterior for property verification guidance",
-    tags: ["Documentation", "GMADA", "RERA"],
-    sources: officialSourceLinks,
-    map: {
-      title: "Aerocity map context",
-      query: "Aerocity Mohali",
-      href: "https://www.google.com/maps/search/?api=1&query=Aerocity%20Mohali",
-    },
-    sections: [
-      {
-        heading: "Use official sources where possible",
-        paragraphs: [
-          "For development authority information, public notices, master plans, layout plans, e-auction updates, and citizen services, buyers should prefer official portals over forwarded screenshots or informal messages.",
-          "Official portals can still require interpretation, so use them as source checks and take legal advice before making payments or signing documents.",
-        ],
-      },
-      {
-        heading: "Match the property type with the right checks",
-        paragraphs: [
-          "The checks for a builder flat, resale apartment, independent floor, plot, and commercial unit are not identical. A resale home may need a stronger ownership-chain review, while a project property may need project approvals, possession status, and payment-stage clarity.",
-          "For plots and land, location boundaries, access road, zoning context, and development status become especially important. For commercial property, also compare frontage, parking, access, signage visibility, and permitted usage before looking only at price.",
-        ],
-      },
-      {
-        heading: "Ask for these details early",
-        bullets: [
-          "Ownership chain or allotment details, depending on the property type.",
-          "Project, colony, or plot approval status where applicable.",
-          "RERA details for covered projects where RERA registration applies.",
-          "Current demand, dues, maintenance, or transfer-related payment information.",
-          "Written breakup of price, taxes, maintenance, and other charges.",
-        ],
-      },
-      {
-        heading: "Payment clarity matters",
-        paragraphs: [
-          "Before any token amount or agreement, ask what the payment is for, whether it is refundable, which document records it, and what happens if the deal does not move forward after verification.",
-          "A clean transaction should not depend only on verbal comfort. The buyer should understand the timeline, required documents, expected charges, and the point at which legal review should be completed.",
-        ],
-      },
-      {
-        heading: "Do not skip independent advice",
-        bullets: [
-          "Use a qualified legal professional for title, agreement, and transfer-related review.",
-          "Confirm loan eligibility and valuation expectations with the lender if financing is involved.",
-          "Check authority or project information from official sources where applicable.",
-          "Keep payment receipts, written confirmations, and communication records organized.",
-        ],
-      },
-      {
-        heading: "Keep claims separate from proof",
-        paragraphs: [
-          "Phrases like prime location, best price, assured return, or urgent deal should not replace document checks. Treat them as sales language until the paperwork and site conditions support the decision.",
-        ],
-      },
-      {
-        heading: "How Vedang can help in this stage",
-        paragraphs: [
-          "The role of a local advisor is to make the early comparison easier: collect basic details, point out practical questions, arrange visits, and help the buyer understand what should be checked before moving ahead.",
-          "Final legal and financial decisions should still be taken after proper professional review. The website and consultation are meant to improve clarity, not replace formal legal verification.",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "aerocity-it-city-kharar-zirakpur-comparison",
-    category: "Market Notes",
-    title: "Aerocity, IT City, Kharar, Zirakpur: how to compare locations",
-    excerpt:
-      "A neutral way to compare nearby property markets by use case, commute, budget comfort, and end-use instead of hype.",
-    date: "19 Jun 2026",
-    readTime: "7 min read",
-    image: "/images/blog-document-checks.jpg",
-    imageAlt: "Modern commercial building for locality comparison",
-    tags: ["Locality guide", "Aerocity", "IT City"],
-    map: {
-      title: "IT City map context",
-      query: "IT City Mohali",
-      href: "https://www.google.com/maps/search/?api=1&query=IT%20City%20Mohali",
-    },
-    sections: [
-      {
-        heading: "Start from the use case",
-        paragraphs: [
-          "A location that suits self-use may not suit rental income, and an investment plot may not suit immediate family living. Compare areas by your actual use case first.",
-        ],
-      },
-      {
-        heading: "Aerocity and airport-side areas",
-        paragraphs: [
-          "Aerocity and nearby airport-side locations are often considered by buyers who care about connectivity, newer development, and access toward the airport corridor. The right option still depends on exact pocket, road access, surroundings, and project or plot details.",
-          "Before deciding, compare daily convenience rather than only map distance. Market access, school or office commute, approach road, parking, and construction activity can differ from one pocket to another.",
-        ],
-      },
-      {
-        heading: "IT City and nearby sectors",
-        paragraphs: [
-          "IT City and nearby sectors may interest buyers who want a newer-sector context or are comparing long-term utility around work, institutions, and infrastructure. This does not make every option suitable; it only means the area should be evaluated with the buyer's use case in mind.",
-          "For commercial or investment-led decisions, check visibility, access, parking, actual footfall context, and what kind of end user would realistically use the property.",
-        ],
-      },
-      {
-        heading: "Kharar and Zirakpur comparisons",
-        paragraphs: [
-          "Kharar is often compared by budget-focused family buyers, while Zirakpur is often compared for Tricity movement and highway-side access. Both areas have different pockets, so broad labels are not enough.",
-          "A buyer should compare exact locality, road width, congestion, maintenance quality, possession status, and long-term comfort. The cheaper option is not always better, and the more expensive option is not automatically safer.",
-        ],
-      },
-      {
-        heading: "Compare practical factors",
-        bullets: [
-          "Commute to work, schools, airport road access, hospitals, and daily markets.",
-          "Current livability: occupancy, maintenance, security, and nearby construction.",
-          "Exit options: who the future buyer or tenant might be.",
-          "Documentation comfort and project or colony approval clarity.",
-          "Budget flexibility for taxes, interiors, maintenance, and move-in costs.",
-        ],
-      },
-      {
-        heading: "Build a visit plan",
-        paragraphs: [
-          "When comparing multiple areas, visit them in a planned order instead of randomly. For example, compare two or three options in one belt, note the pros and cons, then compare another belt on the same criteria.",
-          "A simple scorecard helps: location comfort, budget fit, paperwork comfort, future use, maintenance, commute, and how confident you feel after seeing the surroundings.",
-        ],
-      },
-      {
-        heading: "Avoid fixed predictions",
-        paragraphs: [
-          "No one can honestly guarantee future prices. A better approach is to compare the location, paperwork, holding period, rental demand, and your ability to wait if market conditions change.",
-        ],
-      },
-      {
-        heading: "What Vedang can compare with you",
-        bullets: [
-          "Area fit based on family use, investment use, or commercial use.",
-          "Site visit sequence so you do not waste time travelling across unrelated locations.",
-          "Basic pros and cons of each pocket before deeper legal or financial review.",
-          "Questions to ask owners, builders, or representatives during the visit.",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "owner-checklist-selling-property-mohali",
-    category: "Seller Guide",
-    title: "Owner checklist before sharing a property for sale",
-    excerpt:
-      "A simple preparation list for owners who want serious buyer enquiries instead of repeated calls with unclear details.",
-    date: "19 Jun 2026",
-    readTime: "6 min read",
-    image: "/images/blog-owner-checklist.jpg",
-    imageAlt: "Independent home visual for owner property preparation",
-    tags: ["Sell property", "Owner leads", "Resale"],
-    sections: [
-      {
-        heading: "Prepare the basic information",
-        bullets: [
-          "Exact location or sector, property type, size, facing, floor, age, and occupancy status.",
-          "Expected price range and whether it is negotiable.",
-          "Photos and videos taken in daylight without hiding defects.",
-          "Maintenance, society charges, registry or transfer status, and loan status if any.",
-        ],
-      },
-      {
-        heading: "Prepare photos and visit timing",
-        paragraphs: [
-          "Clear photos help filter serious buyers before a visit is scheduled. Take daylight photos of the exterior, main rooms, kitchen, bathrooms, balcony, parking, entrance, and any view or access road that matters.",
-          "Avoid hiding defects. If there is seepage, repair work, tenant occupancy, old fittings, or access limitations, it is better to mention these early. Honest information saves time and reduces repeated negotiations later.",
-        ],
-      },
-      {
-        heading: "Be clear about expected price",
-        paragraphs: [
-          "An owner does not need to accept the first offer, but the expected price should be realistic enough to attract the right enquiries. Compare nearby transactions carefully and remember that asking prices are not always final deal prices.",
-          "If the property has strengths such as location, corner position, parking, better maintenance, rental income, or clear possession, keep those details ready. If the property has limitations, decide how much flexibility you are comfortable with before calls begin.",
-        ],
-      },
-      {
-        heading: "Documents buyers may ask about",
-        bullets: [
-          "Ownership, allotment, registry, or transfer-related documents depending on the property type.",
-          "Loan or mortgage status, if any.",
-          "Society, maintenance, or authority dues where applicable.",
-          "Occupancy status and expected handover timeline.",
-          "Any renovation, extension, or usage detail that should be explained clearly.",
-        ],
-      },
-      {
-        heading: "Make visits easier to manage",
-        paragraphs: [
-          "Set a practical visit window instead of handling calls throughout the day. If the property is occupied, coordinate with family members or tenants in advance so serious buyers can inspect properly.",
-          "Keep the property clean, accessible, and well-lit during visits. Small preparation affects the buyer's first impression and makes the discussion more productive.",
-        ],
-      },
-      {
-        heading: "Make buyer calls more useful",
-        paragraphs: [
-          "Clear details reduce casual enquiries and help serious buyers decide whether a site visit is worth their time. If there are limitations, mention them early; it builds trust and saves everyone repeated follow-ups.",
-        ],
-      },
-      {
-        heading: "How Vedang can support owners",
-        bullets: [
-          "Collect the right property details before sharing with buyers.",
-          "Screen buyer requirements so visits are more relevant.",
-          "Coordinate site visits and basic follow-up communication.",
-          "Help present the property clearly without overpromising.",
-        ],
-      },
-    ],
-  }
+  ...upgradedMarketSellerGuides,
+  ...upgradedBuyerChecklists,
 ];
 
 export const featuredArticles = articles.slice(0, 3);

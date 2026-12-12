@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LeadForm } from "@/components/LeadForm";
 import { MapFacade } from "@/components/MapFacade";
@@ -7,7 +8,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { areaGuides } from "@/data/areas";
 import { contact } from "@/data/site";
-import { absoluteUrl } from "@/data/seo";
+import { absoluteUrl, discoverRobotsMetadata } from "@/data/seo";
 
 type AreaPageProps = {
   params: Promise<{ slug: string }>;
@@ -28,18 +29,39 @@ export async function generateMetadata({ params }: AreaPageProps): Promise<Metad
   return {
     title: area.metaTitle,
     description: area.metaDescription,
+    robots: discoverRobotsMetadata,
     keywords: [
       area.title,
       `${area.shortTitle} property consultant`,
       `${area.shortTitle} property dealer`,
       `${area.shortTitle} real estate consultant`,
+      `${area.shortTitle} metro schools connectivity`,
+      ...(area.slug === "zirakpur"
+        ? [
+            "aero city zirakpur",
+            "ready to move 3 BHK in Aero City Zirakpur",
+            "PR-7 Zirakpur flats",
+          ]
+        : area.slug === "aerotropolis-mohali"
+          ? [
+              "GMADA Aerotropolis Pockets A to I",
+              "Aerotropolis Mohali collector rate",
+              "Aerotropolis LOI plots Zirakpur Banur Road",
+            ]
+          : area.slug === "sectors-88-89-mohali"
+            ? [
+                "Sector 88 89 Mohali plots",
+                "Purab Premium Apartments Sector 88",
+                "Hero Homes Sector 88 Mohali",
+              ]
+            : []),
       "property consultants in Mohali",
     ],
     alternates: {
       canonical: `/areas/${area.slug}`,
     },
     openGraph: {
-      title: area.metaTitle,
+      title: `${area.metaTitle} | Vedang Properties`,
       description: area.metaDescription,
       url: absoluteUrl(`/areas/${area.slug}`),
       images: [
@@ -50,6 +72,12 @@ export async function generateMetadata({ params }: AreaPageProps): Promise<Metad
           alt: area.imageAlt,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${area.metaTitle} | Vedang Properties`,
+      description: area.metaDescription,
+      images: [absoluteUrl(area.image)],
     },
   };
 }
@@ -290,6 +318,58 @@ export default async function AreaPage({ params }: AreaPageProps) {
           </div>
         </div>
       </section>
+
+      {area.corridorAccess && area.corridorAccess.length > 0 ? (
+        <section className="border-t border-slate-200 bg-white py-14 md:py-16">
+          <div className="mx-auto max-w-7xl px-5 md:px-8">
+            <div className="max-w-3xl">
+              <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+                Connectivity, Education &amp; Healthcare
+              </p>
+              <h2 className="mt-3 text-3xl font-semibold md:text-4xl">
+                Roads, Airport, Proposed Metro &amp; Social Infrastructure around{" "}
+                {area.shortTitle}
+              </h2>
+              <p className="mt-3 text-sm leading-6 text-slate-600">
+                Highways, hospitals, and schools listed below operate on the ground today;
+                planned Chandigarh Tricity Metro / MRTS corridors reflect RITES DPR alignments
+                awaiting Union Cabinet sanction prior to construction.
+              </p>
+            </div>
+
+            <div className="mt-8 grid gap-4 md:grid-cols-2">
+              {area.corridorAccess.map((item) => (
+                <article
+                  key={`${item.category}-${item.title}`}
+                  className="rounded-xl border border-slate-200 bg-[#faf8f2] p-5 shadow-xs"
+                >
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#b85f45]">
+                    {item.category}
+                  </p>
+                  <h3 className="mt-1.5 text-lg font-bold text-[#10383a]">
+                    {item.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-6 text-slate-700">{item.detail}</p>
+                </article>
+              ))}
+            </div>
+
+            {area.quickLinks && area.quickLinks.length > 0 ? (
+              <div className="mt-8 flex flex-wrap gap-3">
+                {area.quickLinks.map((qLink) => (
+                  <Link
+                    key={qLink.href}
+                    href={qLink.href}
+                    className="inline-flex min-h-10 items-center rounded-md bg-[#10383a] px-4 text-xs font-semibold text-white transition hover:bg-[#0c2b2d]"
+                  >
+                    {qLink.label} →
+                  </Link>
+                ))}
+              </div>
+            ) : null}
+          </div>
+        </section>
+      ) : null}
 
       <section className="bg-white py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">

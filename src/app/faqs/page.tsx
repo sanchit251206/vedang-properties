@@ -3,14 +3,33 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { contact } from "@/data/site";
-import { absoluteUrl, coreSeoKeywords } from "@/data/seo";
+import {
+  absoluteUrl,
+  coreSeoKeywords,
+  discoverRobotsMetadata,
+} from "@/data/seo";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions (FAQs) | Mohali Real Estate | Vedang Properties",
+  title: "Mohali Real Estate FAQs: Plots, RERA & Registry",
   description:
-    "Comprehensive FAQs on buying, selling, and investing in Mohali real estate. Answers regarding GMADA Aerocity, IT City, registry, stamp duty, plots, commercial SCOs, and NRIs.",
+    "Answers to key Mohali real estate questions: GMADA Aerocity & IT City plots, stamp duty, collector rates, commercial SCO yields & NRI rules.",
+  robots: discoverRobotsMetadata,
   alternates: {
     canonical: "/faqs",
+  },
+  openGraph: {
+    title: "Mohali Real Estate FAQs: Plots, RERA & Registry | Vedang Properties",
+    description:
+      "Practical answers on GMADA plots, stamp duty, collector rates, commercial yields & NRI transactions in Mohali.",
+    url: "/faqs",
+    images: [absoluteUrl("/images/vedang-logo-card.png")],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mohali Real Estate FAQs | Vedang Properties",
+    description:
+      "Answers on GMADA Aerocity, IT City plots, stamp duty, collector rates & RERA checks in Mohali.",
+    images: [absoluteUrl("/images/vedang-logo-card.png")],
   },
   keywords: [
     ...coreSeoKeywords,
@@ -31,8 +50,8 @@ const faqCategories = [
         a: "GMADA (Greater Mohali Area Development Authority) sectors like Aerocity, IT City, and EcoCity are planned government-developed sectors with standardized plot sizes, wide roads, and government utility infrastructure. Private builder projects consist of gated group housing societies, independent floors, and townships developed by private promoters requiring Punjab RERA registrations and municipal/GMADA sanction plans.",
       },
       {
-        q: "What are the typical registry and stamp duty charges in Punjab?",
-        a: "In Punjab, stamp duty is 5% for female sole buyers (benefiting from a 2% state concession), 7% for male sole buyers, and 6% for joint ownership (male + female). In addition, a 1% registration fee (subject to applicable state caps) and statutory infrastructure cesses apply. Charges are calculated on the higher of the transaction consideration or the government circle/collector rate. Read our detailed guide for full sector-specific guidance.",
+        q: "What is the registry fee and stamp duty in Punjab in 2026?",
+        a: "For an ordinary sale deed, the Punjab registration fee is generally 1% of the applicable valuation, capped at ₹2 lakh. Basic stamp duty depends on the ownership category, and infrastructure charges are separate. Use the calculator for an estimate and confirm the total on the official Easy Registry challan.",
       },
       {
         q: "What documents must I verify before buying a flat or builder floor?",

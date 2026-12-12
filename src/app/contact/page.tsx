@@ -4,14 +4,33 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { LeadForm } from "@/components/LeadForm";
 import { MapFacade } from "@/components/MapFacade";
 import { businessHours, contact } from "@/data/site";
-import { absoluteUrl, coreSeoKeywords } from "@/data/seo";
+import {
+  absoluteUrl,
+  coreSeoKeywords,
+  discoverRobotsMetadata,
+} from "@/data/seo";
 
 export const metadata: Metadata = {
-  title: "Contact Us & Aerocity Office Directions | Vedang Properties Mohali",
+  title: "Contact & Aerocity Mohali Office Directions",
   description:
-    "Contact Vedang Properties in Aerocity, Mohali. Call +91 82646 30736, chat on WhatsApp, get Google Maps directions, or submit your property requirement.",
+    "Contact Vedang Properties at #171 MCC 2, Aerocity Mohali. Call +91 82646 30736, message on WhatsApp, get directions, or submit your requirement.",
+  robots: discoverRobotsMetadata,
   alternates: {
     canonical: "/contact",
+  },
+  openGraph: {
+    title: "Contact & Aerocity Mohali Office Directions | Vedang Properties",
+    description:
+      "Visit #171 MCC 2, GMADA Aerocity Mohali or message +91 82646 30736 on WhatsApp for verified local property guidance.",
+    url: "/contact",
+    images: [absoluteUrl("/images/vedang-logo-card.png")],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact & Aerocity Mohali Office Directions | Vedang Properties",
+    description:
+      "Visit #171 MCC 2, GMADA Aerocity Mohali or call +91 82646 30736 for property consultation.",
+    images: [absoluteUrl("/images/vedang-logo-card.png")],
   },
   keywords: [
     ...coreSeoKeywords,

@@ -6,31 +6,49 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { articles, contact, officialSourceLinks } from "@/data/site";
 import {
   absoluteUrl,
-  coreSeoKeywords,
+  articleDateTime,
   discoverRobotsMetadata,
   rssFeedAlternateTypes,
 } from "@/data/seo";
 
+const blogTitle = "Mohali Property Guides and Real Estate Articles";
+const blogDescription =
+  "Property guides for buyers and sellers in Mohali and Tricity, covering area comparisons, collector rates, registration, and document checks.";
+const blogImage = "/images/vedang-properties-areas-we-serve-landscape.webp";
+const blogImageAlt = "Mohali and the surrounding areas served by Vedang Properties";
+
 export const metadata: Metadata = {
-  title: "Mohali Property Guides and Real Estate Articles",
-  description:
-    "Practical Mohali property guides, buyer checklists, seller notes, and area comparisons from Vedang Properties, property consultants in Mohali.",
+  title: blogTitle,
+  description: blogDescription,
   alternates: {
     canonical: "/blog",
     types: rssFeedAlternateTypes,
   },
   robots: discoverRobotsMetadata,
-  keywords: [
-    ...coreSeoKeywords,
-    "Mohali property guide",
-    "real estate articles Mohali",
-    "buyer checklist Mohali property",
-    "seller checklist Mohali property",
-  ],
+  keywords: null,
+  openGraph: {
+    type: "website",
+    url: "/blog",
+    title: `${blogTitle} | Vedang Properties`,
+    description: blogDescription,
+    siteName: "Vedang Properties",
+    locale: "en_IN",
+    images: [{ url: blogImage, alt: blogImageAlt }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${blogTitle} | Vedang Properties`,
+    description: blogDescription,
+    images: [{ url: blogImage, alt: blogImageAlt }],
+  },
 };
 
 const whatsappText =
   "Hello Vedang Properties, I read your property articles and want guidance for Mohali.";
+
+const sortedArticles = articles
+  .map((article) => ({ article, published: articleDateTime(article.date) }))
+  .sort((a, b) => (b.published ?? "").localeCompare(a.published ?? ""));
 
 export default function BlogPage() {
   const whatsappHref = `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(
@@ -44,9 +62,8 @@ export default function BlogPage() {
       {
         "@type": "Blog",
         "@id": `${blogUrl}#blog`,
-        name: "Mohali Property Guides & Real Estate Articles",
-        description:
-          "Practical Mohali property guides, buyer checklists, seller notes, and area comparisons from Vedang Properties.",
+        name: blogTitle,
+        description: blogDescription,
         url: blogUrl,
         publisher: {
           "@type": "Organization",
@@ -57,12 +74,14 @@ export default function BlogPage() {
             url: absoluteUrl("/images/vedang-logo-mark.png"),
           },
         },
-        blogPost: articles.map((article) => ({
+        blogPost: sortedArticles.map(({ article, published }) => ({
           "@type": "BlogPosting",
+          "@id": `${absoluteUrl(`/blog/${article.slug}`)}#article`,
           headline: article.title,
           description: article.excerpt,
           url: absoluteUrl(`/blog/${article.slug}`),
           image: absoluteUrl(article.image),
+          datePublished: published,
         })),
       },
       {
@@ -109,8 +128,20 @@ export default function BlogPage() {
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
-              href="/web-stories"
+              href="/tools/stamp-duty-calculator"
+              className="inline-flex h-10 items-center gap-2 rounded-md bg-[#d6a74e] px-4 text-xs font-bold uppercase tracking-wider text-[#102f33] transition hover:bg-[#e5ba67]"
+            >
+              Stamp Duty &amp; Registry Calculator →
+            </Link>
+            <Link
+              href="/blog/punjab-real-estate-laws-papra-rera-stamp-act-registry-guide"
               className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              Punjab Real Estate Laws (PAPRA / RERA) →
+            </Link>
+            <Link
+              href="/web-stories"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-white/25 bg-white/10 px-4 text-xs font-bold uppercase tracking-wider text-white transition hover:border-[#d6a74e] hover:bg-[#d6a74e] hover:text-[#102f33]"
             >
               Visual Web Stories →
             </Link>
@@ -124,13 +155,13 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <section className="reveal py-14 md:py-20">
+      <section className="py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 lg:grid-cols-[1fr_320px] md:px-8">
           <div className="grid gap-5 md:grid-cols-2">
-            {articles.map((article) => (
+            {sortedArticles.map(({ article, published }) => (
               <article
                 key={article.slug}
-                className="reveal overflow-hidden rounded-lg border border-black/10 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-950/10"
+                className="overflow-hidden rounded-lg border border-black/10 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-950/10"
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <Image
@@ -145,7 +176,11 @@ export default function BlogPage() {
                   <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase text-[#b85f45]">
                     <span>{article.category}</span>
                     <span className="text-slate-300">/</span>
-                    <span>{article.date}</span>
+                    {published ? (
+                      <time dateTime={published.slice(0, 10)}>{article.date}</time>
+                    ) : (
+                      <span>{article.date}</span>
+                    )}
                     <span className="text-slate-300">/</span>
                     <span>{article.readTime}</span>
                   </div>
@@ -169,7 +204,7 @@ export default function BlogPage() {
                     href={`/blog/${article.slug}`}
                     className="mt-5 inline-flex h-10 items-center gap-2 rounded-md border border-[#10383a] px-4 text-sm font-semibold text-[#10383a] transition hover:bg-[#10383a] hover:text-white"
                   >
-                    Read article
+                    Read article<span className="sr-only"> about {article.title}</span>
                     <ArrowIcon />
                   </Link>
                 </div>

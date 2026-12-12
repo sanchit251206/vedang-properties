@@ -6,9 +6,9 @@ import { contact } from "@/data/site";
 import { absoluteUrl } from "@/data/seo";
 
 export const metadata: Metadata = {
-  title: "Disclaimer & RERA Compliance Policy | Vedang Properties Mohali",
+  title: "Disclaimer & Punjab RERA Compliance Policy",
   description:
-    "Official Real Estate Disclaimer and Punjab RERA Compliance Policy for Vedang Properties, Mohali. Learn about property verification, indicative pricing, and statutory guidelines.",
+    "Real Estate Disclaimer and Punjab RERA Compliance Policy for Vedang Properties, Mohali covering indicative rates, independent checks & statutory rules.",
   alternates: {
     canonical: "/disclaimer",
   },

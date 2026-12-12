@@ -8,7 +8,7 @@ import { ListingsHeader } from "@/components/ListingsHeader";
 import { MapFacade } from "@/components/MapFacade";
 import { getListing, listings } from "@/data/listings";
 import { contact } from "@/data/site";
-import { absoluteUrl } from "@/data/seo";
+import { absoluteUrl, discoverRobotsMetadata } from "@/data/seo";
 
 type ListingPageProps = {
   params: Promise<{ slug: string }>;
@@ -36,15 +36,34 @@ export async function generateMetadata({
     ? "for Resale"
     : "for Sale";
 
+  const rawTitle = `${listing.title} ${transactionText}`;
+  const cleanTitle =
+    rawTitle.length <= 49 ? rawTitle : `${listing.shortTitle} ${transactionText}`;
+
+  const suffix = ` | ${listing.location} (${listing.price})`;
+  const maxSummary = Math.max(70, 156 - suffix.length);
+  const clippedSummary =
+    listing.summary.length <= maxSummary
+      ? listing.summary
+      : `${listing.summary.slice(0, maxSummary - 1).replace(/\s+\S*$/, "")}…`;
+  const seoDesc = `${clippedSummary}${suffix}`.slice(0, 158);
+
   return {
-    title: `${listing.title} ${transactionText}`,
-    description: `${listing.summary} View details, nearby connectivity, map context and enquiry information from Vedang Properties.`,
+    title: cleanTitle,
+    description: seoDesc,
+    robots: discoverRobotsMetadata,
     alternates: { canonical: `/listings/${listing.slug}` },
     openGraph: {
-      title: `${listing.title} | Vedang Properties`,
-      description: listing.summary,
+      title: `${cleanTitle} | Vedang Properties`,
+      description: seoDesc,
       url: absoluteUrl(`/listings/${listing.slug}`),
       images: [{ url: absoluteUrl(listing.image), alt: listing.imageAlt }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${cleanTitle} | Vedang Properties`,
+      description: seoDesc,
+      images: [absoluteUrl(listing.image)],
     },
   };
 }
@@ -77,6 +96,36 @@ export default async function ListingPage({ params }: ListingPageProps) {
     .slice(0, 3);
 
   const listingUrl = absoluteUrl(`/listings/${listing.slug}`);
+  const mainEntityNode = {
+    "@type": listing.additionalSchemaType
+      ? [listing.schemaType, listing.additionalSchemaType]
+      : listing.schemaType,
+    "@id": `${listingUrl}#property`,
+    name: listing.title,
+    description: listing.summary,
+    url: listingUrl,
+    image: absoluteUrl(listing.image),
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: listing.locality,
+      addressRegion: "Punjab",
+      addressCountry: "IN",
+      streetAddress: listing.location,
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: listing.geo.latitude,
+      longitude: listing.geo.longitude,
+    },
+    floorSize: {
+      "@type": "QuantitativeValue",
+      value: listing.floorSizeValue,
+      unitCode: listing.floorSizeUnitCode,
+      unitText: listing.floorSizeText,
+    },
+    ...(listing.numberOfRooms ? { numberOfRooms: listing.numberOfRooms } : {}),
+  };
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -96,6 +145,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
         url: listingUrl,
         image: absoluteUrl(listing.image),
         category: listing.category,
+        mainEntity: mainEntityNode,
         offers: {
           "@type": "Offer",
           priceCurrency: "INR",
@@ -104,12 +154,19 @@ export default async function ListingPage({ params }: ListingPageProps) {
             priceCurrency: "INR",
             description: listing.priceNote || listing.price,
           },
-          availability: "https://schema.org/InStock",
           seller: {
             "@type": "RealEstateAgent",
             name: "Vedang Properties",
             url: absoluteUrl("/"),
             telephone: contact.tel,
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "171, MCC - 2, GMADA Aerocity",
+              addressLocality: "Sahibzada Ajit Singh Nagar",
+              addressRegion: "Punjab",
+              postalCode: "140306",
+              addressCountry: "IN",
+            },
           },
         },
         address: {
@@ -179,6 +236,9 @@ export default async function ListingPage({ params }: ListingPageProps) {
                 </span>
                 <span className="rounded-full bg-[#d6a74e] px-3 py-1 text-sm font-semibold text-[#10383a]">
                   {listing.status}
+                </span>
+                <span className="rounded-full border border-emerald-300/40 bg-emerald-950/60 px-3 py-1 text-sm font-semibold text-emerald-100">
+                  {listing.compliance.authorityLabel}
                 </span>
               </div>
               <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-tight md:text-6xl">
@@ -261,6 +321,46 @@ export default async function ListingPage({ params }: ListingPageProps) {
               ))}
             </dl>
 
+            <div className="mt-12 rounded-xl border border-[#10383a]/15 bg-white p-6 shadow-sm">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="rounded-full bg-[#edf3ef] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#285846]">
+                  {listing.compliance.type}
+                </span>
+                {listing.compliance.registrationNumber ? (
+                  <span className="rounded-md bg-[#10383a] px-3 py-1 font-mono text-xs font-semibold text-[#d6a74e]">
+                    {listing.compliance.registrationNumber}
+                  </span>
+                ) : null}
+              </div>
+              <h2 className="mt-4 text-2xl font-semibold text-[#10383a]">
+                Regulatory &amp; RERA compliance verification
+              </h2>
+              {listing.compliance.promoterName ? (
+                <p className="mt-2 text-sm font-semibold text-slate-700">
+                  Registered Promoter: {listing.compliance.promoterName}
+                </p>
+              ) : null}
+              <p className="mt-2 text-sm leading-7 text-slate-600">
+                {listing.compliance.note}
+              </p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <a
+                  href={listing.compliance.verificationPortalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-10 items-center justify-center rounded-md bg-[#10383a] px-4 text-xs font-semibold text-white transition hover:bg-[#0c2b2d]"
+                >
+                  {listing.compliance.verificationPortalLabel} ↗
+                </a>
+                <Link
+                  href="/tools/stamp-duty-calculator"
+                  className="inline-flex min-h-10 items-center justify-center rounded-md border border-[#10383a] px-4 text-xs font-semibold text-[#10383a] transition hover:bg-[#10383a] hover:text-white"
+                >
+                  Estimate Stamp Duty &amp; Registry Fee →
+                </Link>
+              </div>
+            </div>
+
             <div className="mt-12">
               <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[#b85f45]">
                 About this listing
@@ -309,6 +409,18 @@ export default async function ListingPage({ params }: ListingPageProps) {
               Do not send a token or advance solely on the basis of this page.
               Verify the property and transaction documents first.
             </p>
+            <div className="mt-4 border-t border-slate-200 pt-4 text-xs text-slate-600">
+              <p className="font-semibold text-[#10383a]">Vedang Properties Office</p>
+              <p className="mt-1">{contact.addressShort}</p>
+              <a
+                href={contact.googleProfileUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-2 inline-block font-semibold text-[#b85f45] underline underline-offset-4 hover:text-[#10383a]"
+              >
+                Verify office &amp; Google reviews ↗
+              </a>
+            </div>
           </aside>
         </div>
       </section>

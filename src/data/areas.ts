@@ -3,6 +3,16 @@ export type AreaFaq = {
   answer: string;
 };
 
+export type AreaProximityItem = {
+  category:
+    | "Highways & Airport"
+    | "Proposed Metro Corridor (RITES DPR)"
+    | "Schools & Universities"
+    | "Hospitals & Healthcare";
+  title: string;
+  detail: string;
+};
+
 export type AreaGuide = {
   slug: string;
   title: string;
@@ -19,6 +29,8 @@ export type AreaGuide = {
   mapUrl: string;
   buyerChecks: string[];
   comparePoints: { heading: string; copy: string }[];
+  corridorAccess?: AreaProximityItem[];
+  quickLinks?: { label: string; href: string }[];
   detailSections: {
     heading: string;
     paragraphs: string[];
@@ -38,7 +50,7 @@ export const areaGuides: AreaGuide[] = [
       "Compare homes, plots, and commercial property in Aerocity Mohali with practical local guidance from Vedang Properties.",
     image: "/images/area-aerocity.jpg",
     imageAlt: "Modern residential house exterior for an Aerocity Mohali area guide",
-    mapImage: "/images/map-aerocity-2027.png",
+    mapImage: "/images/map-aerocity-2027.webp",
     copy:
       "Airport-side residential and commercial options with access to MCC 2 and nearby sectors.",
     intro:
@@ -65,6 +77,50 @@ export const areaGuides: AreaGuide[] = [
       {
         heading: "Commercial options",
         copy: "Airport-side visibility can be relevant, but the right option still depends on frontage, access, permitted activity, and the likely customer or tenant profile.",
+      },
+    ],
+    corridorAccess: [
+      {
+        category: "Highways & Airport",
+        title: "PR-7 Airport Road, PR-9 Southern Bypass & IXC Terminal",
+        detail:
+          "Immediate frontage onto 200-ft PR-7 Airport Road with direct access to Shaheed Bhagat Singh International Airport (approx. 5–7 min), Sector 48/49 Chandigarh border, and Zirakpur PR-7 flats.",
+      },
+      {
+        category: "Proposed Metro Corridor (RITES DPR)",
+        title: "Corridor 2: Sukhna Lake – Mohali ISBT – Airport – Zirakpur ISBT",
+        detail:
+          "Included in RITES Phase 1 Tricity Metro DPR alignment (~36.4 km Corridor 2 passing Airport Road / Mohali / Zirakpur ISBT; planning/DPR sanction stage with no physical civil work yet).",
+      },
+      {
+        category: "Schools & Universities",
+        title: "Learning Paths (Sec 67), Manav Mangal & Plaksha University",
+        detail:
+          "Easy access to Learning Paths School (Sector 67), Manav Mangal Smart School (Sector 64 / 88), YPS Mohali, IISER Sector 81, and Plaksha University (IT City Sector 101A).",
+      },
+      {
+        category: "Hospitals & Healthcare",
+        title: "Fortis Mohali, Sohana Hospital & Amcare Zirakpur",
+        detail:
+          "Connected to Fortis Hospital Mohali (Sector 62), Sohana Multi-Specialty Hospital (Sector 77), Grecian Hospital (Sector 69), and Amcare Hospital (PR-7 / VIP Rd Zirakpur).",
+      },
+    ],
+    quickLinks: [
+      {
+        label: "300 sq yd Plot in Aerocity E Block (Listing)",
+        href: "/listings/aerocity-e-block-300-sqyd-resale-plot",
+      },
+      {
+        label: "Aerocity Mohali 2027 Deep-Dive Guide",
+        href: "/blog/is-aerocity-mohali-good-investment-2027-guide",
+      },
+      {
+        label: "Compare Zirakpur PR-7 vs Aerocity",
+        href: "/areas/zirakpur",
+      },
+      {
+        label: "Explore Adjacent Aerotropolis Guide",
+        href: "/areas/aerotropolis-mohali",
       },
     ],
     detailSections: [
@@ -131,7 +187,7 @@ export const areaGuides: AreaGuide[] = [
       "Explore residential, plot, and commercial property questions in IT City Mohali with a practical area guide from Vedang Properties.",
     image: "/images/area-it-city.jpg",
     imageAlt: "Modern commercial building exterior for an IT City Mohali area guide",
-    mapImage: "/images/map-it-city.png",
+    mapImage: "/images/map-it-city.webp",
     copy:
       "A newer-sector context for buyers comparing work access, residential use, and longer-horizon decisions.",
     intro:
@@ -158,6 +214,46 @@ export const areaGuides: AreaGuide[] = [
       {
         heading: "Longer-horizon choices",
         copy: "Separate what exists today from what is proposed. Confirm timelines and documents through appropriate official or professional sources.",
+      },
+    ],
+    corridorAccess: [
+      {
+        category: "Highways & Airport",
+        title: "Sector 66B, 82A, 83A, 101A & International Airport Axis",
+        detail:
+          "Connected to PR-7 Airport Road, Sector 82 Alpha Industrial/IT corridor, and Shaheed Bhagat Singh International Airport (~10–12 min) via wide master-plan sector avenues.",
+      },
+      {
+        category: "Proposed Metro Corridor (RITES DPR)",
+        title: "Corridor 2 Access toward Airport & Mohali ISBT",
+        detail:
+          "Sits adjacent to RITES proposed Corridor 2 (Sukhna Lake – Mohali ISBT – Airport – Zirakpur ISBT; planning/DPR stage—awaiting final financial clearance).",
+      },
+      {
+        category: "Schools & Universities",
+        title: "Plaksha University, Amity, Ashoka & IISER Knowledge Hub",
+        detail:
+          "Home to Plaksha University (Sec 101A), Amity University, Ashoka campuses, and IISER / NABI biotech institutions along Sector 81—anchoring steady faculty and tech rental demand.",
+      },
+      {
+        category: "Hospitals & Healthcare",
+        title: "Sohana Hospital (Sec 77) & Fortis Mohali (Sec 62)",
+        detail:
+          "Quick arterial access to Sohana Multi-Specialty Hospital, Fortis Hospital Mohali, and Grecian Hospital along the Airport Road / Sector 69 corridor.",
+      },
+    ],
+    quickLinks: [
+      {
+        label: "15,000 sq ft Commercial Lease in Sector 83 (Listing)",
+        href: "/listings/it-city-sector-83-15000-sqft-commercial-lease",
+      },
+      {
+        label: "IT City Mohali Plots & Commercial Deep-Dive",
+        href: "/blog/gmada-it-city-mohali-plot-rates-commercial-investment-guide",
+      },
+      {
+        label: "Commercial Plots & SCOs in Mohali",
+        href: "/commercial-property-mohali",
       },
     ],
     detailSections: [
@@ -224,7 +320,7 @@ export const areaGuides: AreaGuide[] = [
       "Compare property options along Airport Road Mohali with practical guidance for homes, plots, and commercial property from Vedang Properties.",
     image: "/images/area-airport-road.jpg",
     imageAlt: "Urban road and modern building visual for an Airport Road Mohali area guide",
-    mapImage: "/images/map-airport-road.png",
+    mapImage: "/images/map-airport-road.webp",
     copy:
       "A connectivity-led corridor linking Mohali, Aerocity, and nearby Tricity routes.",
     intro:
@@ -251,6 +347,46 @@ export const areaGuides: AreaGuide[] = [
       {
         heading: "Residential comfort",
         copy: "Check the distance from the main corridor, noise levels, nearby services, parking, and the quality of the immediate surroundings.",
+      },
+    ],
+    corridorAccess: [
+      {
+        category: "Highways & Airport",
+        title: "200-ft PR-7 Airport Expressway Spine (Kharar to Zirakpur)",
+        detail:
+          "Signals minimal friction across Sectors 66A, 67, 70, 82, 88, Aerocity, and Zirakpur PR-7—connecting Chandigarh International Airport to NH-205A and NH-152.",
+      },
+      {
+        category: "Proposed Metro Corridor (RITES DPR)",
+        title: "Corridor 2 Alignment (Mohali ISBT – Airport – Zirakpur ISBT)",
+        detail:
+          "PR-7 / Airport Road forms a core feeder corridor to RITES's proposed 36.4 km Phase 1 Sukhna–Mohali ISBT–Airport–Zirakpur Metro spine (DPR planning stage).",
+      },
+      {
+        category: "Schools & Universities",
+        title: "Learning Paths Sec 67, Oakridge Corridor & Manav Mangal",
+        detail:
+          "Proximity to Learning Paths School (Sector 67), Manav Mangal Smart School (Sector 64 / 88), and YPS Sector 51 along Airport Road junctions.",
+      },
+      {
+        category: "Hospitals & Healthcare",
+        title: "Fortis Mohali, Sohana Hospital & Grecian Hospital",
+        detail:
+          "Immediate access to Fortis Hospital Sector 62, Sohana Hospital Sector 77, and Grecian Super Specialty Sector 69 along the Airport Road feeder grid.",
+      },
+    ],
+    quickLinks: [
+      {
+        label: "Commercial Plots & SCOs for Sale in Mohali",
+        href: "/commercial-property-mohali",
+      },
+      {
+        label: "Luxury Flats on Airport Road Guide",
+        href: "/blog/luxury-apartments-airport-road-mohali-marbella-homeland-falcon-hero-homes",
+      },
+      {
+        label: "Commercial SCOs & Booths Guide",
+        href: "/blog/commercial-property-airport-road-mohali-sco-plots-booths-guide",
       },
     ],
     detailSections: [
@@ -312,12 +448,12 @@ export const areaGuides: AreaGuide[] = [
     slug: "kharar",
     title: "Property consultant in Kharar",
     shortTitle: "Kharar",
-    metaTitle: "Property Consultant in Kharar | Vedang Properties",
+    metaTitle: "Property Consultant in Kharar & Sector 115",
     metaDescription:
-      "Get practical guidance for comparing homes, floors, plots, and property options in Kharar with Vedang Properties.",
+      "Compare 2–3 BHK flats, builder floors & plots across Kharar Sector 115 and Sunny Enclave (123–125) with GMADA approval checks.",
     image: "/images/area-kharar.jpg",
     imageAlt: "Residential home exterior for a Kharar property area guide",
-    mapImage: "/images/map-kharar.png",
+    mapImage: "/images/map-kharar.webp",
     copy:
       "A varied residential market where buyers compare budget, access, family use, and exact pocket carefully.",
     intro:
@@ -344,6 +480,46 @@ export const areaGuides: AreaGuide[] = [
       {
         heading: "Budget discipline",
         copy: "A lower headline price can change after repairs, registry, parking, maintenance deposits, or travel costs. Estimate the complete purchase budget.",
+      },
+    ],
+    corridorAccess: [
+      {
+        category: "Highways & Airport",
+        title: "NH-205A (Kharar–Landran), PR-7 Link & Chandigarh–Ludhiana NH-5",
+        detail:
+          "Sector 115 (Kharar–Landran Road) and Sunny Enclave (Sectors 123–125) sit along NH-205A and NH-5, reaching Airport Road and VR Punjab Mall within 10–18 min.",
+      },
+      {
+        category: "Proposed Metro Corridor (RITES DPR)",
+        title: "Mohali ISBT / Sector 39 Feeder Link to Tricity Metro",
+        detail:
+          "Phase 1 RITES DPR terminates intra-city corridors around Mohali ISBT & Grain Market Sector 39 (future Kharar extensions depend on post-Phase 1 DPR stages).",
+      },
+      {
+        category: "Schools & Universities",
+        title: "Chandigarh University Corridor, Oakridge Access & Doaba",
+        detail:
+          "Serves Chandigarh University (Gharuan), Shishu Niketan, Gillco International School, and CBSE/ICSE campuses across Kharar and Phase 6–7 Mohali.",
+      },
+      {
+        category: "Hospitals & Healthcare",
+        title: "Max Hospital Mohali, IVY Hospital & Grecian Mohali",
+        detail:
+          "Connected to Max Super Speciality Hospital (Phase 6), IVY Hospital (Sector 71), and Grecian Hospital (Sector 69) via Landran / Phase 6 approaches.",
+      },
+    ],
+    quickLinks: [
+      {
+        label: "Zirakpur PR-7 & Kharar Sector 115 Deep-Dive Guide",
+        href: "/blog/zirakpur-pr7-kharar-sector-115-flat-rates-collector-rate-buyers-guide",
+      },
+      {
+        label: "Estimate Punjab Stamp Duty & Registry Fee",
+        href: "/tools/stamp-duty-calculator",
+      },
+      {
+        label: "Check Kharar Approved Colonies Checklist",
+        href: "/blog/punjab-real-estate-laws-papra-rera-stamp-act-registry-guide",
       },
     ],
     detailSections: [
@@ -384,6 +560,14 @@ export const areaGuides: AreaGuide[] = [
         href: "https://gmada.gov.in/en/approved-colonies",
       },
       {
+        label: "District S.A.S. Nagar Collector Rates (Kharar & Mohali)",
+        href: "https://sasnagar.nic.in/document-category/collector-rates-of-property/",
+      },
+      {
+        label: "MC Kharar Property Tax (mSeva Punjab)",
+        href: "https://mseva.lgpunjab.gov.in/",
+      },
+      {
         label: "Punjab RERA project search",
         href: "https://rera.punjab.gov.in/reraindex/PublicView/ProjectInfo",
       },
@@ -392,36 +576,36 @@ export const areaGuides: AreaGuide[] = [
       {
         question: "What property types can I compare in Kharar?",
         answer:
-          "Depending on current availability, buyers may compare apartments, builder floors, independent homes, plots, and commercial options. Suitability should be checked against the exact requirement and property details.",
+          "Depending on current availability, buyers may compare sub-₹1 Crore 2–3 BHK apartments, independent builder floors (Sector 115 Kharar–Landran Road and Sunny Enclave Sectors 123–125), plots, and kothis—verified strictly against GMADA colony approvals and RERA.",
       },
       {
-        question: "How should I shortlist a Kharar property?",
+        question: "How should I shortlist a Kharar property safely?",
         answer:
-          "Start with budget, purpose, preferred pocket, minimum usable area, access needs, and possession preference. Then compare documents, surroundings, condition, and complete costs before scheduling a visit.",
+          "Confirm whether the colony appears on gmada.gov.in's Approved Colonies directory and rera.punjab.gov.in, compare Tehsil Kharar Collector floors (₹18k–₹28k/sq yd plots; ₹2,500–₹4,200/sq ft flats across pockets), check road width and drainage on site, and verify MC Kharar tax status via mseva.lgpunjab.gov.in.",
       },
     ],
   },
   {
     slug: "zirakpur",
-    title: "Property consultant in Zirakpur",
+    title: "Property consultant in Zirakpur (PR-7 Airport Road & Aero City Belt)",
     shortTitle: "Zirakpur",
-    metaTitle: "Property Consultant in Zirakpur | Vedang Properties",
+    metaTitle: "Aero City Zirakpur & PR-7 Ready 3 BHK Guide",
     metaDescription:
-      "Compare homes, commercial property, and rental-oriented options in Zirakpur with practical Tricity property guidance from Vedang Properties.",
+      "Compare PR-7 Airport Road, VIP Road & Aero City Zirakpur ready-to-move 3 BHK flats, RERA numbers (PBRERA), schools, metro corridor & collector rates.",
     image: "/images/area-zirakpur.jpg",
     imageAlt: "Modern villa exterior for a Zirakpur property area guide",
-    mapImage: "/images/map-zirakpur.png",
+    mapImage: "/images/map-zirakpur.webp",
     copy:
-      "A Tricity movement corridor where buyers compare highway access, apartment living, commercial use, and rental practicality.",
+      "Tricity highway & PR-7 corridor connecting Aero City Mohali to ready-to-move 2–4 BHK apartments, VIP Road retail, and Ambala/Panchkula routes.",
     intro:
-      "Zirakpur is often compared by people who value Tricity movement and highway-side connectivity, but the exact pocket matters greatly. Traffic behaviour, access roads, building condition, parking, drainage, and daily services can vary within a short distance.",
+      "Zirakpur PR-7 Airport Road sits directly next to GMADA Aerocity Mohali—which is why many buyers search for 'Aero City Zirakpur' or ready-to-move 3 BHK flats along PR-7. Before deciding, separate Municipal Council Zirakpur apartments (verified by society PBRERA ID and Occupancy Certificate) from plotted GMADA Aerocity sectors across the ring-road border.",
     localContext:
-      "Compare the route at the times you will use it. For rental or investment discussions, identify the likely tenant or buyer profile and test whether the property works for that audience after maintenance and travel costs.",
+      "Compare peak-hour traffic entry, municipal limits, society CAM charges, and verified RERA status. For ready-to-move 3 BHK buyers, check tower-specific OC, parking deed rights, and collector baselines before token payment.",
     mapQuery: "Zirakpur Punjab",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Zirakpur%20Punjab",
     buyerChecks: [
-      "Inspect traffic entry, service roads, parking, and the final approach to the building or property.",
-      "For apartments, ask about maintenance, water, power backup, lifts, parking rights, and occupancy context.",
+      "Distinguish PR-7 Zirakpur group-housing societies from plotted GMADA Aerocity sectors across the boundary.",
+      "For apartments, ask for the exact Punjab RERA number (PBRERA-SAS79-...), Occupancy Certificate, maintenance & parking rights.",
       "For commercial property, compare visibility, access, permitted use, frontage, and customer movement.",
       "For rental decisions, estimate vacancy risk, tenant profile, maintenance, and realistic net income rather than gross rent alone.",
     ],
@@ -439,12 +623,48 @@ export const areaGuides: AreaGuide[] = [
         copy: "A rental plan should be based on a plausible tenant profile and complete holding costs, without assuming guaranteed rent or appreciation.",
       },
     ],
+    corridorAccess: [
+      {
+        category: "Highways & Airport",
+        title: "PR-7 Airport Road, VIP Road & NH-152 / Chandigarh–Ambala Highway",
+        detail:
+          "PR-7 Airport Road links Zirakpur societies directly to Shaheed Bhagat Singh International Airport (~8–12 min), Panchkula NH-7, and Mohali Aerocity without crossing Patiala Chowk bottlenecks.",
+      },
+      {
+        category: "Proposed Metro Corridor (RITES DPR)",
+        title: "Corridor 2 Terminus: Zirakpur ISBT via Airport & Mohali ISBT",
+        detail:
+          "RITES Phase 1 Tricity Metro DPR identifies Zirakpur ISBT as the southern terminus of Corridor 2 (~36.4 km from Sukhna Lake via Airport Road; planning stage awaiting Union Cabinet sanction).",
+      },
+      {
+        category: "Schools & Universities",
+        title: "Manav Mangal Zirakpur, St. Xavier's & Shishu Niketan",
+        detail:
+          "Immediate catchment of Manav Mangal Smart School (VIP Road / Zirakpur vicinity), St. Xavier's, and Shishu Niketan branches, plus school bus routes to Chandigarh Sector 32/44.",
+      },
+      {
+        category: "Hospitals & Healthcare",
+        title: "Amcare Hospital (PR-7/VIP Rd) & JP Hospital",
+        detail:
+          "Multi-specialty emergency and tertiary medical care via Amcare Super Speciality Hospital, JP Hospital (NH-21), and direct Airport Road access to Fortis Mohali.",
+      },
+    ],
+    quickLinks: [
+      {
+        label: "Atlantis 360 PR-7 (PBRERA-SAS79-PR1159)",
+        href: "/listings/atlantis-360-2325-sqft-flat",
+      },
+      {
+        label: "Zirakpur PR-7 & Kharar Deep-Dive Guide",
+        href: "/blog/zirakpur-pr7-kharar-sector-115-flat-rates-collector-rate-buyers-guide",
+      },
+    ],
     detailSections: [
       {
-        heading: "Who may consider Zirakpur",
+        heading: "Aero City Zirakpur vs GMADA Aerocity: Ready-to-move 3 BHK clarity",
         paragraphs: [
-          "Zirakpur is commonly compared by people who need movement across the Tricity, want an apartment or commercial address near major routes, or are evaluating rental practicality. That broad appeal still needs to be tested against the exact property, because traffic, access, building maintenance, parking, and surrounding activity vary between pockets.",
-          "A buyer should identify the actual user first. A family may need quieter access and daily services, an office user may need reliable travel and parking, and a rental investor needs a realistic tenant profile plus a complete view of maintenance and vacancy risk.",
+          "Buyers searching 'Aero City Zirakpur' or 'ready to move 3 BHK in Aero City Zirakpur' usually compare private gated high-rises on PR-7 Airport Expressway with builder floors inside GMADA Aerocity Mohali.",
+          "Both offer 5–12 minute airport access, but differ in governance (MC Zirakpur / Tehsil Dera Bassi vs GMADA / Tehsil Mohali), CAM maintenance, and resale ticket sizing (typically ₹95L–₹2.40 Cr+ for spacious 3 BHKs in PR-7 societies vs ₹1.10 Cr+ for builder floors or ₹65k–₹1.12L/sq yd plots inside Aerocity).",
         ],
       },
       {
@@ -477,20 +697,38 @@ export const areaGuides: AreaGuide[] = [
         href: "https://gmada.gov.in/en/master-plansapproved-master-plansgmada",
       },
       {
+        label: "District S.A.S. Nagar Collector Rates (Dera Bassi / Zirakpur)",
+        href: "https://sasnagar.nic.in/document-category/collector-rates-of-property/",
+      },
+      {
+        label: "MC Zirakpur Online Property Tax",
+        href: "https://propertytax.mczirakpur.org/",
+      },
+      {
         label: "Punjab RERA project search",
         href: "https://rera.punjab.gov.in/reraindex/PublicView/ProjectInfo",
       },
     ],
     faqs: [
       {
-        question: "Is Zirakpur good for rental property?",
+        question: "What is the difference between 'Aero City Zirakpur' flats and GMADA Aerocity Mohali?",
         answer:
-          "It depends on the exact location, property format, access, tenant profile, maintenance cost, and purchase price. Compare likely net income and vacancy considerations before deciding.",
+          "'Aero City Zirakpur' commonly refers to high-rise residential societies positioned on PR-7 International Airport Road in Zirakpur (bordering Aerocity Mohali). GMADA Aerocity lies under Tehsil Mohali (₹55,000/sq yd plot collector rate), whereas PR-7 Zirakpur apartments fall under MC Zirakpur / Tehsil Dera Bassi.",
       },
       {
-        question: "What should I check during a Zirakpur apartment visit?",
+        question: "Are ready to move 3 BHK options available along PR-7 Airport Road Zirakpur?",
         answer:
-          "Check access and parking, lifts, water, power backup, maintenance, seepage, common areas, noise, nearby construction, ownership or transfer documents, and all charges.",
+          "Ask for current listings along PR-7 and confirm the exact unit is available. Check the tower’s occupancy certificate, possession status, and assigned parking before paying a token.",
+      },
+      {
+        question: "Is Zirakpur PR-7 good for self-use or rental property?",
+        answer:
+          "PR-7 Airport Road and VIP Road offer strong corporate, aviation, and Panchkula highway connectivity (typically ₹4,500–₹8,500+/sq ft across 2–4 BHK high-rises). Always check society-specific RERA validity, Occupation Certificate status, CAM charges, and peak-hour entry before deciding.",
+      },
+      {
+        question: "What should I verify during a Zirakpur apartment visit?",
+        answer:
+          "Verify exact phase Punjab RERA registration and OC status, compare agreed value against Zirakpur Collector baselines (₹2,800–₹4,400/sq ft flats), check UPID municipal tax clearance on propertytax.mczirakpur.org, and inspect lifts, basement parking, water backup, and noise levels.",
       },
     ],
   },
@@ -498,12 +736,12 @@ export const areaGuides: AreaGuide[] = [
     slug: "new-chandigarh",
     title: "Property consultant in New Chandigarh",
     shortTitle: "New Chandigarh",
-    metaTitle: "Property Consultant in New Chandigarh | Vedang Properties",
+    metaTitle: "Property Consultant in New Chandigarh Eco City",
     metaDescription:
-      "Compare longer-horizon residential, plot, and investment property questions in New Chandigarh with Vedang Properties.",
+      "Compare Eco City 1–4 plots, MediCity & longer-horizon residential choices in New Chandigarh with master plan and PLPA verification.",
     image: "/images/area-new-chandigarh.jpg",
     imageAlt: "Independent home exterior for a New Chandigarh property area guide",
-    mapImage: "/images/map-new-chandigarh.png",
+    mapImage: "/images/map-new-chandigarh.webp",
     copy: "A developing belt for buyers comparing longer-horizon residential and land decisions.",
     intro:
       "New Chandigarh may suit buyers who are comfortable comparing a developing locality over a longer horizon. The decision needs a clear distinction between current on-ground convenience, planned development, property paperwork, and the buyer's timeline.",
@@ -529,6 +767,46 @@ export const areaGuides: AreaGuide[] = [
       {
         heading: "Future plans",
         copy: "Treat proposed infrastructure as a factor to verify, not a guaranteed outcome. Keep the purchase sensible even if timelines change.",
+      },
+    ],
+    corridorAccess: [
+      {
+        category: "Highways & Airport",
+        title: "Dakshin Marg Extension, Kurali–Chandigarh Road & PR-4 Corridor",
+        detail:
+          "Seamless drive straight down Madhya Marg / Dakshin Marg into Chandigarh Sector 12 PGIMER (~12–15 min) and PR-7 ring-road connections toward Airport Road.",
+      },
+      {
+        category: "Proposed Metro Corridor (RITES DPR)",
+        title: "Corridor 1 Terminus: Paroul (New Chandigarh) to Sector 28 Panchkula",
+        detail:
+          "RITES Phase 1 DPR Corridor 1 (~32.2 km, ~26 stations) starts at Paroul (21-hectare proposed depot), crossing Sarangpur, PGIMER, Panjab University, Sector 17, and Panchkula Sec 28.",
+      },
+      {
+        category: "Schools & Universities",
+        title: "Oakridge International (New Chandigarh) & Panjab University",
+        detail:
+          "Home to Oakridge International School (IB/Cambridge) and adjacent to Chandigarh's Panjab University & PEC Sector 12–14 higher-education catchment.",
+      },
+      {
+        category: "Hospitals & Healthcare",
+        title: "Homi Bhabha Cancer Hospital (MediCity) & PGIMER Chandigarh",
+        detail:
+          "Houses the commissioned Tata Memorial Homi Bhabha Cancer Hospital & Research Centre inside MediCity Mullanpur and connects rapidly to PGIMER Chandigarh.",
+      },
+    ],
+    quickLinks: [
+      {
+        label: "New Chandigarh Eco City 1–4 Rates & PDF Guide",
+        href: "/blog/new-chandigarh-eco-city-1-2-3-4-layout-map-pdf-rates-guide",
+      },
+      {
+        label: "New Chandigarh & MediCity Layout PDFs",
+        href: "/master-plans",
+      },
+      {
+        label: "Sub-Tehsil Majri Collector Duty Calculator",
+        href: "/tools/stamp-duty-calculator",
       },
     ],
     detailSections: [
@@ -586,6 +864,288 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
   },
+  {
+    slug: "aerotropolis-mohali",
+    title: "Property consultant in GMADA Aerotropolis Mohali (Pockets A–I)",
+    shortTitle: "Aerotropolis",
+    metaTitle: "GMADA Aerotropolis Mohali Pockets A–I Guide",
+    metaDescription:
+      "Compare GMADA Aerotropolis Pockets A–I along Zirakpur–Banur Road, LOI vs plot allotments, collector rate Hadbast checks, schools & airport access.",
+    image: "/images/gmada-aerotropolis-master-plan-preview.jpg",
+    imageAlt: "GMADA Aerotropolis Mohali master plan pockets visual along Zirakpur Banur Road",
+    mapImage: "/images/gmada-aerotropolis-master-plan-preview.jpg",
+    copy:
+      "GMADA's ~5,500-acre southern airport-corridor township (Pockets A–I along Zirakpur–Banur Road) spanning LOI plots, commercial belts & PR-7 adjacency.",
+    intro:
+      "GMADA Aerotropolis extends immediately south of Aerocity along the Zirakpur–Banur expressway across designated land-pooling Pockets A through I. Because most early-stage inventory trades on Letters of Intent (LOIs) or fresh allotment draws, buyers must verify Hadbast village records, GMADA development stages, and transfer norms before committing.",
+    localContext:
+      "Separate developed Aerocity blocks (Blocks A–J) from Aerotropolis land-pooling pockets (Pockets A–D closest to Airport Road; Pockets E–I extending toward Banur). Always check the exact pocket tender status and Hadbast tehsil schedule before comparing per sq yd rates.",
+    mapQuery: "GMADA Aerotropolis Mohali Punjab",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=GMADA%20Aerotropolis%20Mohali%20Punjab",
+    buyerChecks: [
+      "Identify the exact pocket letter (Pockets A–I—official layouts do not define a 'Pocket Z') and whether the asset is an LOI or numbered plot allotment.",
+      "Verify landowner land-pooling award, court/litigation clearance, and transfer permission eligibility via PUDA / GMADA citizen e-services.",
+      "Download the relevant Tehsil (Mohali / Dera Bassi / Banur) Collector Rate PDF for the underlying village Hadbast on sasnagar.nic.in.",
+      "Confirm actual paved sector road connectivity rather than assuming handover timelines from unverified social posts.",
+    ],
+    comparePoints: [
+      {
+        heading: "Pockets A–D (Airport Proximity)",
+        copy: "Closest to existing Aerocity Blocks I/J and PR-7 Airport Road; trades at a clear liquidity premium among LOI plot buyers.",
+      },
+      {
+        heading: "Pockets E–I (Zirakpur–Banur Expansion)",
+        copy: "Longer-horizon sectors stretching down the Zirakpur–Banur highway; evaluate road tenders, utility progress, and holding patience carefully.",
+      },
+      {
+        heading: "LOI vs Numbered Allotment",
+        copy: "LOI transactions require heightened title, GPA/assignment, and GMADA endorsement checks compared to numbered freehold conveyance plots in Aerocity.",
+      },
+    ],
+    corridorAccess: [
+      {
+        category: "Highways & Airport",
+        title: "Zirakpur–Banur Expressway (NH-205A Link), PR-7 & IXC Airport",
+        detail:
+          "Spans both sides of Zirakpur–Banur Road adjacent to PR-7 Airport Expressway, placing Pockets A–D within roughly 7–15 minutes of Chandigarh International Airport.",
+      },
+      {
+        category: "Proposed Metro Corridor (RITES DPR)",
+        title: "Feeder Reach to Proposed Airport & Zirakpur ISBT Hubs",
+        detail:
+          "RITES Phase 1 DPR Corridor 2 plans rapid transit access to Chandigarh Airport & Zirakpur ISBT (~planning/cabinet approval stage; zero physical civil construction yet).",
+      },
+      {
+        category: "Schools & Universities",
+        title: "Plaksha University, Amity, IISER & Manav Mangal Corridors",
+        detail:
+          "Draws direct commuter connectivity to Plaksha University (IT City Sec 101A), IISER Sec 81, and CBSE schools across Aerocity and Zirakpur.",
+      },
+      {
+        category: "Hospitals & Healthcare",
+        title: "Amcare Zirakpur, Fortis Mohali & Sohana Hospital",
+        detail:
+          "Accessible to Amcare Super Speciality Hospital (Zirakpur PR-7), Fortis Mohali (Sec 62 via Airport Road), and GMCH regional routes.",
+      },
+    ],
+    quickLinks: [
+      {
+        label: "Open Aerotropolis Master Plan Map (PDF)",
+        href: "/master-plans",
+      },
+      {
+        label: "Compare Aerocity vs IT City vs Aerotropolis",
+        href: "/blog/is-aerocity-mohali-good-investment-2027-guide",
+      },
+      {
+        label: "Calculate Punjab Stamp Duty & GMADA Transfer Fee",
+        href: "/tools/stamp-duty-calculator",
+      },
+      {
+        label: "Explore Neighboring Aerocity Guide",
+        href: "/areas/aerocity-mohali",
+      },
+    ],
+    detailSections: [
+      {
+        heading: "Understanding Aerotropolis Pockets A–I & LOI Trading",
+        paragraphs: [
+          "Unlike fully inhabited sectors inside Aerocity (Blocks A–J), GMADA's ~5,500-acre Aerotropolis township is being rolled out across numbered Pockets A through I along the Zirakpur–Banur expressway. Early land-pooling participants receive Letters of Intent (LOIs) for standard plot sizes (typically 100 to 500 sq yd) prior to draw-of-lots plot numbering.",
+          "Resale prices vary widely by pocket maturity and draw status (with smaller 100 sq yd early-pocket LOIs often trading past ₹1.00–₹1.30 Cr+ depending on tender progress). Confirm whether your purchase is still at LOI stage or allotted with an explicit Sector/Plot number.",
+        ],
+      },
+      {
+        heading: "Collector Rates, Hadbast Verification & Stamp Duty Timing",
+        paragraphs: [
+          "Because Aerotropolis spans acquired rural revenue estates bridging Tehsil Mohali, Dera Bassi/Zirakpur, and Banur, always verify the exact village Hadbast Collector Rate schedule published on sasnagar.nic.in rather than guessing uniform urban circle rates.",
+          "Un-allotted / un-conveyed GMADA transfers go through official Estate Office permissions on puda.gov.in, whereas eventual Conveyance Deed execution attracts full Punjab Stamp Duty (5% Female / 6% Joint / 7% Male + 1% Registration Fee capped at ₹2,00,000).",
+        ],
+      },
+      {
+        heading: "How to Visit Aerotropolis Safely Before Paying a Token",
+        paragraphs: [
+          "Insist on physical demarcation reference against GMADA's official Aerotropolis master layout plan (available on our Master Plans Hub), confirm whether civic infrastructure contracts (stormwater, sewerage, 200-ft dividing roads) have active site tenders in that specific pocket, and obtain independent advocate review of the land-pooling trail.",
+        ],
+        bullets: [
+          "Cross-check original GMADA LOI / Allotment ID directly on puda.gov.in.",
+          "Inspect both Pocket A–D airport frontage roads and Pocket E–I approaches in person.",
+          "Check ongoing court stays or acquisition litigation status before any earnest deposit.",
+          "Budget holding period realistically for developing GMADA land-pooling belts.",
+        ],
+      },
+    ],
+    sourceLinks: [
+      {
+        label: "GMADA ongoing projects & Aerotropolis updates",
+        href: "https://www.gmada.gov.in/en/ongoing-projects",
+      },
+      {
+        label: "PUDA / GMADA citizen e-Property portal",
+        href: "https://puda.gov.in/",
+      },
+      {
+        label: "SAS Nagar Collector Rate notifications (Mohali / Banur / Dera Bassi)",
+        href: "https://sasnagar.nic.in/document-category/collector-rates-of-property/",
+      },
+      {
+        label: "Punjab RERA public project registry",
+        href: "https://rera.punjab.gov.in/reraindex/PublicView/ProjectInfo",
+      },
+    ],
+    faqs: [
+      {
+        question: "How many pockets exist in GMADA Aerotropolis Mohali?",
+        answer:
+          "Official GMADA Aerotropolis master-plan pockets span Pockets A through I along the Zirakpur–Banur road corridor (with Pockets A–D situated closest to existing Aerocity and Airport Road, and Pockets E–I expanding southward).",
+      },
+      {
+        question: "Are GMADA Aerotropolis LOIs safe for resale buyers?",
+        answer:
+          "Genuine GMADA Letters of Intent can be verified via official PUDA/GMADA records (puda.gov.in), provided you confirm an unbroken assignment trail, zero pending dues or litigation caveats, and clear transfer permission rules through a property advocate prior to token payment.",
+      },
+    ],
+  },
+  {
+    slug: "sectors-88-89-mohali",
+    title: "Property consultant in Sectors 88 & 89 Mohali",
+    shortTitle: "Sectors 88–89",
+    metaTitle: "Sectors 88 & 89 Mohali Plots, Purab & Flats",
+    metaDescription:
+      "Compare GMADA residential plots, Purab Premium Apartments & Hero Homes in Sectors 88–89 Mohali with ₹55k collector rate, school & hospital access.",
+    image: "/images/gmada-sector-88-89-mohali-hero.jpg",
+    imageAlt: "Residential towers and avenues across GMADA Sectors 88 and 89 Mohali",
+    mapImage: "/images/gmada-sector-88-89-layout-map-preview.jpg",
+    copy:
+      "GMADA Sector 88–89 plotted blocks, Purab Premium Apartments & Hero Homes near Judicial Courts, Sohana Hospital, and Knowledge hubs.",
+    intro:
+      "GMADA Sectors 88 and 89 bridge central Mohali institutional landmarks (Judicial Courts Sector 76, DAC, and Sohana Hospital Sector 77) with high-growth Airport Road societies and wide plotted blocks. Under DC S.A.S. Nagar Order No. 1550, residential plots in Sectors 88–89 carry the ₹55,000/sq yd urban collector floor alongside strong corporate & judicial rental demand.",
+    localContext:
+      "Compare GMADA residential plot dimensions (typically 100 to 500 sq yd) and Builder Floors against established gated towers such as Purab Premium Apartments and Hero Homes Sector 88—inspecting RERA/OC validity, society dues, and GMADA NDC status.",
+    mapQuery: "Sector 88 89 Mohali Punjab",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Sector%2088%2089%20Mohali%20Punjab",
+    buyerChecks: [
+      "Verify whether the unit falls under GMADA Sector 88/89 residential allotment (check UPN NDC on puda.gov.in) or a private group-housing society.",
+      "Compare agreed deal value against Tehsil Mohali's ₹55,000/sq yd residential collector rate (Sectors 85–89) to avoid Section 47-A surcharges.",
+      "Check Purab Premium / Hero Homes society maintenance, parking deeds, and tower Occupancy Certificates before token.",
+      "For Stilt + 3/4 builder floors, confirm sanctioned building drawing compliance & Conveyance Deed UDS clause.",
+    ],
+    comparePoints: [
+      {
+        heading: "GMADA Sector 88–89 Plots & Floors",
+        copy: "Central urban sector status with ₹55,000/sq yd collector baseline, broad sector dividing roads, and strong institutional catchment near DAC Sector 76.",
+      },
+      {
+        heading: "Gated Society Living (Purab & Hero Homes)",
+        copy: "Ready families-occupied high-rises yielding strong corporate and judicial-district rental liquidity; inspect tower-level CAM and club charges.",
+      },
+      {
+        heading: "Commercial SCO & Neighborhood Retail",
+        copy: "Serving growing high-rise occupancy around Sector 88–89 hubs; prioritize front parking, clear lease/ownership deeds, and permitted trade norms.",
+      },
+    ],
+    corridorAccess: [
+      {
+        category: "Highways & Airport",
+        title: "PR-7 Link, Landran–Banur / Lakhnaur Road & Sec 76–80 Junction",
+        detail:
+          "Quick 3–8 minute connectivity to Sector 76 District Administrative Complex, Judicial Courts, Airport Road, and IT City industrial/corporate parks.",
+      },
+      {
+        category: "Proposed Metro Corridor (RITES DPR)",
+        title: "Direct Feeder Distance to Proposed Mohali ISBT Metro Hub",
+        detail:
+          "Lies within straightforward commute range of the RITES DPR Corridor 2 spine passing through Mohali ISBT toward Airport Road & Zirakpur (planning stage).",
+      },
+      {
+        category: "Schools & Universities",
+        title: "Manav Mangal Smart School Sec 88, Oakridge & YPS Access",
+        detail:
+          "Immediate access to Manav Mangal Smart School (Sector 88 / 64), Amity & IISER routes, and established CBSE schools in Sectors 67–71.",
+      },
+      {
+        category: "Hospitals & Healthcare",
+        title: "Sohana Hospital (Sec 77), Fortis Mohali & Max Hospital",
+        detail:
+          "Minutes from Sohana Multi-Specialty Hospital (Sector 77), Fortis Hospital (Sector 62), and Grecian Hospital along major wide-lane sector avenues.",
+      },
+    ],
+    quickLinks: [
+      {
+        label: "Sector 88–89 Layout Map PDF & Purab Rates Guide",
+        href: "/blog/gmada-sector-88-89-mohali-layout-map-pdf-purab-premium-plot-rates-guide",
+      },
+      {
+        label: "Open Sector 88–89 Layout PDF on Master Plans Hub",
+        href: "/master-plans",
+      },
+      {
+        label: "Hero Homes Sector 88 & Luxury Airport Rd Guide",
+        href: "/blog/luxury-apartments-airport-road-mohali-marbella-homeland-falcon-hero-homes",
+      },
+      {
+        label: "Mohali Collector Rate & Property Tax Calculator",
+        href: "/tools/stamp-duty-calculator",
+      },
+    ],
+    detailSections: [
+      {
+        heading: "Why Sectors 88 & 89 command central Mohali urban demand",
+        paragraphs: [
+          "Positioned immediately beside Sectors 76–80 and the Judicial Courts / District Administrative Complex, Sectors 88 and 89 bridge established Mohali municipal infrastructure with spacious modern sector layouts. Families favor the short commute to Fortis, Sohana Hospital, Manav Mangal Smart School, and Sector 68–70 commercial markets.",
+          "Under DC Order No. 1550, GMADA Sectors 85–89 share Mohali's urban plot collector baseline of ₹55,000/sq yd, confirming their established residential urban estate tier.",
+        ],
+      },
+      {
+        heading: "Comparing plots, builder floors & societies in Sectors 88–89",
+        paragraphs: [
+          "Buyers can evaluate GMADA allotted plots/kothis, Stilt+3 independent floors (checking Builder Floor Undivided Share under the Punjab Apartment Ownership Act, 1995), or gated apartments like GMADA Purab Premium Apartments and Hero Homes Sector 88.",
+          "Each format carries distinct transfer processes—GMADA e-Property NDC & Conveyance Deed for plots vs society allotment/RERA/Sub-Registrar registry trails for group housing.",
+        ],
+      },
+      {
+        heading: "Due-diligence steps for Sector 88–89 buyers",
+        paragraphs: [
+          "Download the official GMADA Sectors 88–89 Master Layout Map PDF on our Master Plans Hub to inspect exact plot numbers and green belt alignments before visiting, and verify zero unpaid non-construction extension fees via puda.gov.in.",
+        ],
+        bullets: [
+          "Verify GMADA UPN No Dues Certificate (NDC) for allotted sector plots.",
+          "Cross-check Purab Premium / Hero Homes floor plan & OC compliance.",
+          "Compute Punjab Stamp Duty (5%–7%) + ₹2L-capped Registration Fee beforehand.",
+          "Obtain independent title and Section 47-A review before paying earnest money.",
+        ],
+      },
+    ],
+    sourceLinks: [
+      {
+        label: "GMADA Sector 88–89 zoning & layout plans",
+        href: "https://gmada.gov.in/en/information/zoning-layout-plans",
+      },
+      {
+        label: "PUDA / GMADA Citizen e-Property Services",
+        href: "https://puda.gov.in/",
+      },
+      {
+        label: "DC S.A.S. Nagar Collector Rates Schedule",
+        href: "https://sasnagar.nic.in/document-category/collector-rates-of-property/",
+      },
+      {
+        label: "Punjab RERA Public Project Search",
+        href: "https://rera.punjab.gov.in/reraindex/PublicView/ProjectInfo",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the official 2026 residential collector rate in Sectors 88 and 89 Mohali?",
+        answer:
+          "Under DC S.A.S. Nagar Order No. 1550 (applicable in 2026), Sectors 85–89 fall in Tehsil Mohali's primary urban residential slab at ₹55,000 per sq yd for residential plots (group housing flats apply separate covered-area schedules).",
+      },
+      {
+        question: "Are Sectors 88 and 89 good for self-use or long-term rental income?",
+        answer:
+          "Proximity to the District Courts, DAC Sector 76, Sohana & Fortis Hospitals, Manav Mangal Smart School, and Airport Road supports steady corporate, judicial, and family occupancy across Purab Premium, Hero Homes, and independent floors—subject to unit-specific verification.",
+      },
+    ],
+  },
 ];
 
-export const featuredAreas = areaGuides.slice(0, 5);
+export const featuredAreas = areaGuides;

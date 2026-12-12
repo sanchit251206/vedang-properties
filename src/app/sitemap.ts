@@ -4,20 +4,23 @@ import { listings } from "@/data/listings";
 import { serviceGuides } from "@/data/services";
 import { articles } from "@/data/site";
 import { webStories } from "@/data/webStories";
-import { absoluteUrl } from "@/data/seo";
+import { absoluteUrl, articleDateTime } from "@/data/seo";
 
-// lastModified is only set where a real date is known (articles). Setting every
-// URL to "now" on each build tells crawlers everything changed, which weakens
-// the signal. Omitting it is valid and honest.
-const articleDate = (value: string) => {
+const pageDate = (value: string) => {
   const parsed = new Date(value);
   return Number.isNaN(parsed.getTime()) ? undefined : parsed;
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const latestArticleMod = Math.max(
+    0, ...articles.map((article) => Date.parse(articleDateTime(article.updatedDate || article.date) ?? "") || 0),
+  );
+  const latestStoryMod = webStories.map((story) => story.updatedDate || story.date).sort().at(-1);
+
   return [
     {
       url: absoluteUrl("/"),
+      lastModified: latestArticleMod ? new Date(latestArticleMod) : undefined,
       changeFrequency: "weekly",
       priority: 1.0,
     },
@@ -43,12 +46,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: absoluteUrl("/master-plans"),
+      lastModified: pageDate("2026-12-05"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
+      url: absoluteUrl("/tools/stamp-duty-calculator"),
+      lastModified: pageDate("2026-12-12"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: absoluteUrl("/blog"),
-      lastModified: articleDate(articles[0]?.date ?? ""),
+      lastModified: latestArticleMod ? new Date(latestArticleMod) : undefined,
       changeFrequency: "weekly",
       priority: 0.8,
     },
@@ -84,21 +94,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...articles.map((article) => ({
       url: absoluteUrl(`/blog/${article.slug}`),
-      lastModified: articleDate(article.updatedDate || article.date),
+      lastModified: pageDate(articleDateTime(article.updatedDate || article.date) ?? ""),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
     {
       url: absoluteUrl("/web-stories"),
-      lastModified: articleDate(
-        webStories.map((story) => story.date).sort().at(-1) || "",
-      ),
+      lastModified: latestStoryMod ? pageDate(latestStoryMod) : undefined,
       changeFrequency: "weekly" as const,
       priority: 0.7,
     },
     ...webStories.map((story) => ({
       url: absoluteUrl(`/web-stories/${story.slug}`),
-      lastModified: articleDate(story.date),
+      lastModified: pageDate(story.updatedDate || story.date),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),

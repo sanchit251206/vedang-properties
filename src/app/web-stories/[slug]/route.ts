@@ -36,6 +36,7 @@ export async function GET(
   const posterSquareUrl = assetUrl(`${story.poster}-square.jpg`);
   const posterLandscapeUrl = assetUrl(`${story.poster}-landscape.jpg`);
   const publishedIso = `${story.date}T00:00:00+05:30`;
+  const modifiedIso = `${story.updatedDate || story.date}T00:00:00+05:30`;
 
   const jsonLd = JSON.stringify({
     "@context": "https://schema.org",
@@ -44,6 +45,7 @@ export async function GET(
     description: story.description,
     image: [posterPortraitUrl, posterSquareUrl, posterLandscapeUrl],
     datePublished: publishedIso,
+    dateModified: modifiedIso,
     inLanguage: "en-IN",
     author: {
       "@type": "Organization",
@@ -126,6 +128,7 @@ export async function GET(
   <meta property="og:url" content="${escapeHtml(storyUrl)}">
   <meta property="og:image" content="${escapeHtml(posterLandscapeUrl)}">
   <meta property="article:published_time" content="${publishedIso}">
+  <meta property="article:modified_time" content="${modifiedIso}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(story.title)}">
   <meta name="twitter:description" content="${escapeHtml(story.description)}">

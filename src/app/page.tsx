@@ -21,7 +21,7 @@ const whatsappText =
 export const metadata: Metadata = {
   title: "Property Consultants in Mohali",
   description:
-    "Vedang Properties is a Mohali property consultant for residential homes, plots, commercial property, seller enquiries, and site-visit guidance across Aerocity, IT City, Kharar, Zirakpur, and New Chandigarh.",
+    "Mohali property consultants for GMADA plots, luxury flats & commercial SCOs across Aerocity, IT City, Sectors 88–89, Kharar, Zirakpur & New Chandigarh.",
   alternates: {
     canonical: "/",
     types: rssFeedAlternateTypes,

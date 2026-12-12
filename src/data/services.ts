@@ -9,6 +9,15 @@ export type ServiceSection = {
   bullets?: string[];
 };
 
+export type ServiceComparisonTable = {
+  eyebrow: string;
+  heading: string;
+  copy: string;
+  headers: string[];
+  rows: string[][];
+  note?: string;
+};
+
 export type ServiceGuide = {
   slug: string;
   title: string;
@@ -19,6 +28,7 @@ export type ServiceGuide = {
   image: string;
   imageAlt: string;
   sections: ServiceSection[];
+  comparisonTable?: ServiceComparisonTable;
   checks: string[];
   faqs: ServiceFaq[];
   relatedAreas: { label: string; href: string }[];
@@ -29,7 +39,7 @@ export const serviceGuides: ServiceGuide[] = [
   {
     slug: "property-consultant-mohali",
     title: "Property consultant in Mohali for clearer property decisions",
-    metaTitle: "Property Consultant in Mohali | Vedang Properties",
+    metaTitle: "Property Consultant in Mohali & Tricity",
     metaDescription:
       "Speak with a local property consultant in Mohali about homes, plots, commercial property, seller requirements, and site visits.",
     kicker: "Local property guidance",
@@ -116,7 +126,7 @@ export const serviceGuides: ServiceGuide[] = [
   {
     slug: "property-dealer-mohali",
     title: "Property dealer in Mohali for buyer and seller requirements",
-    metaTitle: "Property Dealer in Mohali | Vedang Properties",
+    metaTitle: "Property Dealer in Mohali & Aerocity",
     metaDescription:
       "Compare buyer, seller, resale, rental, and investment property requirements in Mohali with practical guidance from Vedang Properties.",
     kicker: "Buyer and seller coordination",
@@ -290,7 +300,7 @@ export const serviceGuides: ServiceGuide[] = [
   {
     slug: "plot-dealer-mohali",
     title: "Plot dealer in Mohali for practical shortlisting",
-    metaTitle: "Plot Dealer in Mohali | Vedang Properties",
+    metaTitle: "GMADA Plot Dealer & Advisor in Mohali",
     metaDescription:
       "Compare residential plots and land in Mohali with practical checks for access, dimensions, development, ownership, approvals, and transfer.",
     kicker: "Plot and land guidance",
@@ -376,15 +386,53 @@ export const serviceGuides: ServiceGuide[] = [
   },
   {
     slug: "commercial-property-mohali",
-    title: "Commercial property consultant in Mohali",
-    metaTitle: "Commercial Property Consultant in Mohali",
+    title: "Commercial property & SCO plots for sale in Mohali",
+    metaTitle: "Commercial Plots & SCOs for Sale in Mohali",
     metaDescription:
-      "Compare offices, shops, showrooms, SCO-style spaces, and commercial property in Mohali using practical access, use, cost, and document checks.",
-    kicker: "Commercial property decisions",
+      "Compare SCO sites, commercial plots for sale in Mohali, IT City office spaces & Airport Road showrooms with GMADA e-auction and lease checks.",
+    kicker: "Commercial & SCO advisory",
     intro:
-      "Commercial property should be evaluated by how the business will actually use it. Vedang Properties helps buyers and owners compare access, visibility, frontage, permitted use, parking, operating costs, property condition, and likely customer or tenant needs.",
+      "Commercial property and commercial plots for sale in Mohali should be evaluated by frontage, GMADA auction or resale title, permitted trade, parking capacity, and tenant depth. Vedang Properties helps buyers and investors compare Aerocity MCC, Sector 82 Alpha, IT City, and Airport Road options clearly.",
     image: "/images/blog-commercial-checks.jpg",
     imageAlt: "Modern commercial building and SCO complex in Mohali",
+    comparisonTable: {
+      eyebrow: "Commercial plots & SCO benchmark matrix",
+      heading: "Where commercial plots, SCOs & MLU chunks trade across Mohali",
+      copy: "Compare primary GMADA e-auction commercial sectors against established Airport Road and industrial commercial hubs before committing capital.",
+      headers: [
+        "Commercial Pocket",
+        "Asset Format",
+        "Official Auction / Market Context",
+        "Primary Catchment & Use",
+      ],
+      rows: [
+        [
+          "Aerocity MCC / Blocks A–J",
+          "GMADA SCO Plots & MLU Chunks",
+          "E-auction MLU chunks ~₹75.6k–₹1.04L+/sq m reserve; prime resale SCOs ₹4L–₹5L+/sq yd",
+          "Airport transit, banking hubs, clinics, F&B & retail showrooms",
+        ],
+        [
+          "IT City (Sec 66B / 82A / 83 Alpha)",
+          "Corporate Offices, IT Plots & MLU",
+          "Sector 66B MLU auction chunks ~₹1.13L+/sq m reserve; ready offices on lease/sale",
+          "Tech firms, BPO/fintech teams (Infosys, Plaksha & university catchment)",
+        ],
+        [
+          "Sector 82 Alpha & JLPL",
+          "Industrial / Commercial Showrooms",
+          "High secondary occupancy; resale prices driven by triple-frontage & power load",
+          "B2B showrooms, automotive, corporate back-offices & clinics",
+        ],
+        [
+          "Sectors 88–89 & PR-7 Highway",
+          "Commercial Booths, Retail & Mixed Use",
+          "RERA-registered high-street retail plazas & GMADA sector markets",
+          "Neighborhood convenience retail serving high-density apartment towers",
+        ],
+      ],
+      note: "GMADA e-auction reserve prices change per eNivida brochure round and act as a floor bid—verify live brochures on gmada.gov.in and estimate 5% GMADA commercial transfer or Stamp Duty costs before bidding.",
+    },
     sections: [
       {
         heading: "Start with the business model",
@@ -451,20 +499,22 @@ export const serviceGuides: ServiceGuide[] = [
       },
     ],
     relatedAreas: [
-      { label: "Airport Road property guide", href: "/areas/airport-road-mohali" },
+      { label: "Aerocity property guide", href: "/areas/aerocity-mohali" },
+      { label: "Aerotropolis Pockets A–I guide", href: "/areas/aerotropolis-mohali" },
+      { label: "Airport Road commercial guide", href: "/areas/airport-road-mohali" },
       { label: "IT City property guide", href: "/areas/it-city-mohali" },
-      { label: "Zirakpur property guide", href: "/areas/zirakpur" },
+      { label: "Sectors 88–89 guide", href: "/areas/sectors-88-89-mohali" },
     ],
     relatedServices: [
       { label: "Property dealer in Mohali", href: "/property-dealer-mohali" },
-      { label: "Plot and land guidance", href: "/plot-dealer-mohali" },
+      { label: "Stamp Duty & Registry Calculator", href: "/tools/stamp-duty-calculator" },
       { label: "Sell commercial property", href: "/sell-property-mohali" },
     ],
   },
   {
     slug: "sell-property-mohali",
     title: "Sell your property in Mohali with a clearer owner process",
-    metaTitle: "Sell Property in Mohali | Vedang Properties",
+    metaTitle: "Sell Your Property in Mohali Cleanly",
     metaDescription:
       "Share your Mohali property details with Vedang Properties for a practical owner enquiry, buyer matching discussion, and site-visit coordination.",
     kicker: "Owner enquiries",

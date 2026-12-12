@@ -4,14 +4,29 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { businessHours, contact } from "@/data/site";
-import { absoluteUrl } from "@/data/seo";
+import { absoluteUrl, discoverRobotsMetadata } from "@/data/seo";
 
 export const metadata: Metadata = {
-  title: "About Us | Property Consultants in Mohali | Vedang Properties",
+  title: "About Our Aerocity & Mohali Realty Advisors",
   description:
-    "Learn about Vedang Properties, a premier real estate consultancy in Aerocity, Mohali. Discover our ground-reality advisory approach, local market expertise, and client commitment.",
+    "About Vedang Properties in Aerocity, Mohali: ground-verified residential, GMADA plot, commercial & RERA-checked real estate advisory across Tricity.",
+  robots: discoverRobotsMetadata,
   alternates: {
     canonical: "/about",
+  },
+  openGraph: {
+    title: "About Our Aerocity & Mohali Realty Advisors | Vedang Properties",
+    description:
+      "Ground-verified residential, GMADA plot, commercial & RERA-checked real estate advisory in Aerocity Mohali.",
+    url: "/about",
+    images: [absoluteUrl("/images/vedang-aerocity-advisory-desk.webp")],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Our Aerocity & Mohali Realty Advisors | Vedang Properties",
+    description:
+      "Ground-verified real estate advisory in Aerocity, Mohali and Chandigarh Tricity.",
+    images: [absoluteUrl("/images/vedang-aerocity-advisory-desk.webp")],
   },
 };
 
