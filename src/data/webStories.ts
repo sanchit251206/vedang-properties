@@ -7,7 +7,7 @@ export type WebStorySlide = {
   imageAlt: string;
   imageWidth: number;
   imageHeight: number;
-  fit?: "contain";
+  fit?: "contain" | "detail";
 };
 
 export type WebStory = {
@@ -19,10 +19,12 @@ export type WebStory = {
   date: string;
   updatedDate?: string;
   poster: string;
+  largeText?: boolean;
   ctaLabel: string;
   slides: WebStorySlide[];
 };
 
+const infraDecPoster = "/images/web-story-mohali-highway-december-2026";
 const zirakpurKhararPoster = "/images/web-story-zirakpur-kharar";
 const ecoCityPoster = "/images/web-story-new-chandigarh-eco-city";
 const sectorPoster = "/images/web-story-sector-88-89-mohali";
@@ -30,6 +32,79 @@ const commercialPoster = "/images/web-story-pre-leased-commercial";
 const itCityPoster = "/images/web-story-gmada-it-city";
 
 export const webStories: WebStory[] = [
+  {
+    slug: "mohali-december-2026-infrastructure-sia-metro",
+    articleSlug:
+      "mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide",
+    title: "Mohali roads, Aerotropolis and the Tricity Metro",
+    description:
+      "A December 2026 guide to NH-205A, the airport link, the 62-acre Aerotropolis study and the proposed Tricity Metro.",
+    category: "Market News",
+    date: "2026-12-16",
+    updatedDate: "2026-12-16",
+    poster: infraDecPoster,
+    largeText: true,
+    ctaLabel: "Read the full Mohali guide",
+    slides: [
+      {
+        id: "cover",
+        kicker: "16 December 2026",
+        headline: "What’s changing in Mohali?",
+        summary:
+          "Follow the expressway, check airport access and see which villages the Aerotropolis study covers.",
+        image: `${infraDecPoster}.jpg`,
+        imageAlt:
+          "Illustration of a highway connecting fields and housing on the edge of Mohali",
+        imageWidth: 768,
+        imageHeight: 1024,
+      },
+      {
+        id: "nh205a-corridor",
+        kicker: "NH-205A",
+        headline: "IT City to Kurali is open",
+        summary:
+          "15 December was the target for the Ambala section. As of 16 December, we could not confirm it had opened.",
+        image: "/images/zirakpur-pr7-kharar-corridor-hero.jpg",
+        imageAlt: "Divided road lined with apartment buildings and trees",
+        imageWidth: 1376,
+        imageHeight: 768,
+      },
+      {
+        id: "pr7-pr9-ring",
+        kicker: "Airport Road",
+        headline: "Two different links",
+        summary:
+          "The alternate airport road opened in stages. The planned PR-7 spur connects NH-205A to the Zirakpur Bypass.",
+        image: "/images/mohali-airport-road-illustration.webp",
+        imageAlt: "Illustration of taxis approaching an airport terminal at sunset",
+        imageWidth: 941,
+        imageHeight: 1672,
+      },
+      {
+        id: "aerotropolis-dharamgarh-sia",
+        kicker: "Aerotropolis • 8 December",
+        headline: "62 acres across three villages",
+        summary:
+          "The social impact assessment covers 32 acres in Chatt, 26 in Bakarpur and 4 in Naraingarh.",
+        image: "/images/gmada-aerotropolis-master-plan-preview.jpg",
+        imageAlt: "Detail of the Mohali zonal plan around the airport and Bakarpur",
+        imageWidth: 1400,
+        imageHeight: 1211,
+        fit: "detail",
+      },
+      {
+        id: "tricity-metro-check",
+        kicker: "Tricity Metro",
+        headline: "Is there a start date?",
+        summary:
+          "The parliamentary replies give no construction date. Check current travel times when comparing homes.",
+        image: "/images/tricity-metro-planning-illustration.webp",
+        imageAlt: "Illustration of a model metro train on a planner’s desk",
+        imageWidth: 941,
+        imageHeight: 1672,
+      },
+    ],
+  },
   {
     slug: "zirakpur-pr7-kharar-sector-115-guide",
     articleSlug: "zirakpur-pr7-kharar-sector-115-flat-rates-collector-rate-buyers-guide",

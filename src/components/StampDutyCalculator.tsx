@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { contact } from "@/data/site";
+import Link from "next/link";
+import { contact } from "@/data/contact";
 import { calculateSaleFees, registrySources, REGISTRATION_FEE_CAP } from "@/data/propertyRegistry";
 
 const modes = [
@@ -311,7 +312,15 @@ export function StampDutyCalculator() {
             <div className="mt-4 rounded-xl border border-white/15 bg-[#082728]/55 p-3.5 text-sm leading-6 text-white/85">
               <p className="font-semibold text-white">Property purchase TDS</p>
               {seller === "nonresident" ? (
-                <p>Ask a tax adviser to confirm the applicable withholding under Section 393(2) and the filing process for a non-resident seller.</p>
+                <p>
+                  Section 393(2) withholding applies on gross NRI sale consideration (use Form 141 Schedule E via PAN for eligible Individual/HUF buyers, or seller Form 128 lower TDS certificate).{" "}
+                  <Link
+                    href="/blog/nri-buying-selling-property-mohali-punjab-tds-form-128-poa-repatriation"
+                    className={resultLink}
+                  >
+                    Read the complete NRI TDS &amp; repatriation guide →
+                  </Link>
+                </p>
               ) : sale.residentTds > 0 ? (
                 <p><strong>{money(sale.residentTds)}</strong> estimated withholding on an eligible purchase. Report it under Section 393(1) using Form 141, Schedule B, for payments or credits from 1 April 2026.</p>
               ) : (

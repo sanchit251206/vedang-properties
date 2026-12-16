@@ -164,16 +164,16 @@ export default function ContactPage() {
                     <PhoneIcon />
                   </div>
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-[#b85f45]">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-clay">
                       Phone Call
                     </p>
                     <a
                       href={`tel:${contact.tel}`}
-                      className="mt-0.5 block text-lg font-semibold text-[#10383a] transition hover:text-[#b85f45]"
+                      className="mt-0.5 block text-lg font-semibold text-[#10383a] transition hover:text-clay"
                     >
                       {contact.phoneDisplay}
                     </a>
-                    <p className="text-xs text-slate-500">
+                    <p className="text-xs text-slate-600">
                       {contact.officeHoursDisplay}
                     </p>
                   </div>
@@ -195,7 +195,7 @@ export default function ContactPage() {
                     >
                       Chat on WhatsApp
                     </a>
-                    <p className="text-xs text-slate-500">
+                    <p className="text-xs text-slate-600">
                       Instant response & property brochures
                     </p>
                   </div>
@@ -206,7 +206,7 @@ export default function ContactPage() {
                     <MapPinIcon />
                   </div>
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-slate-600">
                       Office Address
                     </p>
                     <p className="mt-0.5 font-semibold text-[#10383a]">
@@ -258,7 +258,7 @@ export default function ContactPage() {
       <section className="bg-white py-16 md:py-20 border-t border-slate-200">
         <div className="mx-auto max-w-4xl px-5 md:px-8">
           <div className="text-center">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#b85f45]">
+            <p className="text-xs font-semibold uppercase tracking-wider text-clay">
               Common Questions
             </p>
             <h2 className="mt-2 text-3xl font-semibold text-[#10383a]">

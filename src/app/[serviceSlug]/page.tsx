@@ -184,7 +184,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
       <section className="bg-white py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl items-start gap-10 px-5 md:px-8 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
               Practical service guide
             </p>
             <h2 className="mt-3 max-w-3xl text-3xl font-semibold md:text-4xl">
@@ -230,7 +230,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
 
       <section className="bg-[#f7f3e8] py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
-          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
             Detailed guidance
           </p>
           <h2 className="mt-3 max-w-3xl text-3xl font-semibold md:text-4xl">
@@ -270,7 +270,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
         <section className="border-t border-slate-200 bg-white py-14 md:py-16">
           <div className="mx-auto max-w-7xl px-5 md:px-8">
             <div className="max-w-3xl">
-              <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+              <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
                 {service.comparisonTable.eyebrow}
               </p>
               <h2 className="mt-3 text-3xl font-semibold md:text-4xl">
@@ -308,7 +308,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
               </table>
             </div>
             {service.comparisonTable.note ? (
-              <p className="mt-3 text-xs leading-5 text-slate-500">
+              <p className="mt-3 text-xs leading-5 text-slate-600">
                 {service.comparisonTable.note}
               </p>
             ) : null}
@@ -319,7 +319,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
       <section className="bg-white py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 md:px-8 lg:grid-cols-[1fr_0.85fr]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
               Before the next step
             </p>
             <h2 className="mt-3 text-3xl font-semibold md:text-4xl">
@@ -358,7 +358,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
 
       <section className="bg-[#eef3ed] py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
-          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
             Continue exploring
           </p>
           <h2 className="mt-3 text-3xl font-semibold md:text-4xl">
@@ -400,7 +400,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
       <section className="py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 md:px-8 lg:grid-cols-[1fr_0.85fr]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
               Frequently asked questions
             </p>
             <h2 className="mt-3 text-3xl font-semibold md:text-4xl">

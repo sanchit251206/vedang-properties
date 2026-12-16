@@ -3,16 +3,13 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { contact } from "@/data/site";
-import { absoluteUrl } from "@/data/seo";
+import { absoluteUrl, policyMetadata } from "@/data/seo";
 
-export const metadata: Metadata = {
-  title: "Terms of Service & Website Usage",
-  description:
-    "Terms of Service and Website Usage Policy for Vedang Properties, Mohali covering advisory scope, third-party portal links, and SAS Nagar jurisdiction.",
-  alternates: {
-    canonical: "/terms",
-  },
-};
+export const metadata: Metadata = policyMetadata(
+  "/terms",
+  "Terms of Service & Website Usage",
+  "Terms of Service and Website Usage Policy for Vedang Properties, Mohali covering advisory scope, third-party portal links, and SAS Nagar jurisdiction.",
+);
 
 export default function TermsPage() {
   const pageUrl = absoluteUrl("/terms");
@@ -93,14 +90,14 @@ export default function TermsPage() {
                 (&quot;Terms&quot;) along with our{" "}
                 <Link
                   href="/privacy-policy"
-                  className="text-[#10383a] font-semibold underline hover:text-[#b85f45]"
+                  className="text-[#10383a] font-semibold underline hover:text-clay"
                 >
                   Privacy Policy
                 </Link>{" "}
                 and{" "}
                 <Link
                   href="/disclaimer"
-                  className="text-[#10383a] font-semibold underline hover:text-[#b85f45]"
+                  className="text-[#10383a] font-semibold underline hover:text-clay"
                 >
                   Disclaimer
                 </Link>
@@ -168,7 +165,7 @@ export default function TermsPage() {
                     href="https://rera.punjab.gov.in"
                     target="_blank"
                     rel="noreferrer"
-                    className="text-[#10383a] underline hover:text-[#b85f45]"
+                    className="text-[#10383a] underline hover:text-clay"
                   >
                     rera.punjab.gov.in
                   </a>
@@ -177,7 +174,7 @@ export default function TermsPage() {
                     href="https://gmada.gov.in"
                     target="_blank"
                     rel="noreferrer"
-                    className="text-[#10383a] underline hover:text-[#b85f45]"
+                    className="text-[#10383a] underline hover:text-clay"
                   >
                     gmada.gov.in
                   </a>
@@ -291,7 +288,7 @@ export default function TermsPage() {
                   <strong>Phone / WhatsApp:</strong>{" "}
                   <a
                     href={`tel:${contact.tel}`}
-                    className="text-[#10383a] underline hover:text-[#b85f45]"
+                    className="text-[#10383a] underline hover:text-clay"
                   >
                     {contact.phoneDisplay}
                   </a>

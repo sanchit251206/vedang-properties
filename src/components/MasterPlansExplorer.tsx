@@ -99,7 +99,7 @@ export function MasterPlansExplorer({ plans }: MasterPlansExplorerProps) {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search sector, Eco City, IT City, 2254/17..."
-              className="h-11 w-full rounded-md border border-slate-300 bg-[#faf8f2] pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-500 focus:border-[#10383a] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#10383a]/15"
+              className="h-11 w-full rounded-md border border-slate-300 bg-[#faf8f2] pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-600 focus:border-[#10383a] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#10383a]/15"
             />
             <SearchIcon />
           </div>
@@ -150,7 +150,7 @@ export function MasterPlansExplorer({ plans }: MasterPlansExplorerProps) {
                 <button
                   type="button"
                   onClick={() => setLightboxPlan(plan)}
-                  aria-label={`Inspect preview of ${plan.shortTitle}`}
+                  aria-label={`Quick Preview of ${plan.shortTitle}`}
                   className="absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-md border border-slate-300 bg-white/95 px-2.5 py-1 text-xs font-semibold text-[#10383a] shadow-sm transition hover:border-[#d6a74e] hover:bg-[#10383a] hover:text-white"
                 >
                   <ZoomIcon />
@@ -159,9 +159,9 @@ export function MasterPlansExplorer({ plans }: MasterPlansExplorerProps) {
               </div>
 
               <div className="flex flex-1 flex-col p-5">
-                <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#b85f45]">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-wider text-clay">
                   <span>{plan.drawingNo}</span>
-                  <span className="text-slate-500">{plan.approvedDate}</span>
+                  <span className="text-slate-600">{plan.approvedDate}</span>
                 </div>
 
                 <h2 className="mt-2 text-lg font-bold leading-snug text-[#10383a]">

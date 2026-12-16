@@ -140,6 +140,18 @@ export default function BlogPage() {
               Punjab Real Estate Laws (PAPRA / RERA) →
             </Link>
             <Link
+              href="/blog/mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              Dec 2026 Infra, Expressway &amp; SIA →
+            </Link>
+            <Link
+              href="/blog/nri-buying-selling-property-mohali-punjab-tds-form-128-poa-repatriation"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              NRI Property Guide (FEMA &amp; TDS) →
+            </Link>
+            <Link
               href="/web-stories"
               className="inline-flex h-10 items-center gap-2 rounded-md border border-white/25 bg-white/10 px-4 text-xs font-bold uppercase tracking-wider text-white transition hover:border-[#d6a74e] hover:bg-[#d6a74e] hover:text-[#102f33]"
             >
@@ -173,7 +185,7 @@ export default function BlogPage() {
                   />
                 </div>
                 <div className="p-5">
-                  <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase text-[#b85f45]">
+                  <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase text-clay">
                     <span>{article.category}</span>
                     <span className="text-slate-300">/</span>
                     {published ? (
@@ -213,7 +225,7 @@ export default function BlogPage() {
           </div>
 
           <aside className="h-fit rounded-lg border border-black/10 bg-white p-5 shadow-sm">
-            <p className="text-sm font-semibold uppercase text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase text-clay">
               Official references
             </p>
             <h2 className="mt-2 text-2xl font-semibold text-[#10383a]">

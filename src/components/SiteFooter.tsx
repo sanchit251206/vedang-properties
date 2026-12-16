@@ -152,6 +152,14 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link
+                  href="/blog/nri-buying-selling-property-mohali-punjab-tds-form-128-poa-repatriation"
+                  className="transition hover:text-white"
+                >
+                  NRI Property Guide
+                </Link>
+              </li>
+              <li>
                 <Link href="/web-stories" className="transition hover:text-white">
                   Visual Web Stories
                 </Link>

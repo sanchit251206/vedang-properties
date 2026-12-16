@@ -75,6 +75,9 @@ export async function GET(
       const isLast = index === story.slides.length - 1;
       const slideImageUrl = assetUrl(slide.image);
       const headingTag = isCover ? "h1" : "h2";
+      const imageClass = slide.fit === "detail"
+        ? "map-detail"
+        : slide.fit === "contain" ? "map-image" : "photo";
 
       const outlinkHtml = isLast
         ? `
@@ -85,7 +88,7 @@ export async function GET(
 
       return `
     <amp-story-page id="slide-${escapeHtml(slide.id)}" class="${isLast ? "with-outlink" : "story-page"}">
-      <amp-story-grid-layer template="fill" class="${slide.fit === "contain" ? "map-image" : "photo"}">
+      <amp-story-grid-layer template="fill" class="${imageClass}">
         <amp-img
           src="${escapeHtml(slideImageUrl)}"
           width="${slide.imageWidth}"
@@ -127,12 +130,14 @@ export async function GET(
   <meta property="og:description" content="${escapeHtml(story.description)}">
   <meta property="og:url" content="${escapeHtml(storyUrl)}">
   <meta property="og:image" content="${escapeHtml(posterLandscapeUrl)}">
+  <meta property="og:image:alt" content="${escapeHtml(story.slides[0].imageAlt)}">
   <meta property="article:published_time" content="${publishedIso}">
   <meta property="article:modified_time" content="${modifiedIso}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(story.title)}">
   <meta name="twitter:description" content="${escapeHtml(story.description)}">
   <meta name="twitter:image" content="${escapeHtml(posterLandscapeUrl)}">
+  <meta name="twitter:image:alt" content="${escapeHtml(story.slides[0].imageAlt)}">
   <script type="application/ld+json">${jsonLd}</script>
   <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
   <style amp-custom>
@@ -149,6 +154,13 @@ export async function GET(
     .map-image amp-img img {
       object-fit: contain;
       object-position: center 24%;
+    }
+    .map-detail amp-img {
+      overflow: hidden;
+    }
+    .map-detail amp-img img {
+      object-position: 82% center;
+      transform: scale(1.75);
     }
     .scrim {
       width: 100%;
@@ -201,11 +213,22 @@ export async function GET(
       line-height: 1.48;
       color: rgba(255, 255, 255, 0.92);
     }
+    .large-text .scrim {
+      background: linear-gradient(180deg, rgba(8,28,30,.08) 32%, rgba(8,28,30,.86) 65%, #081c1e);
+    }
+    .large-text .kicker { font-size: 14px; }
+    .large-text .cover-title { font-size: clamp(30px, 5vh, 38px); }
+    .large-text .slide-title { font-size: clamp(24px, 4vh, 32px); }
+    .large-text .slide-summary {
+      font-size: clamp(17px, 2.6vh, 21px);
+      line-height: 1.4;
+    }
   </style>
 </head>
 <body>
   <amp-story
     standalone
+    class="${story.largeText ? "large-text" : ""}"
     title="${escapeHtml(story.title)}"
     publisher="Vedang Properties"
     publisher-logo-src="${escapeHtml(publisherLogoUrl)}"

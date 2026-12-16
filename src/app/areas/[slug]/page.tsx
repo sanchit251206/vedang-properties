@@ -200,7 +200,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
       <section className="border-y border-slate-200 bg-[#eef3ed] py-10 md:py-12">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
               Official references
             </p>
             <h2 className="mt-3 text-2xl font-semibold md:text-3xl">
@@ -229,7 +229,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
       <section className="py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 md:px-8 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
               Compare the location properly
             </p>
             <h2 className="mt-3 text-3xl font-semibold md:text-4xl">
@@ -255,7 +255,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
           </div>
 
           <aside className="h-fit rounded-lg border border-slate-200 bg-white p-6 shadow-sm lg:sticky lg:top-6">
-            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
               Buyer checklist
             </p>
             <h2 className="mt-3 text-2xl font-semibold text-[#10383a]">
@@ -283,7 +283,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
 
       <section className="bg-[#f7f3e8] py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
-          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
             Detailed area notes
           </p>
           <h2 className="mt-3 max-w-3xl text-3xl font-semibold md:text-4xl">
@@ -323,7 +323,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
         <section className="border-t border-slate-200 bg-white py-14 md:py-16">
           <div className="mx-auto max-w-7xl px-5 md:px-8">
             <div className="max-w-3xl">
-              <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+              <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
                 Connectivity, Education &amp; Healthcare
               </p>
               <h2 className="mt-3 text-3xl font-semibold md:text-4xl">
@@ -343,7 +343,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
                   key={`${item.category}-${item.title}`}
                   className="rounded-xl border border-slate-200 bg-[#faf8f2] p-5 shadow-xs"
                 >
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#b85f45]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-clay">
                     {item.category}
                   </p>
                   <h3 className="mt-1.5 text-lg font-bold text-[#10383a]">
@@ -375,7 +375,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+              <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
                 Location map
               </p>
               <h2 className="mt-3 text-3xl font-semibold md:text-4xl">
@@ -420,7 +420,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
       <section className="py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 md:px-8 lg:grid-cols-[1fr_0.85fr]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
               Frequently asked questions
             </p>
             <h2 className="mt-3 text-3xl font-semibold md:text-4xl">

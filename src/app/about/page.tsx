@@ -148,7 +148,7 @@ export default function AboutPage() {
       <section className="relative overflow-hidden bg-[#10383a] py-16 text-white md:py-24">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="max-w-3xl">
-            <p className="inline-flex rounded-md bg-white/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#d6a74e] ring-1 ring-white/15">
+            <p className="inline-flex rounded-md bg-white/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#f2d68c] ring-1 ring-white/15">
               About Vedang Properties
             </p>
             <h1 className="mt-4 text-4xl font-semibold leading-tight md:text-6xl">
@@ -200,7 +200,7 @@ export default function AboutPage() {
       <section className="py-16 md:py-24">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2 lg:items-center md:px-8">
           <div>
-            <p className="text-sm font-semibold uppercase text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase text-clay">
               Who We Are
             </p>
             <h2 className="mt-3 text-3xl font-semibold leading-tight text-[#10383a] md:text-4xl">
@@ -257,7 +257,7 @@ export default function AboutPage() {
       <section className="bg-white py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase text-clay">
               Our Core Principles
             </p>
             <h2 className="mt-3 text-3xl font-semibold text-[#10383a] md:text-4xl">

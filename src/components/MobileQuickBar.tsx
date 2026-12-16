@@ -1,7 +1,5 @@
-"use client";
-
 import Link from "next/link";
-import { contact } from "@/data/site";
+import { contact } from "@/data/contact";
 
 export function MobileQuickBar() {
   const whatsappHref = `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(
@@ -9,7 +7,7 @@ export function MobileQuickBar() {
   )}`;
 
   return (
-    <div
+    <nav
       aria-label="Mobile quick actions"
       data-analytics-placement="mobile_quick_bar"
       className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 px-3 py-2 shadow-[0_-4px_16px_rgba(0,0,0,0.08)] backdrop-blur-md lg:hidden"
@@ -28,8 +26,8 @@ export function MobileQuickBar() {
           href={whatsappHref}
           target="_blank"
           rel="noreferrer"
-          className="flex h-11 flex-1 items-center justify-center gap-1.5 rounded-lg bg-[#25D366] px-2 text-xs font-semibold text-white shadow-sm transition active:bg-[#20bd5a]"
-          aria-label="Chat on WhatsApp with Vedang Properties"
+          className="flex h-11 flex-1 items-center justify-center gap-1.5 rounded-lg bg-[#25D366] px-2 text-xs font-semibold text-[#102f33] shadow-sm transition active:bg-[#20bd5a]"
+          aria-label="WhatsApp Vedang Properties"
         >
           <WhatsAppIcon />
           <span>WhatsApp</span>
@@ -38,13 +36,13 @@ export function MobileQuickBar() {
         <Link
           href="/#contact"
           className="flex h-11 flex-1 items-center justify-center gap-1.5 rounded-lg bg-[#10383a] px-2 text-xs font-semibold text-white shadow-sm transition active:bg-[#0c2b2d]"
-          aria-label="Book a property consultation or shortlist"
+          aria-label="Enquire about a property consultation or shortlist"
         >
           <EnquireIcon />
           <span>Enquire</span>
         </Link>
       </div>
-    </div>
+    </nav>
   );
 }
 

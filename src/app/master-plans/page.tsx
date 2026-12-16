@@ -218,7 +218,7 @@ export default function MasterPlansPage() {
       <section className="border-t border-black/10 bg-white py-14">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 lg:grid-cols-[1.2fr_0.8fr] md:px-8">
           <div>
-            <p className="text-xs font-bold uppercase tracking-wider text-[#b85f45]">
+            <p className="text-xs font-bold uppercase tracking-wider text-clay">
               Before You Pay Bayana (Token Money)
             </p>
             <h2 className="mt-2 text-2xl font-bold text-[#10383a] md:text-3xl">

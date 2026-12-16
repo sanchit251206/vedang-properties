@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { contact } from "@/data/site";
+import { contact } from "@/data/contact";
 import type { PropertyListing } from "@/data/listings";
 
 export function ListingCard({ listing }: { listing: PropertyListing }) {
@@ -17,7 +17,6 @@ export function ListingCard({ listing }: { listing: PropertyListing }) {
       <Link
         href={`/listings/${listing.slug}`}
         className="relative block aspect-[4/3] overflow-hidden bg-[#ece7da]"
-        aria-label={`View ${listing.title}`}
       >
         <Image
           src={listing.image}
@@ -37,11 +36,11 @@ export function ListingCard({ listing }: { listing: PropertyListing }) {
       </Link>
 
       <div className="flex flex-1 flex-col p-5">
-        <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#b85f45]">
+        <p className="text-xs font-semibold uppercase tracking-[0.08em] text-clay">
           {listing.transaction}
         </p>
         <h3 className="mt-2 text-xl font-semibold leading-7 text-[#10383a]">
-          <Link href={`/listings/${listing.slug}`} className="hover:text-[#b85f45]">
+          <Link href={`/listings/${listing.slug}`} className="hover:text-clay">
             {listing.title}
           </Link>
         </h3>
@@ -53,7 +52,7 @@ export function ListingCard({ listing }: { listing: PropertyListing }) {
         <div className="mt-5 grid grid-cols-2 gap-2 rounded-lg bg-[#f7f3e8] p-3 sm:grid-cols-3">
           {cardFacts.map((fact) => (
             <div key={fact.label} className="min-w-0">
-              <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
+              <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-600">
                 {fact.label}
               </p>
               <p className="mt-1 break-words text-sm font-semibold text-[#10383a]">
@@ -75,14 +74,14 @@ export function ListingCard({ listing }: { listing: PropertyListing }) {
         <div className="mt-auto pt-5">
           <div className="flex items-end justify-between gap-3 border-t border-slate-200 pt-4">
             <div>
-              <p className="text-xs font-medium text-slate-500">
+              <p className="text-xs font-medium text-slate-600">
                 {listing.transaction.toLowerCase().includes("lease")
                   ? "Lease terms"
                   : "Asking price"}
               </p>
               <p className="mt-1 font-semibold text-[#10383a]">{listing.price}</p>
             </div>
-            <p className="text-right text-xs font-medium text-[#4f7f66]">
+            <p className="text-right text-xs font-medium text-pine">
               Details verified on enquiry
             </p>
           </div>
@@ -98,7 +97,7 @@ export function ListingCard({ listing }: { listing: PropertyListing }) {
               href={whatsappHref}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex min-h-11 items-center justify-center rounded-md bg-[#b85f45] px-3 text-sm font-semibold text-white transition hover:bg-[#984a35]"
+              className="inline-flex min-h-11 items-center justify-center rounded-md bg-clay px-3 text-sm font-semibold text-white transition hover:bg-[#803823]"
             >
               WhatsApp
             </a>
@@ -114,7 +113,7 @@ function LocationIcon() {
     <svg
       aria-hidden="true"
       viewBox="0 0 24 24"
-      className="mt-0.5 h-5 w-5 shrink-0 text-[#b85f45]"
+      className="mt-0.5 h-5 w-5 shrink-0 text-clay"
       fill="none"
       stroke="currentColor"
       strokeWidth="2"

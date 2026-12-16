@@ -259,7 +259,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
                   <p className="mt-1 text-2xl font-semibold text-[#d6a74e]">
                     {listing.price}
                   </p>
-                  <p className="mt-2 max-w-xl text-xs leading-5 text-white/55">
+                  <p className="mt-2 max-w-xl text-xs leading-5 text-white/75">
                     {listing.priceNote}
                   </p>
                 </div>
@@ -299,7 +299,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
       <section className="py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 md:px-8 lg:grid-cols-[1fr_360px]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.1em] text-clay">
               Property at a glance
             </p>
             <h2 className="mt-3 text-3xl font-semibold text-[#10383a] md:text-4xl">
@@ -311,7 +311,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
                   key={fact.label}
                   className="border-b border-slate-200 p-5 last:border-b-0 sm:border-r sm:last:border-r-0"
                 >
-                  <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+                  <dt className="text-xs font-semibold uppercase tracking-wide text-slate-600">
                     {fact.label}
                   </dt>
                   <dd className="mt-2 font-semibold text-[#10383a]">
@@ -362,7 +362,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
             </div>
 
             <div className="mt-12">
-              <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[#b85f45]">
+              <p className="text-sm font-semibold uppercase tracking-[0.1em] text-clay">
                 About this listing
               </p>
               <h2 className="mt-3 text-3xl font-semibold text-[#10383a]">
@@ -379,7 +379,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
           </div>
 
           <aside className="h-fit rounded-xl bg-white p-6 shadow-sm ring-1 ring-slate-200 lg:sticky lg:top-6">
-            <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.1em] text-clay">
               Arrange an enquiry
             </p>
             <h2 className="mt-3 text-2xl font-semibold text-[#10383a]">
@@ -394,7 +394,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
                 href={whatsappHref}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex min-h-12 items-center justify-center rounded-md bg-[#b85f45] px-4 font-semibold text-white transition hover:bg-[#984a35]"
+                className="inline-flex min-h-12 items-center justify-center rounded-md bg-clay px-4 font-semibold text-white transition hover:bg-[#803823]"
               >
                 Ask on WhatsApp
               </a>
@@ -405,7 +405,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
                 {contact.phoneDisplay}
               </a>
             </div>
-            <p className="mt-5 border-t border-slate-200 pt-5 text-xs leading-5 text-slate-500">
+            <p className="mt-5 border-t border-slate-200 pt-5 text-xs leading-5 text-slate-600">
               Do not send a token or advance solely on the basis of this page.
               Verify the property and transaction documents first.
             </p>
@@ -416,7 +416,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
                 href={contact.googleProfileUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-2 inline-block font-semibold text-[#b85f45] underline underline-offset-4 hover:text-[#10383a]"
+                className="mt-2 inline-block font-semibold text-clay underline underline-offset-4 hover:text-[#10383a]"
               >
                 Verify office &amp; Google reviews ↗
               </a>
@@ -428,7 +428,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
       <section className="bg-white py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 md:px-8 lg:grid-cols-2">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.1em] text-clay">
               Nearby area context
             </p>
             <h2 className="mt-3 text-3xl font-semibold text-[#10383a]">
@@ -445,14 +445,14 @@ export default async function ListingPage({ params }: ListingPageProps) {
                 </li>
               ))}
             </ul>
-            <p className="mt-4 text-xs leading-5 text-slate-500">
+            <p className="mt-4 text-xs leading-5 text-slate-600">
               These are general locality references, not guaranteed travel
               distances from the exact property.
             </p>
           </div>
 
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase tracking-[0.1em] text-clay">
               {listing.transaction.toLowerCase().includes("lease")
                 ? "Tenant verification"
                 : "Buyer verification"}
@@ -483,7 +483,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[#b85f45]">
+              <p className="text-sm font-semibold uppercase tracking-[0.1em] text-clay">
                 Approximate map context
               </p>
               <h2 className="mt-3 text-3xl font-semibold text-[#10383a] md:text-4xl">
@@ -520,7 +520,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="flex items-end justify-between gap-4">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[#b85f45]">
+              <p className="text-sm font-semibold uppercase tracking-[0.1em] text-clay">
                 More options
               </p>
               <h2 className="mt-3 text-3xl font-semibold text-[#10383a]">

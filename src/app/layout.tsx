@@ -15,7 +15,8 @@ import {
 import "./globals.css";
 
 const inter = localFont({
-  src: "./fonts/InterVariable.woff2",
+  // Latin subset of the bundled Inter font, including ₹ and the guide symbols.
+  src: "./fonts/InterVariable-latin.woff2",
   weight: "100 900",
   display: "swap",
   variable: "--font-inter",

@@ -107,7 +107,7 @@ export default function Home() {
       <section className="reveal bg-white py-16 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 md:grid-cols-[0.95fr_1.05fr] md:px-8">
           <div>
-            <p className="text-sm font-semibold uppercase text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase text-clay">
               Vedang Properties, Mohali
             </p>
             <h2 className="mt-3 text-3xl font-semibold leading-tight text-[#10383a] md:text-5xl">
@@ -132,7 +132,7 @@ export default function Home() {
             </p>
             <div className="grid gap-3 sm:grid-cols-2">
               <div className="rounded-lg bg-[#f7f3e8] p-4">
-                <p className="text-sm font-semibold uppercase text-[#b85f45]">
+                <p className="text-sm font-semibold uppercase text-clay">
                   Office
                 </p>
                 <p className="mt-2 font-semibold text-[#10383a]">
@@ -140,7 +140,7 @@ export default function Home() {
                 </p>
               </div>
               <div className="rounded-lg bg-[#e8f0ea] p-4">
-                <p className="text-sm font-semibold uppercase text-[#4f7f66]">
+                <p className="text-sm font-semibold uppercase text-pine">
                   Call
                 </p>
                 <a
@@ -158,7 +158,7 @@ export default function Home() {
       <section id="google-profile" className="reveal bg-[#f7f3e8] py-16 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 md:grid-cols-[0.9fr_1.1fr] md:px-8">
           <div>
-            <p className="text-sm font-semibold uppercase text-[#b85f45]">
+            <p className="text-sm font-semibold uppercase text-clay">
               Google Business Profile
             </p>
             <h2 className="mt-3 text-3xl font-semibold leading-tight text-[#10383a] md:text-4xl">
@@ -208,7 +208,7 @@ export default function Home() {
             />
             <div className="grid gap-4 p-5 md:grid-cols-[1fr_auto] md:items-center">
               <div>
-                <p className="text-sm font-semibold uppercase text-[#b85f45]">
+                <p className="text-sm font-semibold uppercase text-clay">
                   Office address
                 </p>
                 <p className="mt-1 font-semibold leading-7 text-[#10383a]">
@@ -327,7 +327,7 @@ export default function Home() {
                 href={whatsappHref}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-[#b85f45] px-5 text-base font-semibold text-white transition hover:bg-[#984a35] focus:outline-none focus:ring-4 focus:ring-[#b85f45]/25"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-clay px-5 text-base font-semibold text-white transition hover:bg-[#803823] focus:outline-none focus:ring-4 focus:ring-[#b85f45]/25"
               >
                 <MessageIcon />
                 Discuss an area
@@ -350,7 +350,7 @@ export default function Home() {
                   aspectRatio="aspect-[16/10]"
                 />
                 <div className="p-5">
-                  <p className="text-sm font-semibold text-[#b85f45]">
+                  <p className="text-sm font-semibold text-clay">
                     Area guide
                   </p>
                   <h3 className="mt-1 text-xl font-semibold text-[#10383a]">
@@ -423,7 +423,7 @@ export default function Home() {
 
           <div className="grid gap-4">
             <div className="reveal rounded-lg bg-white p-6 text-slate-950">
-              <p className="text-sm font-semibold uppercase text-[#b85f45]">
+              <p className="text-sm font-semibold uppercase text-clay">
                 Buyer support
               </p>
               <h3 className="mt-2 text-2xl font-semibold text-[#10383a]">
@@ -435,7 +435,7 @@ export default function Home() {
               </p>
             </div>
             <div className="reveal rounded-lg bg-[#e8f0ea] p-6 text-slate-950">
-              <p className="text-sm font-semibold uppercase text-[#4f7f66]">
+              <p className="text-sm font-semibold uppercase text-pine">
                 Owner leads
               </p>
               <h3 className="mt-2 text-2xl font-semibold text-[#10383a]">
@@ -491,7 +491,7 @@ export default function Home() {
                   />
                 </div>
                 <div className="p-5">
-                  <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase text-[#b85f45]">
+                  <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase text-clay">
                     <span>{article.category}</span>
                     <span className="text-slate-300">/</span>
                     <span>{article.readTime}</span>
@@ -665,7 +665,7 @@ function SectionHeading({
 }) {
   return (
     <div className="max-w-3xl">
-      <p className="text-sm font-semibold uppercase text-[#b85f45]">
+      <p className="text-sm font-semibold uppercase text-clay">
         {kicker}
       </p>
       <h2 className="mt-3 text-3xl font-semibold text-[#10383a] md:text-4xl">

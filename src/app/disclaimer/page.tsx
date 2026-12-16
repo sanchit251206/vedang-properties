@@ -3,16 +3,13 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { contact } from "@/data/site";
-import { absoluteUrl } from "@/data/seo";
+import { absoluteUrl, policyMetadata } from "@/data/seo";
 
-export const metadata: Metadata = {
-  title: "Disclaimer & Punjab RERA Compliance Policy",
-  description:
-    "Real Estate Disclaimer and Punjab RERA Compliance Policy for Vedang Properties, Mohali covering indicative rates, independent checks & statutory rules.",
-  alternates: {
-    canonical: "/disclaimer",
-  },
-};
+export const metadata: Metadata = policyMetadata(
+  "/disclaimer",
+  "Disclaimer & Punjab RERA Compliance Policy",
+  "Real Estate Disclaimer and Punjab RERA Compliance Policy for Vedang Properties, Mohali covering indicative rates, independent checks & statutory rules.",
+);
 
 export default function DisclaimerPage() {
   const pageUrl = absoluteUrl("/disclaimer");
@@ -126,7 +123,7 @@ export default function DisclaimerPage() {
                     href="https://rera.punjab.gov.in"
                     target="_blank"
                     rel="noreferrer"
-                    className="font-semibold text-[#10383a] underline hover:text-[#b85f45]"
+                    className="font-semibold text-[#10383a] underline hover:text-clay"
                   >
                     https://rera.punjab.gov.in
                   </a>
@@ -159,7 +156,7 @@ export default function DisclaimerPage() {
                     href="https://gmada.gov.in"
                     target="_blank"
                     rel="noreferrer"
-                    className="font-semibold text-[#10383a] underline hover:text-[#b85f45]"
+                    className="font-semibold text-[#10383a] underline hover:text-clay"
                   >
                     gmada.gov.in
                   </a>
@@ -168,7 +165,7 @@ export default function DisclaimerPage() {
                     href="https://puda.gov.in"
                     target="_blank"
                     rel="noreferrer"
-                    className="font-semibold text-[#10383a] underline hover:text-[#b85f45]"
+                    className="font-semibold text-[#10383a] underline hover:text-clay"
                   >
                     puda.gov.in
                   </a>

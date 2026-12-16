@@ -244,6 +244,10 @@ export const areaGuides: AreaGuide[] = [
     ],
     quickLinks: [
       {
+        label: "Dec 2026 Infra Update: NH-205A Expressway & Airport Link",
+        href: "/blog/mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide",
+      },
+      {
         label: "15,000 sq ft Commercial Lease in Sector 83 (Listing)",
         href: "/listings/it-city-sector-83-15000-sqft-commercial-lease",
       },
@@ -929,6 +933,10 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     quickLinks: [
+      {
+        label: "Dec 2026 Pocket-A 62A SIA & Dharamgarh Hearings Update",
+        href: "/blog/mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide",
+      },
       {
         label: "Open Aerotropolis Master Plan Map (PDF)",
         href: "/master-plans",

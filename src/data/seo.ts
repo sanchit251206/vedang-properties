@@ -14,6 +14,27 @@ export const siteUrl =
 
 export const absoluteUrl = (path: string) => new URL(path, siteUrl).toString();
 
+export function policyMetadata(path: string, title: string, description: string) {
+  const social = {
+    title: `${title} | Vedang Properties`,
+    description,
+    images: [{ url: absoluteUrl("/images/vedang-logo-card.png"), alt: "Vedang Properties Mohali" }],
+  };
+  return {
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      ...social,
+      url: absoluteUrl(path),
+      siteName: "Vedang Properties",
+      locale: "en_IN",
+      type: "website" as const,
+    },
+    twitter: { ...social, card: "summary_large_image" as const },
+  };
+}
+
 export function articleDateTime(value?: string) {
   if (!value) return undefined;
 
@@ -64,6 +85,9 @@ export const coreSeoKeywords = [
   "Aerotropolis Mohali plots",
   "commercial plots for sale in Mohali",
   "registry fee in punjab 2026",
+  "NRI property Mohali Punjab",
+  "NRI selling property TDS Form 128 Form 141",
+  "NRI Power of Attorney Mohali",
   "residential property consultant Mohali",
   "commercial property consultant Mohali",
   "plot dealer in Mohali",
@@ -76,6 +100,11 @@ export const coreSeoKeywords = [
   "plots in Kharar Sunny Enclave",
   "GMADA plot transfer fee NDC",
   "Mohali Collector Rate 2026",
+  "Ambala Mohali greenfield expressway NH-205A",
+  "GMADA Aerotropolis SIA 62 acres",
+  "Dharamgarh Expo City Mohali",
+  "PR-9 Mohali Banur Tepla",
+  "Chandigarh Tricity metro DPR status",
   "Punjab RERA project check",
   "Jamabandi Punjab Fard check",
   "MC Zirakpur property tax",

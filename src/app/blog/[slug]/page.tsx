@@ -164,7 +164,7 @@ export default async function BlogArticlePage({
         isPartOf: { "@id": `${absoluteUrl("/blog")}#blog` },
         headline: article.title,
         description: article.metaDescription || article.excerpt,
-        image: [absoluteUrl(article.image)],
+        image: [article.image, ...(article.imageVariants ?? [])].map(absoluteUrl),
         datePublished: isoDate,
         dateModified: modifiedIsoDate,
         wordCount,
@@ -288,9 +288,11 @@ export default async function BlogArticlePage({
                 src={article.image}
                 alt={article.imageAlt}
                 fill
-                priority
+                quality={article.heroQuality}
+                preload
+                fetchPriority="high"
                 className="object-cover"
-                sizes="(min-width: 1024px) 420px, 100vw"
+                sizes="(min-width: 1024px) 420px, (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)"
               />
             </div>
           </div>
@@ -366,7 +368,7 @@ export default async function BlogArticlePage({
                           </table>
                         </div>
                         {section.table.note ? (
-                          <p className="mt-2 text-xs leading-5 text-slate-500">
+                          <p className="mt-2 text-xs leading-5 text-slate-600">
                             {section.table.note}
                           </p>
                         ) : null}
@@ -403,6 +405,48 @@ export default async function BlogArticlePage({
                       </ul>
                     ) : null}
 
+                    {section.masterPlan ? (
+                      <figure id="master-plan" className="mt-6 overflow-hidden rounded-lg border border-[#d6a74e]/60">
+                        <div className="grid gap-4 border-b border-[#d6a74e]/60 bg-[#faf6eb] p-4 text-[#10383a] sm:grid-cols-[1fr_auto] sm:items-center sm:p-5">
+                          <div>
+                            <h3 className="text-xl font-bold leading-tight sm:text-2xl">
+                              {section.masterPlan.title}
+                            </h3>
+                            <p className="mt-2 text-base leading-6">
+                              {section.masterPlan.description}
+                            </p>
+                          </div>
+                          <div className="flex items-center gap-3 border-t border-[#d6a74e]/50 pt-3 sm:border-t-0 sm:border-l sm:pt-0 sm:pl-4">
+                            <Image src="/images/vedang-logo-mark.png" width={48} height={47} alt="" />
+                            <div className="text-base leading-6">
+                              <p className="font-bold">Vedang Properties</p>
+                              <a href={`tel:${contact.tel}`} className="font-semibold text-[#91421d] underline underline-offset-4">
+                                {contact.phoneDisplay}
+                              </a>
+                              <p className="mt-1 text-sm">{contact.addressShort}</p>
+                            </div>
+                          </div>
+                        </div>
+                        <a href={section.masterPlan.pdf} className="block overflow-hidden text-center focus-visible:outline-offset-[-3px]">
+                          {/* Hide the 161px printed header on the 1400px-wide map. */}
+                          <Image
+                            src={section.masterPlan.preview}
+                            alt={section.masterPlan.alt}
+                            width={1400}
+                            height={1211}
+                            sizes="(min-width: 800px) 700px, 100vw"
+                            className="-mt-[11.5%] h-auto w-full"
+                          />
+                          <span className="block bg-[#10383a] px-4 py-3 text-base font-semibold text-white underline underline-offset-4">
+                            Open full-size master plan (PDF)
+                          </span>
+                        </a>
+                        <figcaption className="bg-[#faf6eb] p-4 text-base leading-6 text-slate-700">
+                          {section.masterPlan.caption}
+                        </figcaption>
+                      </figure>
+                    ) : null}
+
                     {section.image ? (
                       <div className="mt-6 overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
                         <div className="relative w-full overflow-hidden bg-slate-900/5">
@@ -436,7 +480,7 @@ export default async function BlogArticlePage({
                               ● Open All 7 Days
                             </span>
                           </div>
-                          <span className="text-xs font-semibold text-slate-500">
+                          <span className="text-xs font-semibold text-slate-600">
                             Google Business Profile
                           </span>
                         </div>
@@ -536,7 +580,7 @@ export default async function BlogArticlePage({
 
                     {section.links && section.links.length > 0 ? (
                       <div className="mt-6 rounded-lg border border-slate-200 bg-[#faf8f2] p-4">
-                        <p className="text-xs font-bold uppercase tracking-wider text-[#b85f45]">
+                        <p className="text-xs font-bold uppercase tracking-wider text-clay">
                           {section.googleProfileCard ||
                           section.links.some(
                             (l) =>
@@ -620,7 +664,7 @@ export default async function BlogArticlePage({
                       <span>Published by</span>
                       <Link
                         href="/about"
-                        className="font-bold text-[#10383a] underline decoration-[#d6a74e] underline-offset-4 hover:text-[#b85f45]"
+                        className="font-bold text-[#10383a] underline decoration-[#d6a74e] underline-offset-4 hover:text-clay"
                       >
                         {authorName}
                       </Link>
@@ -656,7 +700,7 @@ export default async function BlogArticlePage({
                     <span className="rounded bg-[#10383a] px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-[#d6a74e]">
                       Buyer FAQs
                     </span>
-                    <span className="text-xs font-semibold text-slate-500">
+                    <span className="text-xs font-semibold text-slate-600">
                       Frequently Asked Questions
                     </span>
                   </div>
@@ -693,7 +737,7 @@ export default async function BlogArticlePage({
                   />
                   <div className="flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:justify-between">
                     <div className="min-w-0 flex-1">
-                      <p className="text-xs font-bold uppercase tracking-wider text-[#b85f45]">
+                      <p className="text-xs font-bold uppercase tracking-wider text-clay">
                         Map context
                       </p>
                       <h2 className="mt-1 text-xl font-bold text-[#10383a] md:text-2xl">
@@ -715,7 +759,7 @@ export default async function BlogArticlePage({
             </div>
 
             <aside className="h-fit min-w-0 rounded-lg border border-black/10 bg-white p-5 shadow-sm">
-              <p className="text-sm font-semibold uppercase text-[#b85f45]">
+              <p className="text-sm font-semibold uppercase text-clay">
                 Careful guidance
               </p>
               <h2 className="mt-2 text-2xl font-semibold text-[#10383a]">
@@ -729,7 +773,7 @@ export default async function BlogArticlePage({
               {article.sources ? (
                 <div className="mt-5 min-w-0 border-t border-slate-200 pt-5">
                   <p className="text-sm font-semibold text-slate-900">
-                    Official references
+                    Sources and references
                   </p>
                   <div className="mt-3 grid grid-cols-1 gap-2">
                     {article.sources.map((source) => (

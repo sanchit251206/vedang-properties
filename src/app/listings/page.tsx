@@ -107,7 +107,7 @@ export default function ListingsPage() {
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="mb-9 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div className="max-w-3xl">
-              <p className="text-sm font-semibold uppercase text-[#b85f45]">
+              <p className="text-sm font-semibold uppercase text-clay">
                 Browse listings
               </p>
               <h2 className="mt-3 text-3xl font-semibold text-[#10383a] md:text-4xl">
@@ -154,7 +154,7 @@ export default function ListingsPage() {
         </div>
       </section>
 
-      <section className="bg-[#b85f45] py-12 text-white">
+      <section className="bg-clay py-12 text-white">
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-5 md:flex-row md:items-center md:justify-between md:px-8">
           <div>
             <h2 className="text-2xl font-semibold md:text-3xl">

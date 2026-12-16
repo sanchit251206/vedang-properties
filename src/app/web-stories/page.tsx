@@ -14,7 +14,7 @@ import {
 export const metadata: Metadata = {
   title: "Mohali & Tricity Real Estate Web Stories",
   description:
-    "Visual Web Stories covering Zirakpur PR-7 & Kharar Sector 115, New Chandigarh Eco City 1–4, Sectors 88–89 maps, IT City plots & SCO rental yields.",
+    "Visual Web Stories covering Dec 2026 Mohali expressway & Aerotropolis SIA updates, Zirakpur PR-7 & Kharar Sector 115, New Chandigarh Eco City 1–4, Sectors 88–89 maps, IT City plots & SCO rental yields.",
   alternates: {
     canonical: "/web-stories",
     types: rssFeedAlternateTypes,
@@ -23,16 +23,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mohali & Tricity Real Estate Web Stories | Vedang Properties",
     description:
-      "Visual Web Stories covering Zirakpur PR-7 & Kharar Sector 115, New Chandigarh Eco City 1–4, Sectors 88–89 maps, IT City plots & SCO rental yields.",
+      "Visual Web Stories covering Dec 2026 Mohali infrastructure & SIA updates, Zirakpur PR-7 & Kharar Sector 115, New Chandigarh Eco City 1–4, Sectors 88–89 maps, IT City plots & SCO rental yields.",
     url: "/web-stories",
-    images: [absoluteUrl("/images/web-story-zirakpur-kharar-landscape.jpg")],
+    images: [absoluteUrl(`${webStories[0].poster}-landscape.jpg`)],
   },
   twitter: {
     card: "summary_large_image",
     title: "Mohali & Tricity Real Estate Web Stories | Vedang Properties",
     description:
-      "Visual Web Stories covering Zirakpur PR-7, Kharar Sec 115, New Chandigarh, Sectors 88–89 & IT City Mohali.",
-    images: [absoluteUrl("/images/web-story-zirakpur-kharar-landscape.jpg")],
+      "Visual Web Stories covering Dec 2026 Mohali expressway & SIA updates, Zirakpur PR-7, Kharar Sec 115, New Chandigarh, Sectors 88–89 & IT City Mohali.",
+    images: [absoluteUrl(`${webStories[0].poster}-landscape.jpg`)],
   },
   keywords: [
     ...coreSeoKeywords,
@@ -120,7 +120,6 @@ export default function WebStoriesPage() {
             >
               <a
                 href={`/web-stories/${story.slug}`}
-                aria-label={`Open Web Story: ${story.title}`}
                 className="relative aspect-[3/4] overflow-hidden bg-[#10383a] focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-[#d6a74e]"
               >
                 <Image
@@ -153,7 +152,7 @@ export default function WebStoriesPage() {
                 <div className="mt-4 border-t border-slate-100 pt-3">
                   <Link
                     href={`/blog/${story.articleSlug}`}
-                    aria-label={`Read the full article about ${story.title}`}
+                    aria-label={`Full Article — ${story.title}`}
                     className="inline-flex min-h-11 items-center justify-center rounded-md border border-slate-300 px-3 text-sm font-semibold text-[#10383a] transition hover:border-[#d6a74e] hover:bg-[#f7f3e8]"
                   >
                     Full Article

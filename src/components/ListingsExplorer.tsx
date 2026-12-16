@@ -71,7 +71,7 @@ export function ListingsExplorer({ listings }: { listings: PropertyListing[] }) 
         })}
       </div>
 
-      <p className="mt-3 text-sm text-slate-500" aria-live="polite">
+      <p className="mt-3 text-sm text-slate-600" aria-live="polite">
         Showing {filteredListings.length} of {listings.length} listings
       </p>
 

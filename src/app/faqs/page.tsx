@@ -115,11 +115,32 @@ const faqCategories = [
     questions: [
       {
         q: "Can Non-Resident Indians (NRIs) buy residential and commercial property in Mohali?",
-        a: "Yes, under RBI and FEMA guidelines, NRIs and OCIs can freely purchase residential and commercial real estate in India. Funds must be routed through standard banking channels (NRE/NRO accounts). Agricultural land and farmhouses have separate regulatory restrictions.",
+        a: "Yes. Under RBI FEMA rules, NRIs and OCIs can freely purchase residential and commercial property across Mohali, Zirakpur, Kharar, and New Chandigarh using inward remittances or NRE/FCNR(B)/NRO balances. Agricultural land, farmhouses, and plantations cannot be purchased (can only be inherited, and sold only to resident Indian citizens).",
       },
       {
-        q: "Can a transaction be executed if the NRI owner/buyer is abroad?",
-        a: "Yes, transactions can be carried out through a legally executed and registered Specific Power of Attorney (POA) adjudicated in the appropriate revenue office in Punjab.",
+        q: "How do NRI property sale TDS, Form 128, and Form 141 Schedule E work in 2026?",
+        a: "Under Section 393(2) of the Income-tax Act, 2025, buyers withhold tax on gross NRI sale consideration (12.5% LTCG + surcharge + 4% cess) unless the seller obtains a Lower/Nil Deduction Certificate in Form 128 (formerly Form 13) before registration. Effective October 1, 2026 (CBDT Notif. 121/2026), resident Individual/HUF buyers file via PAN-based Form 141 (Schedule E) without obtaining a TAN and issue Form 132.",
+      },
+      {
+        q: "How can an NRI execute a valid Power of Attorney (POA) for Mohali property?",
+        a: "Draft a property-specific Special Power of Attorney (SPA), execute it via foreign notary + Hague Apostille or Indian Embassy/Consulate attestation, submit it to the Punjab Collector of Stamps within 3 months (90 days) of arrival in India under Section 18 of the Indian Stamp Act, and register it at the Sub-Registrar office. Note Punjab Entry 48(f) levies 2% stamp duty if sale authority goes outside defined family relatives.",
+      },
+      {
+        q: "How much property sale money can an NRI repatriate from India?",
+        a: "Sale proceeds must settle in an NRO bank account. Up to USD 1 million per financial year is repatriable from NRO balances after paying Indian taxes and filing Income Tax Form 145 (formerly 15CA) and CA Certificate Form 146 (formerly 15CB). For up to two residential properties bought directly via forex/NRE/FCNR(B), original foreign-currency principal is repatriable directly.",
+      },
+    ],
+  },
+  {
+    category: "Expressways, GMADA SIA & Tricity Metro",
+    questions: [
+      {
+        q: "What is GMADA's Dec 2026 Aerotropolis Pocket-A 62-acre SIA & Dharamgarh hearing?",
+        a: "On December 8, 2026, Punjab Housing & Urban Development issued a fresh Section 4(1) Social Impact Assessment (6-month window) for 62 acres in Chatt (32 acres), Bakarpur (26 acres), and Naraingarh (4 acres) after earlier 2017 proceedings were quashed by the High Court. Separately, Section 16(5) hearings are set for December 18 & 22 (1,311-acre Extension in Sekhan Majra & Tangori) and December 24 (75.0563 acres in Dharamgarh for Expo City).",
+      },
+      {
+        q: "Did NH-205A open in Mohali, and is Chandigarh Tricity Metro approved for construction?",
+        a: "The 31.23 km stretch of NH-205A from IT City Chowk to Kurali is open. Check with NHAI for confirmation of the Ambala section’s opening. The alternate airport road opened in stages during 2026. The parliamentary replies cited in our December guide give no construction start date for the Tricity Metro.",
       },
     ],
   },

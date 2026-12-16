@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { BrandLockup } from "@/components/BrandLockup";
-import { contact } from "@/data/site";
+import { contact } from "@/data/contact";
 
 type SiteHeaderProps = {
   variant?: "hero" | "teal" | "dark";
@@ -87,10 +87,10 @@ export function SiteHeader({ variant = "hero" }: SiteHeaderProps) {
             href={whatsappHref}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex h-11 items-center justify-center gap-1.5 rounded-md bg-[#d6a74e] px-3.5 text-sm font-semibold text-[#102f33] shadow-sm transition hover:bg-[#e0b862]"
+            className="inline-flex h-11 items-center justify-center gap-1.5 rounded-md bg-[#d6a74e] px-3.5 text-sm font-semibold text-[#102f33] shadow-sm transition hover:bg-[#e0b862] max-[390px]:w-11"
           >
             <WhatsAppMiniIcon />
-            <span>WhatsApp</span>
+            <span className="max-[390px]:sr-only">WhatsApp</span>
           </a>
 
           {/* Hamburger button */}

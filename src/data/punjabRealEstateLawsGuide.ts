@@ -17,9 +17,9 @@ export const punjabRealEstateLawsGuide: Article = {
   updatedDate: "12 Dec 2026",
   author: "Vedang Properties",
   readTime: "16 min read",
-  image: "/images/blog-document-checks.jpg",
+  image: "/images/punjab-property-laws-registration-hero.webp",
   imageAlt:
-    "Contemporary house with a timber-clad entrance and landscaped driveway",
+    "Legal gavel, brass scales of justice, REGISTERED property deed folder with brass stamp, and residential sector plot map overlooking Mohali towers and SCO markets",
   tags: [
     "Punjab Real Estate Laws",
     "PAPRA Amendment 2024",
@@ -237,7 +237,19 @@ export const punjabRealEstateLawsGuide: Article = {
         "1. Punjab Easy Registry 48-Hour Digital Scrutiny: Upload draft deeds, ID proofs, and tax receipts on easyregistry.punjab.gov.in to pass pre-scrutiny within 48 hours and choose any Sub-Registrar slot in District S.A.S. Nagar before paying SHCIL e-Stamp duties.",
         "2. Mandatory Post-Registry Intkal (Mutation): A Sale Deed alone does not update the village Jamabandi or urban land ledger. Apply immediately for digital Mutation via plrs.org.in / local Sewa Kendra and download the updated certified Fard reflecting the buyer's name.",
         "3. GMADA Citizen Ownership Endorsement (puda.gov.in): For allotted sector plots (Aerocity, IT City, Sector 76–80, Eco City 1–2), submit the registered Conveyance Deed online via GMADA Citizen Services to trigger official Re-allotment endorsement and update property water/sewer accounts.",
-        "4. Property purchase TDS. For eligible purchases from a resident seller, Section 393(1) uses 1% of the higher of consideration and stamp-duty value if either is at least ₹50 lakh. Use Form 141, Schedule B, for payments or credits from 1 April 2026. If the seller is non-resident, confirm Section 393(2), the applicable rate, and any lower deduction certificate with a tax adviser.",
+        "4. Property purchase TDS. For eligible purchases from a resident seller, Section 393(1) uses 1% of the higher of consideration and stamp-duty value if either is at least ₹50 lakh. Use Form 141, Schedule B, for payments or credits from 1 April 2026. If the seller is non-resident, Section 393(2) applies (with Form 141 Schedule E PAN-based filing for eligible Individual/HUF buyers effective Oct 1, 2026 and Seller Form 128 lower deduction).",
+      ],
+      links: [
+        {
+          label: "Read Dedicated NRI Buying, TDS & Repatriation Guide →",
+          href: "/blog/nri-buying-selling-property-mohali-punjab-tds-form-128-poa-repatriation",
+          variant: "primary",
+        },
+        {
+          label: "Calculate Stamp Duty & TDS Liabilities",
+          href: "/tools/stamp-duty-calculator",
+          variant: "guide",
+        },
       ],
     },
   ],

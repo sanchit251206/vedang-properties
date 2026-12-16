@@ -89,7 +89,7 @@ export function MapFacade({
               type="button"
               onClick={() => setIsLiveLoaded(true)}
               className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-md bg-[#d6a74e] px-3.5 py-2 text-xs font-semibold text-[#102f33] shadow-md transition hover:bg-[#e0b862] focus:outline-none focus:ring-4 focus:ring-[#d6a74e]/30"
-              aria-label={`Load live interactive map for ${title}`}
+              aria-label={`Load live map for ${title}`}
             >
               <LiveMapIcon />
               Load live map

@@ -6,6 +6,8 @@
 }
 
 @theme inline {
+  --color-clay: #99462f;
+  --color-pine: #36634d;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 }

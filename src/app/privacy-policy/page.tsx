@@ -3,16 +3,13 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { contact } from "@/data/site";
-import { absoluteUrl } from "@/data/seo";
+import { absoluteUrl, policyMetadata } from "@/data/seo";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy & Data Protection",
-  description:
-    "Privacy Policy of Vedang Properties, Mohali: how property enquiry details, contact consent, analytics, and user rights are handled safely.",
-  alternates: {
-    canonical: "/privacy-policy",
-  },
-};
+export const metadata: Metadata = policyMetadata(
+  "/privacy-policy",
+  "Privacy Policy & Data Protection",
+  "Privacy Policy of Vedang Properties, Mohali: how property enquiry details, contact consent, analytics, and user rights are handled safely.",
+);
 
 export default function PrivacyPolicyPage() {
   const pageUrl = absoluteUrl("/privacy-policy");
@@ -276,7 +273,7 @@ export default function PrivacyPolicyPage() {
                   <strong>Phone / WhatsApp:</strong>{" "}
                   <a
                     href={`tel:${contact.tel}`}
-                    className="text-[#10383a] underline hover:text-[#b85f45]"
+                    className="text-[#10383a] underline hover:text-clay"
                   >
                     {contact.phoneDisplay}
                   </a>
@@ -287,7 +284,7 @@ export default function PrivacyPolicyPage() {
                     href={contact.googleMapsUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="text-[#10383a] underline hover:text-[#b85f45]"
+                    className="text-[#10383a] underline hover:text-clay"
                   >
                     Visit Google Business Profile
                   </a>

@@ -83,7 +83,7 @@ export function LeadForm({ whatsappNumber, compact = false, placement = "enquiry
       className="rounded-lg border border-white/50 bg-white/95 p-5 text-slate-950 shadow-2xl shadow-slate-950/20 backdrop-blur md:p-6"
     >
       <div className="mb-5">
-        <p className="text-sm font-semibold uppercase text-[#b85f45]">
+        <p className="text-sm font-semibold uppercase text-clay">
           Quick enquiry
         </p>
         <h2 className="mt-1 text-2xl font-semibold text-[#10383a]">
@@ -210,7 +210,7 @@ export function LeadForm({ whatsappNumber, compact = false, placement = "enquiry
         <span>Send enquiry on WhatsApp</span>
       </button>
 
-      <p className="mt-3 text-center text-xs text-slate-500">
+      <p className="mt-3 text-center text-xs text-slate-600">
         By submitting, you agree to our{" "}
         <Link href="/privacy-policy" className="text-[#10383a] underline hover:text-[#d6a74e]">
           Privacy Policy
