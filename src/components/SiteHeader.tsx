@@ -40,7 +40,7 @@ export function SiteHeader({ variant = "hero" }: SiteHeaderProps) {
     { label: "Listings", href: "/listings" },
     { label: "Master Plans", href: "/master-plans" },
     { label: "Services", href: "/#property-types" },
-    { label: "Areas", href: "/#areas" },
+    { label: "Areas", href: "/areas" },
     { label: "Blog", href: "/blog" },
     { label: "Contact", href: "/contact" },
   ];
@@ -60,7 +60,7 @@ export function SiteHeader({ variant = "hero" }: SiteHeaderProps) {
         {/* Desktop Navigation */}
         <nav
           aria-label="Main navigation"
-          className="hidden items-center gap-6 text-sm font-medium text-white/80 lg:flex"
+          className="hidden items-center gap-3 xl:gap-6 text-sm font-medium text-white/80 lg:flex"
         >
           {navLinks.map((link) => (
             <Link

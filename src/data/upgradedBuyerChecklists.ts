@@ -1,3 +1,4 @@
+import { updates } from "./decemberGuides";
 import type { Article } from "./site";
 import { registrySources } from "./propertyRegistry";
 
@@ -422,7 +423,8 @@ export const upgradedBuyerChecklists: Article[] = [
     excerpt:
       "Shortlist freehold plots and land-pooling LOIs in Mohali safely: distinguish Conveyance Deeds from Re-Allotments and LOIs, check the applicable GMADA transfer and processing fees, match 100–1,000 sq yd D.T.P. dimensions, and verify PUDA Building Rules 2021.",
     date: "03 Jul 2026",
-    updatedDate: "12 Dec 2026",
+    updatedDate: "18 Dec 2026",
+    webStorySlug: "mohali-plot-five-documents",
     author: baseAuthor,
     readTime: "16 min read",
     image: "/images/blog-plot-checks.jpg",
@@ -1000,7 +1002,7 @@ export const upgradedBuyerChecklists: Article[] = [
         },
         links: [
           {
-            label: "Consult Vedang Commercial Advisory Desk",
+            label: "Commercial Advisory Services at Vedang Properties",
             href: "/commercial-property-mohali",
             variant: "primary",
           },
@@ -1294,7 +1296,8 @@ export const upgradedBuyerChecklists: Article[] = [
     excerpt:
       "Master end-to-end legal due diligence in District S.A.S. Nagar using official Punjab portals: check active vs lapsed RERA status and Dec 2026 ₹86 Cr recovery enforcement, pull QR-signed Jamabandi Fard records, verify GMADA Approved Colonies, UPN ledgers & NDC, and clear 48-hr Easy Registry scrutiny.",
     date: "19 Jun 2026",
-    updatedDate: "12 Dec 2026",
+    updatedDate: "18 Dec 2026",
+    webStorySlug: "gmada-property-online",
     author: baseAuthor,
     readTime: "17 min read",
     image: "/images/blog-verify-documents.jpg",
@@ -1323,6 +1326,7 @@ export const upgradedBuyerChecklists: Article[] = [
     },
     sources: verificationSources,
     sections: [
+      updates.records,
       {
         heading:
           "1. The Complete 7-Portal Official Punjab Property Verification Stack",
@@ -1416,7 +1420,7 @@ export const upgradedBuyerChecklists: Article[] = [
             variant: "guide",
           },
           {
-            label: "Compare Active Listings Screened by Vedang",
+            label: "Compare Active Listings Screened by Vedang Properties",
             href: "/listings",
             variant: "secondary",
           },
@@ -1515,7 +1519,7 @@ export const upgradedBuyerChecklists: Article[] = [
             variant: "primary",
           },
           {
-            label: "Contact Vedang Property Advisors",
+            label: "Property Consultants at Vedang Properties",
             href: "/property-consultant-mohali",
             variant: "secondary",
           },

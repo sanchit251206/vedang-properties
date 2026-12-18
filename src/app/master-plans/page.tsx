@@ -6,12 +6,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { masterPlans } from "@/data/masterPlans";
 import { contact } from "@/data/site";
-import {
-  absoluteUrl,
-  coreSeoKeywords,
-  discoverRobotsMetadata,
-  rssFeedAlternateTypes,
-} from "@/data/seo";
+import { absoluteUrl, businessId, websiteId, coreSeoKeywords, discoverRobotsMetadata, rssFeedAlternateTypes, websiteSocial } from "@/data/seo";
 
 export const metadata: Metadata = {
   title: "GMADA Master Plans & Layout Maps Hub (9 PDFs)",
@@ -35,19 +30,13 @@ export const metadata: Metadata = {
     "Sector 88 89 Mohali map PDF",
     "MediCity New Chandigarh layout plan",
   ],
-  openGraph: {
-    title:
-      "Mohali & New Chandigarh Official GMADA Master Plans Hub (9 PDFs) | Vedang Properties",
-    description:
-      "Browse, preview, and download all 9 verified GMADA layout and zonal plans across New Chandigarh, Aerocity, IT City, Sectors 88–89, and S.A.S. Nagar.",
-    url: "/master-plans",
-    images: [
-      {
-        url: absoluteUrl("/images/mohali-master-plans-hub-hero.jpg"),
-        alt: "Official GMADA Master Plans and Sector Layout Maps Hub by Vedang Properties",
-      },
-    ],
-  },
+  ...websiteSocial(
+    "/master-plans",
+    "GMADA Master Plans & Layout Maps",
+    "Preview nine GMADA plans for Mohali and New Chandigarh. Check block numbers, compare sector layouts and open the original drawings as PDFs.",
+    "/images/mohali-master-plans-hub-hero.jpg",
+    "Mohali and New Chandigarh master plans and sector layouts",
+  ),
 };
 
 export default function MasterPlansPage() {
@@ -67,7 +56,9 @@ export default function MasterPlansPage() {
           "Verified library of 9 official GMADA and Department of Town & Country Planning (Punjab) layout-cum-numbering and zonal master plan PDFs curated by Vedang Properties.",
         url: pageUrl,
         inLanguage: "en-IN",
+        isPartOf: { "@id": websiteId },
         publisher: {
+          "@id": businessId,
           "@type": "Organization",
           name: "Vedang Properties",
           url: absoluteUrl("/"),
@@ -79,6 +70,7 @@ export default function MasterPlansPage() {
             "@type": "ListItem",
             position: index + 1,
             name: plan.title,
+            image: absoluteUrl(plan.previewImage),
             url: absoluteUrl(plan.pdfUrl),
           })),
         },

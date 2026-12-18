@@ -36,6 +36,8 @@ export type PropertyListing = {
   floorSizeUnitCode: "FTK" | "YDK";
   floorSizeText: string;
   price: string;
+  /** Confirmed total asking price in rupees. Omit for premium-only or unpriced offers. */
+  askingPriceInr?: number;
   priceNote: string;
   image: string;
   imageAlt: string;

@@ -37,10 +37,13 @@ This file is a curated guide to the website's canonical pages. Use the linked pa
 ## Core Website Pages
 
 - [Vedang Properties home](https://vedangproperties.in/): Business overview, property-advisory approach, main services, covered areas, selected educational content, office details, and contact options.
+- [About Vedang Properties](https://vedangproperties.in/about) — Local real estate advisory and the areas the team covers.
+- [Contact Vedang Properties](https://vedangproperties.in/contact) — Office hours, directions to Aerocity and contact details.
 - [Property listings](https://vedangproperties.in/listings): Index of the site's flat, plot, and land opportunities; supports browsing by property type and readiness, with availability and pricing subject to reconfirmation.
+- [Mohali and Tricity area guides](https://vedangproperties.in/areas) — Compare localities, access routes and property checks for site visits.
 - [GMADA master plans and layout maps hub](https://vedangproperties.in/master-plans): Interactive explorer and download hub for 9 official GMADA layout and zonal plans covering New Chandigarh (Eco City 1–2, MediCity), Aerocity (Blocks A–J), IT City (Sectors 66B, 82A, 83A, 101A), Sectors 88–89, and S.A.S. Nagar.
 - [Punjab stamp duty and registry fee calculator](https://vedangproperties.in/tools/stamp-duty-calculator): Interactive calculator estimating Punjab stamp duty (male, female, joint), registration fee cap, infrastructure charges, property purchase TDS thresholds, and GMADA transfer estimates.
-- [Mohali and Tricity property Web Stories](https://vedangproperties.in/web-stories): Visual tap-through summaries covering Dec 2026 expressway, Aerotropolis SIA & metro checks, Zirakpur PR-7 & Kharar Sector 115, New Chandigarh Eco City 1–4 maps, Sectors 88–89 maps, IT City plots, and pre-leased SCO yields.
+- [Mohali and Tricity property Web Stories](https://vedangproperties.in/web-stories): Visual tap-through summaries covering Eco City 3 land pooling, IT City enhancement charges, property checks, area comparisons, Dec 2026 expressway, Aerotropolis SIA & metro checks, Zirakpur PR-7 & Kharar Sector 115, New Chandigarh Eco City 1–4 maps, Sectors 88–89 maps, IT City plots, and pre-leased SCO yields.
 - [Property guides and market notes](https://vedangproperties.in/blog): Buyer guides, seller guidance, site-visit checklists, location comparisons, and document-verification education.
 - [Mohali real estate FAQs](https://vedangproperties.in/faqs): Structured Q&A covering GMADA Aerocity & IT City plots, Punjab stamp duty, collector rates, RERA verification, commercial yields, and NRI rules.
 - [Website sitemap](https://vedangproperties.in/sitemap.xml): Machine-readable index of the site's public service, area, article, and listing routes.
@@ -78,7 +81,10 @@ This file is a curated guide to the website's canonical pages. Use the linked pa
 
 ## Buyer And Seller Guides
 
-- [Mohali December 2026 infrastructure, expressway, SIA and metro update](https://vedangproperties.in/blog/mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide): Briefing dated 16 Dec 2026 covering NH-205A Ambala–IT City–Kurali packages, 8.5-km alternate airport link, 10.3-km PR-07 spur, PR-9 Banur–Tepla, Dec 8 Aerotropolis 62-acre Pocket-A SIA, Dec 18–24 Extension & Dharamgarh Expo City hearings, and official MoHUA Lok Sabha status on Tricity Metro.
+- [Who can file for Eco City 3 land pooling by 31 December 2026](https://vedangproperties.in/blog/gmada-eco-city-3-land-pooling-new-chandigarh): Guide reviewed 18 Dec 2026 covering GMADA's 31 December 2026 land-pooling deadline in New Chandigarh, Option A vs Option B plot combinations (1–8 kanals), the 7-kanal correction, and PUDA Bhawan Sector 62 filing checks.
+- [How to verify a Mohali project on Punjab RERA](https://vedangproperties.in/blog/punjab-rera-project-search-mohali): Guide reviewed 18 Dec 2026 walking through Punjab RERA project registration lookups by phase and tower, Section 11 quarterly progress filings, Section 2(k) carpet-area math, and Section 13 booking protections.
+- [Aerotropolis Block H price checks for LOIs and plots](https://vedangproperties.in/blog/aerotropolis-block-h-loi-price-check): Guide reviewed 18 Dec 2026 separating GMADA Aerocity Blocks G/H from proposed Aerotropolis Block H land-pooling LOIs, unnumbered offers, balance dues, and UPN verification.
+- [Mohali December 2026 infrastructure, expressway, SIA and metro update](https://vedangproperties.in/blog/mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide): Briefing reviewed 18 Dec 2026 covering NH-205A Ambala–IT City–Kurali packages, 8.5-km alternate airport link, 10.3-km PR-07 spur, PR-9 Banur–Tepla, Dec 8 Aerotropolis 62-acre Pocket-A SIA, Dec 18–24 Extension & Dharamgarh Expo City hearings, and official MoHUA Lok Sabha status on Tricity Metro.
 - [NRI buying and selling property in Mohali and Punjab guide](https://vedangproperties.in/blog/nri-buying-selling-property-mohali-punjab-tds-form-128-poa-repatriation): Guide dated 16 Dec 2026 built from RBI FEMA rules, Income-tax Act 2025 TDS provisions (Form 141 Schedule E & Form 128 Lower TDS certificate), MEA/Punjab POA 90-day adjudication rules, and USD 1 million NRO repatriation.
 - [Punjab property laws and registration guide](https://vedangproperties.in/blog/punjab-real-estate-laws-papra-rera-stamp-act-registry-guide): Guide dated 12 Dec 2026 covering PAPRA approvals, Punjab RERA records, ownership documents, stamp-duty valuation, Easy Registry, and mutation.
 - [Zirakpur PR-7 and Kharar Sector 115 flat guide](https://vedangproperties.in/blog/zirakpur-pr7-kharar-sector-115-flat-rates-collector-rate-buyers-guide): Guide dated 12 Dec 2026 comparing asking prices in Zirakpur PR-7/VIP Road and Kharar Sector 115/Sunny Enclave with collector schedules, RERA records, road access, and municipal dues.
@@ -104,7 +110,25 @@ This file is a curated guide to the website's canonical pages. Use the linked pa
 - [Aerocity, IT City, Kharar, Zirakpur and New Chandigarh comparison](https://vedangproperties.in/blog/aerocity-it-city-kharar-zirakpur-comparison): Neutral market matrix dated 19 Jun 2026 comparing all five Tricity corridors by budget tier, GMADA vs municipal planning, collector floors, rental yields, and road/bypass connectivity.
 - [Selling property in Mohali owner checklist](https://vedangproperties.in/blog/owner-checklist-selling-property-mohali): Seller guide dated 19 Jun 2026 covering asking price preparation, seller documents, GMADA 2.5% transfer rules, 12.5% LTCG & TDS checks, and handover planning.
 
+## Web Stories
+
+- [Is Eco City 3 open for public booking?](https://vedangproperties.in/web-stories/eco-city-3-public-booking)
+- [LOI or numbered plot?](https://vedangproperties.in/web-stories/aerotropolis-loi-numbered-plot)
+- [IT City enhancement charges](https://vedangproperties.in/web-stories/it-city-enhancement-charges)
+- [Verify a GMADA property online](https://vedangproperties.in/web-stories/gmada-property-online)
+- [5 documents for a Mohali plot](https://vedangproperties.in/web-stories/mohali-plot-five-documents)
+- [Aerocity vs IT City vs Aerotropolis](https://vedangproperties.in/web-stories/aerocity-it-city-aerotropolis)
+- [Mohali roads, Aerotropolis and the Tricity Metro](https://vedangproperties.in/web-stories/mohali-december-2026-infrastructure-sia-metro)
+- [Zirakpur PR-7 vs Kharar Sec 115: 2026 Sub-₹1 Cr Rates & RERA](https://vedangproperties.in/web-stories/zirakpur-pr7-kharar-sector-115-guide)
+- [New Chandigarh & GMADA Eco City 1–4: Maps, Rates & PLPA Checks](https://vedangproperties.in/web-stories/new-chandigarh-eco-city-maps-guide)
+- [GMADA Sectors 88 and 89, Mohali](https://vedangproperties.in/web-stories/gmada-sector-88-89-mohali-guide)
+- [Pre-leased commercial property in Mohali](https://vedangproperties.in/web-stories/pre-leased-commercial-mohali-yields)
+- [GMADA IT City Mohali: A plot buyer’s guide](https://vedangproperties.in/web-stories/gmada-it-city-mohali-2027-guide)
+
 ## Official Verification Sources
+
+- [GMADA approved master plans](https://gmada.gov.in/en/master-plans/approved-master-plans)
+- [Kharar 2031 master plan PDF](https://www.gmada.gov.in/sites/default/files/documents/Kharar_master_plan.pdf)
 
 - [Punjab RERA registered project search](https://rera.punjab.gov.in/reraindex/PublicView/ProjectInfo): Search registered projects, promoters, registration numbers, quarterly updates, locations, validity details, extensions, completion certificates, and other project information where applicable.
 - [Punjab RERA services and registration information](https://rera.punjab.gov.in/services.html): Authority services, registration-related information, statutory documents, and public resources.
@@ -115,6 +139,11 @@ This file is a curated guide to the website's canonical pages. Use the linked pa
 - [GMADA official website](https://gmada.gov.in/en): Current notices, projects, planning information, services, and public updates from the Greater Mohali Area Development Authority.
 
 ## Optional
+
+- [Article feed](https://vedangproperties.in/feed.xml)
+- [Privacy policy](https://vedangproperties.in/privacy-policy)
+- [Terms of service](https://vedangproperties.in/terms)
+- [Property information disclaimer](https://vedangproperties.in/disclaimer)
 
 - [Vedang Properties on Google Maps](https://www.google.com/maps/search/?api=1&query=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali): Approximate business-location search for the office at 171, MCC - 2, GMADA Aerocity, Mohali.
 - [Directions to Vedang Properties](https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali): Google Maps directions query to the office.

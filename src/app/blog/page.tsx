@@ -3,13 +3,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { articles, contact, officialSourceLinks } from "@/data/site";
-import {
-  absoluteUrl,
-  articleDateTime,
-  discoverRobotsMetadata,
-  rssFeedAlternateTypes,
-} from "@/data/seo";
+import { areaGuides } from "@/data/areas";
+import { articles, contact } from "@/data/site";
+import { absoluteUrl, articleDateTime, businessId, websiteId, discoverRobotsMetadata, rssFeedAlternateTypes, websiteSocial } from "@/data/seo";
 
 const blogTitle = "Mohali Property Guides and Real Estate Articles";
 const blogDescription =
@@ -26,21 +22,13 @@ export const metadata: Metadata = {
   },
   robots: discoverRobotsMetadata,
   keywords: null,
-  openGraph: {
-    type: "website",
-    url: "/blog",
-    title: `${blogTitle} | Vedang Properties`,
-    description: blogDescription,
-    siteName: "Vedang Properties",
-    locale: "en_IN",
-    images: [{ url: blogImage, alt: blogImageAlt }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: `${blogTitle} | Vedang Properties`,
-    description: blogDescription,
-    images: [{ url: blogImage, alt: blogImageAlt }],
-  },
+  ...websiteSocial(
+    "/blog",
+    blogTitle,
+    blogDescription,
+    blogImage,
+    blogImageAlt,
+  ),
 };
 
 const whatsappText =
@@ -63,9 +51,12 @@ export default function BlogPage() {
         "@type": "Blog",
         "@id": `${blogUrl}#blog`,
         name: blogTitle,
+        inLanguage: "en-IN",
+        isPartOf: { "@id": websiteId },
         description: blogDescription,
         url: blogUrl,
         publisher: {
+          "@id": businessId,
           "@type": "Organization",
           name: "Vedang Properties",
           url: absoluteUrl("/"),
@@ -82,6 +73,8 @@ export default function BlogPage() {
           url: absoluteUrl(`/blog/${article.slug}`),
           image: absoluteUrl(article.image),
           datePublished: published,
+          dateModified: articleDateTime(article.updatedDate) ?? published,
+          author: { "@id": businessId, name: article.author || "Vedang Properties" },
         })),
       },
       {
@@ -152,6 +145,12 @@ export default function BlogPage() {
               NRI Property Guide (FEMA &amp; TDS) →
             </Link>
             <Link
+              href="/areas"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              Area guides →
+            </Link>
+            <Link
               href="/web-stories"
               className="inline-flex h-10 items-center gap-2 rounded-md border border-white/25 bg-white/10 px-4 text-xs font-bold uppercase tracking-wider text-white transition hover:border-[#d6a74e] hover:bg-[#d6a74e] hover:text-[#102f33]"
             >
@@ -170,7 +169,7 @@ export default function BlogPage() {
       <section className="py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 lg:grid-cols-[1fr_320px] md:px-8">
           <div className="grid gap-5 md:grid-cols-2">
-            {sortedArticles.map(({ article, published }) => (
+            {sortedArticles.map(({ article, published }, index) => (
               <article
                 key={article.slug}
                 className="overflow-hidden rounded-lg border border-black/10 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-950/10"
@@ -179,9 +178,10 @@ export default function BlogPage() {
                   <Image
                     src={article.image}
                     alt={article.imageAlt}
+                    preload={index === 0}
                     fill
                     className="object-cover"
-                    sizes="(min-width: 1024px) 45vw, 100vw"
+                    sizes="(min-width: 1280px) 422px, (min-width: 1024px) 32vw, (min-width: 768px) 48vw, 100vw"
                   />
                 </div>
                 <div className="p-5">
@@ -214,6 +214,7 @@ export default function BlogPage() {
                   </div>
                   <Link
                     href={`/blog/${article.slug}`}
+                    aria-label={`Read article — ${article.title}`}
                     className="mt-5 inline-flex h-10 items-center gap-2 rounded-md border border-[#10383a] px-4 text-sm font-semibold text-[#10383a] transition hover:bg-[#10383a] hover:text-white"
                   >
                     Read article<span className="sr-only"> about {article.title}</span>
@@ -226,33 +227,24 @@ export default function BlogPage() {
 
           <aside className="h-fit rounded-lg border border-black/10 bg-white p-5 shadow-sm">
             <p className="text-sm font-semibold uppercase text-clay">
-              Official references
+              Area guides
             </p>
-            <h2 className="mt-2 text-2xl font-semibold text-[#10383a]">
-              Check authority updates before acting
-            </h2>
-            <p className="mt-3 text-sm leading-6 text-slate-600">
-              Public notices, authority updates, auction terms, approval status,
-              and document requirements can change. Check official portals before
-              acting.
-            </p>
+            <h2 className="mt-2 text-2xl font-semibold text-[#10383a]">Explore by locality</h2>
             <div className="mt-5 grid gap-2">
-              {officialSourceLinks.map((source) => (
-                <a
-                  key={source.href}
-                  href={source.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="rounded-md border border-slate-200 px-3 py-2 text-sm font-semibold text-[#10383a] transition hover:border-[#d6a74e] hover:bg-[#f7f3e8]"
+              {areaGuides.map((area) => (
+                <Link
+                  key={area.slug}
+                  href={`/areas/${area.slug}`}
+                  className="flex items-center justify-between rounded-md border border-slate-200 px-3 py-2.5 font-semibold text-[#10383a] transition hover:border-[#d6a74e] hover:bg-[#f7f3e8]"
                 >
-                  {source.label}
-                </a>
+                  {area.shortTitle} <span aria-hidden="true">→</span>
+                </Link>
               ))}
             </div>
 
             <div className="mt-5 border-t border-slate-200 pt-5">
               <p className="text-sm font-semibold text-slate-900">
-                Vedang on Google
+                Vedang Properties on Google
               </p>
               <div className="mt-3 grid gap-2">
                 <a

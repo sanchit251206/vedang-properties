@@ -1,3 +1,4 @@
+import { decemberGuides, updates } from "./decemberGuides";
 import { mohaliGuides } from "./mohaliGuides";
 import { nriPropertyGuide } from "./nriPropertyGuide";
 import { preLeasedCommercialGuide } from "./preLeasedGuide";
@@ -7,17 +8,6 @@ import { upgradedBuyerChecklists } from "./upgradedBuyerChecklists";
 import { upgradedMarketSellerGuides } from "./upgradedMarketSellerGuides";
 
 export { businessHours, contact } from "./contact";
-
-export const officialSourceLinks = [
-  {
-    label: "GMADA official updates",
-    href: "https://gmada.gov.in/en",
-  },
-  {
-    label: "GMADA online citizen services",
-    href: "https://puda.gov.in/",
-  },
-];
 
 export type SectionLink = {
   label: string;
@@ -123,6 +113,7 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  ...decemberGuides,
   ...mohaliGuides,
   nriPropertyGuide,
   punjabRealEstateLawsGuide,
@@ -140,6 +131,7 @@ export const articles: Article[] = [
     excerpt:
       "Comprehensive 2027 investment analysis of GMADA IT City Mohali across Sectors 82-A, 83-A, and 101-A: residential plot price matrix, IT corridors, circle rates, building bylaws, and buyer due diligence.",
     date: "12 Nov 2026",
+    updatedDate: "18 Dec 2026",
     author: "Vedang Properties",
     webStorySlug: "gmada-it-city-mohali-2027-guide",
     readTime: "14 min read",
@@ -159,6 +151,7 @@ export const articles: Article[] = [
       "Mohali Real Estate 2027",
     ],
     sections: [
+      updates.it,
       {
         heading: "Executive summary: Quick-answer investment snapshot for GMADA IT City Mohali (2027)",
         paragraphs: [
@@ -169,7 +162,7 @@ export const articles: Article[] = [
           "Total Master Plan Area: 1,682 contiguous acres across Sectors 82-A, 83-A, and 101-A in SAS Nagar, Mohali.",
           "Residential Plot Sizes (Sector 83-A): 100 sq yd (4 Marla), 150 sq yd (6 Marla), 200 sq yd (8 Marla), 256 sq yd (10 Marla), 300 sq yd (12 Marla), and 500 sq yd (1 Kanal).",
           "2026–2027 Secondary Market Rates: ₹65,000 to ₹90,000 per sq yd for standard residential plots (10% to 15% location premium for park-facing or corner plots).",
-          "Collector Rate Benchmark: District Collector rate for Sector 83-A residential plots is currently notified at ₹24,000 to ₹28,000 per sq yd by the SAS Nagar Revenue Department.",
+          "The 2025–26 Tehsil Mohali schedule lists Sector 83-A residential plots at ₹36,000 per sq yd. Check later district orders before registration.",
           "Institutional Anchors: Infosys 50-acre software development campus, HDFC Bank Northern IT operations, Plaksha University, Amity University Punjab, and STPI Neuron Centre of Excellence.",
           "Infrastructure Readiness: Dedicated 66 kV grid substation, Kajauli canal water supply (Phase 5 & 6) dual pipelines, and wide 40ft/60ft/80ft internal sector road grids.",
           "Projected Rental Yield: 3.5% to 4.2% gross on independent builder floors (₹30,000–₹50,000/mo); 6.5% to 8.0% gross on commercial retail SCOs.",
@@ -276,7 +269,7 @@ export const articles: Article[] = [
           "Understanding the gap between official revenue valuations and market transactions is vital for transparent budgeting and tax compliance:",
         ],
         bullets: [
-          "Notified Collector Rate: The Sub-Registrar / Deputy Commissioner Office of SAS Nagar notifies circle rates for Sector 83-A IT City at approximately ₹24,000 to ₹28,000 per sq yd (compared to ₹33,000 to ₹38,000 per sq yd in older Aerocity blocks).",
+          "Compare the 2025–26 residential plot schedule for Sector 83-A (₹36,000 per sq yd) with the Aerocity row (₹55,000 per sq yd). Confirm the exact category with the sub-registrar.",
           "Open Market Multiplier: Open market transactions trade at 2.5x to 3.2x of the notified circle rate, reflecting the rapid pace of institutional infrastructure delivery.",
           "Punjab Stamp Duty Structure: Stamp duty on property registration in SAS Nagar is 7% for male buyers (5% base stamp duty + 1% infrastructure development cess + 1% special infrastructure cess / municipal duty), 5% for female buyers, and 6% for joint registrations with female co-owners.",
           "Registration & Pasting Fees: Sub-Registrar registration fee is fixed at 1% of the registered deed value, plus nominal computer facilitation charges.",
@@ -414,7 +407,7 @@ export const articles: Article[] = [
       {
         question: "What is the official Collector Rate for GMADA IT City Sector 83-A?",
         answer:
-          "The SAS Nagar District Collector Rate for Sector 83-A residential plots is currently notified at approximately ₹24,000 to ₹28,000 per sq yd. Open market transactions trade higher at ₹65,000 to ₹90,000 per sq yd, reflecting the high capital absorption driven by operational IT parks and universities.",
+          "The 2025–26 district schedule lists ₹36,000 per sq yd for residential plots in Sector 83-A. Check for a newer order for your property.",
       },
       {
         question: "Which companies and universities are operational in IT City Sector 82-A?",
@@ -461,6 +454,8 @@ export const articles: Article[] = [
     excerpt:
       "Comprehensive 2027 investor roadmap for GMADA Aerotropolis Mohali across 5,500 acres: Pockets A to D layout, 14 revenue villages, land pooling LOI mechanics, pricing trends, and due diligence.",
     date: "11 Nov 2026",
+    updatedDate: "18 Dec 2026",
+    webStorySlug: "aerotropolis-loi-numbered-plot",
     readTime: "15 min read",
     image: "/images/gmada-aerotropolis-master-plan-preview.jpg",
     imageAlt:
@@ -476,6 +471,7 @@ export const articles: Article[] = [
       "Mohali Investment 2027",
     ],
     sections: [
+      updates.loi,
       {
         heading: "Executive summary: Quick-answer investor snapshot for GMADA Aerotropolis (2027)",
         paragraphs: [
@@ -758,6 +754,7 @@ export const articles: Article[] = [
     excerpt:
       "Detailed 2027 comparison between independent builder floors and luxury high-rise apartments in Mohali: land ownership (UDS), monthly maintenance, rental yields, amenities, and capital growth.",
     date: "10 Nov 2026",
+    updatedDate: "18 Dec 2026",
     readTime: "14 min read",
     image: "/images/builder-floors-vs-luxury-apartments-hero.jpg",
     imageAlt:
@@ -773,6 +770,7 @@ export const articles: Article[] = [
       "Mohali Real Estate 2027",
     ],
     sections: [
+      updates.floor,
       {
         heading: "Executive summary: Quick-answer comparison matrix for Mohali homebuyers (2027)",
         paragraphs: [
@@ -780,7 +778,7 @@ export const articles: Article[] = [
           "Deciding between an independent floor and a high-rise flat in 2026–2027 is not merely an aesthetic choice — it impacts land equity, monthly recurring maintenance liabilities, privacy, tenant profiles, and long-term capital compounding over a 10-to-20 year horizon.",
         ],
         bullets: [
-          "Land Ownership Equity: Builder floors grant a registered Undivided Share (UDS) of freehold land (25% to 33.3% per floor). High-rises offer fractional land ownership distributed across 500 to 1,500 apartment owners.",
+          "Read the deed to establish the share in the land and any exclusive rights to a floor.",
           "Super Built-Up Area Loading: Builder floors have zero or minimal common area loading (you get true carpet and balcony area). Luxury high-rises carry 22% to 28% super area loading for lobbies, lifts, and clubhouses.",
           "Monthly Maintenance Carrying Cost: Builder floors require ₹500 to ₹1,500/month for common lighting and sweeper. Luxury high-rises charge ₹3.50 to ₹5.50/sq ft/month (₹10,500 to ₹16,500/month for a 3,000 sq ft flat).",
           "Rental Yields: Builder floors deliver 3.5% to 4.5% gross yield with low maintenance leakage. High-rises command 2.8% to 3.4% gross yield due to higher capital ticket sizes and heavy CAM deductions.",
@@ -802,7 +800,7 @@ export const articles: Article[] = [
           "The legal foundation of your home determines how your wealth appreciates over decades:",
         ],
         bullets: [
-          "Builder Floors (Tangible Freehold Land Equity): Constructed on GMADA-allotted residential plots (typically 200, 256, 300, or 500 sq yd). Under Punjab Government notifications permitting floor-wise registry, every floor owner receives a legally registered Undivided Share (UDS) of the underlying freehold land (e.g., exactly 25.0% land share in a Stilt + 4 building, or 33.33% in a Stilt + 3 building) along with joint undivided rights in the foundation and stilt area. When raw land prices in Aerocity or IT City rise from ₹70,000 to ₹1,00,000 per sq yd, your floor's valuation rises directly in lockstep.",
+          "Check the registered land share and rights in common areas. Floor count alone cannot establish the share or registration eligibility.",
           "High-Rise Luxury Societies (High Super Area Loading): In a high-rise condominium comprising 500 to 1,500 apartments across 15 to 30 floors, each individual apartment owner's land share is negligible (often less than 5% of the apartment's purchase price). Furthermore, high-rise developments carry a 'super built-up area loading' of 22% to 28% for common lobbies, corridors, elevator shafts, and clubhouses. For example, in an advertised 3,000 sq ft luxury flat, the actual usable RERA carpet area is typically between 2,160 and 2,340 sq ft.",
         ],
       },
@@ -943,7 +941,7 @@ export const articles: Article[] = [
       {
         question: "Are independent builder floors legally approved by GMADA in Mohali?",
         answer:
-          "Yes. GMADA permits independent floor-wise construction (Stilt + 3 or Stilt + 4 floors) on residential plots subject to approved architectural plans, building bye-law compliance, height restrictions (maximum 45 feet), and individual floor-wise registry with clear Undivided Share (UDS) of freehold land.",
+          "Eligibility depends on the specific allotment, applicable rules and sanctioned plan. Obtain written confirmation of separate registration from the estate office and sub-registrar.",
       },
       {
         question: "What is the typical price range for a 3BHK builder floor in Aerocity or IT City?",
@@ -1502,6 +1500,7 @@ export const articles: Article[] = [
     excerpt:
       "Comprehensive 2027 investment guide to GMADA Aerocity Mohali: block-wise plot rates (A–J), plots vs apartments, PR-7/PR-9 connectivity, and buyer due diligence.",
     date: "07 Nov 2026",
+    updatedDate: "18 Dec 2026",
     readTime: "15 min read",
     image: "/images/area-aerocity.jpg",
     imageAlt:
@@ -1634,7 +1633,7 @@ export const articles: Article[] = [
           "Stage 1: Allotment Letter (LOA) Stage: The foundational allotment document issued by GMADA. If the seller has not executed the conveyance deed, the resale proceeds via Official GMADA Transfer Permission at PUDA Bhawan, Sector 62, Mohali. Requires physical biometric attendance of seller and buyer, complete payment of GMADA transfer administrative fees (~2.5% to 3%), and certified clearance of all prior installment dues.",
           "Stage 2: Conveyance Deed / Freehold Registry: Executed once 100% plot cost is cleared and GMADA issues the official No Objection Certificate (NOC) and No Dues Certificate (NDC). The formal title conveyance deed is executed at the Sub-Registrar Office, District Administrative Complex (DAC), Sector 76, SAS Nagar.",
           "Punjab Stamp Duty Breakdown (2026–2027): Under SAS Nagar collector rates, stamp duty is levied at 7% for male buyers, 5% for female buyers (availing the 2% Punjab state gender concession), and 6% for joint spousal ownership, plus 1% statutory registration charges and applicable municipal infrastructure cess.",
-          "Circle Rate vs. Market Rate Valuation: Current official collector rates in Aerocity sit between ₹28,000 and ₹38,000 per sq. yard, while market trading values range from ₹65,000 to ₹1,12,000 per sq. yard. Institutional bank home loans calculate eligibility strictly against collector benchmarks unless formal registered developer tri-partite contracts are established.",
+          "The 2025–26 Mohali collector schedule lists Aerocity residential plots at ₹55,000 per sq yd. Check the latest district order and the precise property category separately from a seller’s quote.",
         ],
       },
       {
@@ -1913,7 +1912,7 @@ export const articles: Article[] = [
             variant: "area",
           },
           {
-            label: "Consult Vedang on Marbella Grand Resale & Primary Units",
+            label: "Contact Us About Marbella Grand Resale & Primary Units",
             href: "/contact",
             isExternal: false,
             variant: "primary",
@@ -2004,7 +2003,7 @@ export const articles: Article[] = [
             variant: "area",
           },
           {
-            label: "Contact Vedang for Hero Homes Resale & Builder Inventory",
+            label: "Contact Us About Hero Homes Resale & Builder Inventory",
             href: "/contact",
             isExternal: false,
             variant: "primary",

@@ -1,3 +1,4 @@
+import { updates } from "./decemberGuides";
 import type { Article } from "./site";
 
 export const infraAcquisitionGuide: Article = {
@@ -11,7 +12,7 @@ export const infraAcquisitionGuide: Article = {
   excerpt:
     "Which parts of NH-205A are open? Check the Ambala and Kurali routes, Aerotropolis hearing dates and Tricity Metro plans.",
   date: "16 Dec 2026",
-  updatedDate: "16 Dec 2026",
+  updatedDate: "18 Dec 2026",
   author: "Vedang Properties",
   webStorySlug: "mohali-december-2026-infrastructure-sia-metro",
   readTime: "11 min read",
@@ -34,7 +35,7 @@ export const infraAcquisitionGuide: Article = {
     "Bakarpur Chatt Naraingarh SIA",
   ],
   keyTakeaways: [
-    "IT City Chowk to Kurali is open. As of 16 December 2026, we could not verify an NHAI opening notice for the Ambala stretch.",
+    "IT City Chowk to Kurali is open. As of 18 December 2026, we could not verify an NHAI opening notice for the Ambala stretch.",
     "The alternate airport route opened in stages. The PR-7 spur is a separate project linking NH-205A with the Zirakpur Bypass.",
     "The 8 December social impact assessment covers 62 acres across Chatt, Bakarpur and Naraingarh.",
     "Separate public hearings are scheduled for 18 and 22 December for the Aerotropolis Extension and 24 December for Dharamgarh.",
@@ -112,6 +113,7 @@ export const infraAcquisitionGuide: Article = {
     href: "https://www.google.com/maps/search/?api=1&query=IT+City+Chowk+Mohali+Punjab",
   },
   sections: [
+    updates.infra,
     {
       heading: "1. Which Mohali roads are open in December 2026?",
       paragraphs: [
@@ -119,7 +121,7 @@ export const infraAcquisitionGuide: Article = {
         "The table separates roads in use from planned links and lists the land notices affecting villages around Aerotropolis.",
       ],
       table: {
-        caption: "Mohali road projects and land notices as of 16 December 2026",
+        caption: "Mohali road projects and land notices as of 18 December 2026",
         headers: [
           "Project / Statutory Notice",
           "Length / Acreage",
@@ -139,7 +141,7 @@ export const infraAcquisitionGuide: Article = {
             "NH-205A Package 1 (Devinagar / Ambala to IT City Chowk)",
             "~30 km (~30.8 km w/ Lalru spur, 6-lane)",
             "NHAI Bharatmala (₹1,641.66 Cr)",
-            "15 December was the reported target. Opening to traffic was unconfirmed as of 16 December 2026.",
+            "15 December was the reported target. Opening to traffic was unconfirmed as of 18 December 2026.",
             "Check the route with NHAI before relying on this bypass for travel via IT City.",
           ],
           [
@@ -369,7 +371,7 @@ export const infraAcquisitionGuide: Article = {
       question:
         "Did the Ambala–Mohali Greenfield Expressway (NH-205A) open by December 2026?",
       answer:
-        "The 31.23 km section between IT City Chowk and Kurali is open. Reports gave 15 December 2026 as a target for the 30 km section from Devinagar near Ambala to IT City Chowk. As of 16 December, we could not verify an NHAI notice confirming that traffic had started on that section.",
+        "The 31.23 km section between IT City Chowk and Kurali is open. Reports gave 15 December 2026 as a target for the 30 km section from Devinagar near Ambala to IT City Chowk. As of 18 December, we could not verify an NHAI notice confirming that traffic had started on that section.",
     },
     {
       question:

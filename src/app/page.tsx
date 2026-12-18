@@ -19,7 +19,7 @@ const whatsappText =
   "Hello Vedang Properties, I want help comparing property options in Mohali.";
 
 export const metadata: Metadata = {
-  title: "Property Consultants in Mohali",
+  title: { absolute: "Property Consultants in Mohali | Vedang Properties" },
   description:
     "Mohali property consultants for GMADA plots, luxury flats & commercial SCOs across Aerocity, IT City, Sectors 88–89, Kharar, Zirakpur & New Chandigarh.",
   alternates: {
@@ -311,11 +311,12 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionHeading
-              kicker="Locality maps"
-              title="Coverage across Mohali, Aerocity, IT City, and Tricity corridors"
-              copy="Each area is compared by access, budget fit, daily convenience, and the buyer's purpose. These maps help visitors quickly understand the local focus."
+              kicker="Area guides"
+              title="Explore Mohali and the Tricity by area"
+              copy="Compare neighbourhoods, plan a site visit and see what to check before choosing a plot, flat or commercial space."
             />
             <div className="flex flex-wrap gap-3">
+              <Link href="/areas" className="inline-flex min-h-12 items-center gap-2 rounded-md bg-[#10383a] px-5 font-semibold text-white hover:bg-[#205355]">All area guides <ArrowIcon /></Link>
               <Link
                 href="/master-plans"
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-md border-2 border-[#10383a] bg-[#f7f3e8] px-5 text-base font-semibold text-[#10383a] transition hover:bg-[#10383a] hover:text-white"

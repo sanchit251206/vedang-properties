@@ -1,6 +1,6 @@
 import type { NextRequest } from "next/server";
 import { webStories } from "@/data/webStories";
-import { absoluteUrl } from "@/data/seo";
+import { absoluteUrl, businessId } from "@/data/seo";
 
 function escapeHtml(value: string): string {
   return value
@@ -41,6 +41,12 @@ export async function GET(
   const jsonLd = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `${storyUrl}#article`,
+    url: storyUrl,
+    isPartOf: { "@type": "CollectionPage", "@id": absoluteUrl("/web-stories#collection"), url: absoluteUrl("/web-stories") },
+    isBasedOn: absoluteUrl(`/blog/${story.articleSlug}`),
+    isAccessibleForFree: true,
+    articleSection: story.category,
     headline: story.title,
     description: story.description,
     image: [posterPortraitUrl, posterSquareUrl, posterLandscapeUrl],
@@ -49,11 +55,13 @@ export async function GET(
     inLanguage: "en-IN",
     author: {
       "@type": "Organization",
+      "@id": businessId,
       name: "Vedang Properties",
-      url: absoluteUrl("/about"),
+      url: absoluteUrl("/"),
     },
     publisher: {
       "@type": "Organization",
+      "@id": businessId,
       name: "Vedang Properties",
       url: absoluteUrl("/"),
       logo: {
@@ -124,6 +132,7 @@ export async function GET(
   <meta name="robots" content="${localPreview ? "noindex" : "index, follow, max-image-preview:large"}">
   <meta name="author" content="Vedang Properties">
   <link rel="canonical" href="${escapeHtml(storyUrl)}">
+  <meta property="og:locale" content="en_IN">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Vedang Properties">
   <meta property="og:title" content="${escapeHtml(story.title)}">

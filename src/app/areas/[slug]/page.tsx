@@ -6,9 +6,10 @@ import { LeadForm } from "@/components/LeadForm";
 import { MapFacade } from "@/components/MapFacade";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { plansForArea } from "@/data/masterPlans";
 import { areaGuides } from "@/data/areas";
 import { contact } from "@/data/site";
-import { absoluteUrl, discoverRobotsMetadata } from "@/data/seo";
+import { absoluteUrl, businessId, discoverRobotsMetadata, websiteId, websiteSocial } from "@/data/seo";
 
 type AreaPageProps = {
   params: Promise<{ slug: string }>;
@@ -30,55 +31,17 @@ export async function generateMetadata({ params }: AreaPageProps): Promise<Metad
     title: area.metaTitle,
     description: area.metaDescription,
     robots: discoverRobotsMetadata,
-    keywords: [
-      area.title,
-      `${area.shortTitle} property consultant`,
-      `${area.shortTitle} property dealer`,
-      `${area.shortTitle} real estate consultant`,
-      `${area.shortTitle} metro schools connectivity`,
-      ...(area.slug === "zirakpur"
-        ? [
-            "aero city zirakpur",
-            "ready to move 3 BHK in Aero City Zirakpur",
-            "PR-7 Zirakpur flats",
-          ]
-        : area.slug === "aerotropolis-mohali"
-          ? [
-              "GMADA Aerotropolis Pockets A to I",
-              "Aerotropolis Mohali collector rate",
-              "Aerotropolis LOI plots Zirakpur Banur Road",
-            ]
-          : area.slug === "sectors-88-89-mohali"
-            ? [
-                "Sector 88 89 Mohali plots",
-                "Purab Premium Apartments Sector 88",
-                "Hero Homes Sector 88 Mohali",
-              ]
-            : []),
-      "property consultants in Mohali",
-    ],
+    keywords: null,
     alternates: {
       canonical: `/areas/${area.slug}`,
     },
-    openGraph: {
-      title: `${area.metaTitle} | Vedang Properties`,
-      description: area.metaDescription,
-      url: absoluteUrl(`/areas/${area.slug}`),
-      images: [
-        {
-          url: absoluteUrl(area.image),
-          width: 1400,
-          height: 933,
-          alt: area.imageAlt,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${area.metaTitle} | Vedang Properties`,
-      description: area.metaDescription,
-      images: [absoluteUrl(area.image)],
-    },
+    ...websiteSocial(
+      `/areas/${area.slug}`,
+      area.metaTitle,
+      area.metaDescription,
+      area.image,
+      area.imageAlt,
+    ),
   };
 }
 
@@ -94,6 +57,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
     `Hello Vedang Properties, I want guidance about property in ${area.shortTitle}.`,
   )}`;
 
+  const plans = plansForArea(area.slug);
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -103,9 +67,20 @@ export default async function AreaPage({ params }: AreaPageProps) {
         url: absoluteUrl(`/areas/${area.slug}`),
         name: area.metaTitle,
         description: area.metaDescription,
-        isPartOf: { "@id": `${absoluteUrl("/")}#website` },
-        about: { "@type": "Place", name: area.shortTitle },
-        primaryImageOfPage: absoluteUrl(area.image),
+        inLanguage: "en-IN",
+        isPartOf: { "@id": websiteId },
+        publisher: { "@id": businessId },
+        about: {
+          "@type": "Place",
+          name: area.shortTitle,
+          hasMap: area.mapUrl,
+          containedInPlace: { "@type": "AdministrativeArea", name: "Punjab, India" },
+        },
+        primaryImageOfPage: { "@type": "ImageObject", url: absoluteUrl(area.image), caption: area.imageAlt },
+        citation: [
+          ...area.sourceLinks.map(({ href }) => absoluteUrl(href)),
+          ...plans.map(({ pdfUrl }) => absoluteUrl(pdfUrl)),
+        ],
       },
       {
         "@type": "BreadcrumbList",
@@ -120,7 +95,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
             "@type": "ListItem",
             position: 2,
             name: "Areas",
-            item: absoluteUrl("/#areas"),
+            item: absoluteUrl("/areas"),
           },
           {
             "@type": "ListItem",
@@ -156,9 +131,9 @@ export default async function AreaPage({ params }: AreaPageProps) {
       <section className="bg-[#10383a] pb-14 text-white md:pb-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 md:px-8 lg:grid-cols-[1.05fr_0.95fr]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.08em] text-[#d6a74e]">
-              Mohali area guide
-            </p>
+            <Link href="/areas" className="inline-block py-2 font-semibold text-[#edc576] hover:underline">
+              ← All area guides
+            </Link>
             <h1 className="mt-4 max-w-3xl text-4xl font-semibold leading-tight md:text-6xl">
               {area.title}
             </h1>
@@ -197,6 +172,18 @@ export default async function AreaPage({ params }: AreaPageProps) {
         </div>
       </section>
 
+      <nav aria-label="In this area guide" className="border-t border-white/20 bg-[#10383a] text-white">
+        <div className="mx-auto flex max-w-7xl flex-wrap gap-x-6 px-5 py-2 font-semibold md:px-8">
+          <a className="py-3 hover:underline" href="#visit">Visit checklist</a>
+          <a className="py-3 hover:underline" href="#local-checks">Area notes</a>
+          {area.corridorAccess?.length ? (
+            <a className="py-3 hover:underline" href="#connections">Getting around</a>
+          ) : null}
+          <a className="py-3 hover:underline" href="#map">Map</a>
+          <a className="py-3 hover:underline" href="#questions">FAQs</a>
+        </div>
+      </nav>
+
       <section className="border-y border-slate-200 bg-[#eef3ed] py-10 md:py-12">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="max-w-3xl">
@@ -211,6 +198,15 @@ export default async function AreaPage({ params }: AreaPageProps) {
             </p>
           </div>
           <div className="mt-6 flex flex-wrap gap-3">
+            {plans.map((plan) => (
+              <a
+                key={plan.id}
+                href={plan.pdfUrl}
+                className="inline-flex min-h-11 items-center rounded-md bg-[#10383a] px-4 py-2 text-sm font-semibold text-white hover:underline"
+              >
+                {plan.shortTitle} (PDF)
+              </a>
+            ))}
             {area.sourceLinks.map((source) => (
               <a
                 key={source.href}
@@ -226,7 +222,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
         </div>
       </section>
 
-      <section className="py-14 md:py-20">
+      <section id="visit" className="scroll-mt-20 py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 md:px-8 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
@@ -261,7 +257,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
             <h2 className="mt-3 text-2xl font-semibold text-[#10383a]">
               Questions worth asking
             </h2>
-            <ul className="mt-5 grid gap-4 text-sm leading-6 text-slate-600">
+            <ul className="mt-5 grid gap-4 text-base leading-7 text-slate-700">
               {area.buyerChecks.map((check) => (
                 <li key={check} className="flex gap-3">
                   <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#b85f45]" />
@@ -281,15 +277,15 @@ export default async function AreaPage({ params }: AreaPageProps) {
         </div>
       </section>
 
-      <section className="bg-[#f7f3e8] py-14 md:py-20">
+      <section id="local-checks" className="scroll-mt-20 bg-[#f7f3e8] py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
             Detailed area notes
           </p>
           <h2 className="mt-3 max-w-3xl text-3xl font-semibold md:text-4xl">
-            How to compare {area.shortTitle} property with more clarity
+            Comparing properties in {area.shortTitle}
           </h2>
-          <div className="mt-9 grid gap-5 lg:grid-cols-3">
+          <div className="mt-9 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {area.detailSections.map((section) => (
               <article
                 key={section.heading}
@@ -298,13 +294,13 @@ export default async function AreaPage({ params }: AreaPageProps) {
                 <h3 className="text-xl font-semibold text-[#10383a]">
                   {section.heading}
                 </h3>
-                <div className="mt-4 grid gap-4 text-sm leading-7 text-slate-600">
+                <div className="mt-4 grid gap-4 text-base leading-7 text-slate-700">
                   {section.paragraphs.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>
                   ))}
                 </div>
                 {section.bullets ? (
-                  <ul className="mt-5 grid gap-3 text-sm leading-6 text-slate-600">
+                  <ul className="mt-5 grid gap-3 text-base leading-7 text-slate-700">
                     {section.bullets.map((bullet) => (
                       <li key={bullet} className="flex gap-3">
                         <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#b85f45]" />
@@ -320,7 +316,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
       </section>
 
       {area.corridorAccess && area.corridorAccess.length > 0 ? (
-        <section className="border-t border-slate-200 bg-white py-14 md:py-16">
+        <section id="connections" className="scroll-mt-20 border-t border-slate-200 bg-white py-14 md:py-16">
           <div className="mx-auto max-w-7xl px-5 md:px-8">
             <div className="max-w-3xl">
               <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">
@@ -330,10 +326,9 @@ export default async function AreaPage({ params }: AreaPageProps) {
                 Roads, Airport, Proposed Metro &amp; Social Infrastructure around{" "}
                 {area.shortTitle}
               </h2>
-              <p className="mt-3 text-sm leading-6 text-slate-600">
-                Highways, hospitals, and schools listed below operate on the ground today;
-                planned Chandigarh Tricity Metro / MRTS corridors reflect RITES DPR alignments
-                awaiting Union Cabinet sanction prior to construction.
+              <p className="mt-3 text-base leading-7 text-slate-700">
+                Plan a trial journey from the property. Check current routes and opening hours,
+                and leave proposed metro services out of your commute estimate.
               </p>
             </div>
 
@@ -349,7 +344,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
                   <h3 className="mt-1.5 text-lg font-bold text-[#10383a]">
                     {item.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-6 text-slate-700">{item.detail}</p>
+                  <p className="mt-2 text-base leading-7 text-slate-700">{item.detail}</p>
                 </article>
               ))}
             </div>
@@ -371,7 +366,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
         </section>
       ) : null}
 
-      <section className="bg-white py-14 md:py-20">
+      <section id="map" className="scroll-mt-20 bg-white py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
@@ -401,7 +396,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
               aspectRatio="aspect-[16/7]"
             />
             <div className="flex flex-col gap-3 p-5 sm:flex-row sm:items-center sm:justify-between">
-              <p className="text-sm leading-6 text-slate-600">
+              <p className="text-base leading-7 text-slate-700">
                 Map area: {area.mapQuery}. Confirm the exact property address before travelling.
               </p>
               <a
@@ -417,7 +412,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
         </div>
       </section>
 
-      <section className="py-14 md:py-20">
+      <section id="questions" className="scroll-mt-20 py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 md:px-8 lg:grid-cols-[1fr_0.85fr]">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.08em] text-clay">

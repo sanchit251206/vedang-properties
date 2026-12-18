@@ -1,3 +1,4 @@
+import { updates } from "./decemberGuides";
 import type { Article } from "./site";
 
 export const ecoCityNewChandigarhGuide: Article = {
@@ -13,7 +14,7 @@ export const ecoCityNewChandigarhGuide: Article = {
   excerpt:
     "Ground-verified 2026–2027 reference to New Chandigarh (Mullanpur LPA) and GMADA Eco City 1, 2, 2 Extension, 3 & 4: download 5 official D.T.P. vector layout maps, examine exact plot tables (50 to 2,000 sq yd), ₹60,000/sq yd Majri collector rates, MediCity & PCA Stadium hubs, and PLPA legal checks.",
   date: "05 Dec 2026",
-  updatedDate: "05 Dec 2026",
+  updatedDate: "18 Dec 2026",
   author: "Vedang Properties",
   webStorySlug: "new-chandigarh-eco-city-maps-guide",
   readTime: "16 min read",
@@ -38,6 +39,7 @@ export const ecoCityNewChandigarhGuide: Article = {
     "Under Sub-Tehsil Majri Collector Rates in force for 2026, Eco City 1 & 2 and DLF carry a ₹60,000/sq yd residential collector floor (+50%), Omaxe & Manohar sit at ₹45,000/sq yd, and PR-4/PR-7 main road tracts carry ₹3.00 Cr/acre.",
   ],
   sections: [
+    updates.eco,
     {
       heading:
         "Executive Master Plan Snapshot: Sectors 1–27, Road Grid & Approved Townships",

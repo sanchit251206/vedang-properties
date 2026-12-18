@@ -1,3 +1,4 @@
+import { updates } from "./decemberGuides";
 import type { Article } from "./site";
 
 export const collectorRateAndTaxGuide: Article = {
@@ -13,7 +14,7 @@ export const collectorRateAndTaxGuide: Article = {
   excerpt:
     "Comprehensive statutory guide pairing official Deputy Commissioner S.A.S. Nagar (Tehsil Mohali) Collector Rates in force for 2026 with MC Mohali Property Tax calculation rules, 125 sq yd exemptions, early-bird rebates vs OTS schemes, and mSeva / e-Nigam online receipts.",
   date: "05 Dec 2026",
-  updatedDate: "05 Dec 2026",
+  updatedDate: "18 Dec 2026",
   author: "Vedang Properties",
   readTime: "15 min read",
   image: "/images/mohali-collector-rate-property-tax-hero.jpg",
@@ -37,6 +38,7 @@ export const collectorRateAndTaxGuide: Article = {
     "Self-occupied single-storey houses up to 125 sq yd (5 Marla) and flats under 500 sq ft are exempt; verify active UPID demands, 10% early-payment rebates, or past OTS notifications directly on mseva.lgpunjab.gov.in or e-nigam.punjab.gov.in.",
   ],
   sections: [
+    updates.tax,
     {
       heading:
         "Official 2026 Framework: DC Order No. 1550, June 2026 Addendums & Section 47-A Rules",

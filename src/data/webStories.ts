@@ -1,3 +1,4 @@
+import { decemberStories } from "./decemberStories";
 export type WebStorySlide = {
   id: string;
   kicker: string;
@@ -32,6 +33,7 @@ const commercialPoster = "/images/web-story-pre-leased-commercial";
 const itCityPoster = "/images/web-story-gmada-it-city";
 
 export const webStories: WebStory[] = [
+  ...decemberStories,
   {
     slug: "mohali-december-2026-infrastructure-sia-metro",
     articleSlug:
@@ -41,7 +43,7 @@ export const webStories: WebStory[] = [
       "A December 2026 guide to NH-205A, the airport link, the 62-acre Aerotropolis study and the proposed Tricity Metro.",
     category: "Market News",
     date: "2026-12-16",
-    updatedDate: "2026-12-16",
+    updatedDate: "2026-12-18",
     poster: infraDecPoster,
     largeText: true,
     ctaLabel: "Read the full Mohali guide",
@@ -63,7 +65,7 @@ export const webStories: WebStory[] = [
         kicker: "NH-205A",
         headline: "IT City to Kurali is open",
         summary:
-          "15 December was the target for the Ambala section. As of 16 December, we could not confirm it had opened.",
+          "15 December was the target for the Ambala section. As of 18 December, we could not confirm it had opened.",
         image: "/images/zirakpur-pr7-kharar-corridor-hero.jpg",
         imageAlt: "Divided road lined with apartment buildings and trees",
         imageWidth: 1376,

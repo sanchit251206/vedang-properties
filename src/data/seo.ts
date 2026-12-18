@@ -6,24 +6,23 @@ const normalizeSiteUrl = (value?: string) => {
   return value.startsWith("http") ? value : `https://${value}`;
 };
 
-export const siteUrl =
+export const siteUrl = new URL(
   normalizeSiteUrl(process.env.NEXT_PUBLIC_SITE_URL) ??
   normalizeSiteUrl(process.env.VERCEL_PROJECT_PRODUCTION_URL) ??
-  normalizeSiteUrl(process.env.VERCEL_URL) ??
-  "https://vedangproperties.in";
+  "https://vedangproperties.in",
+).origin;
 
 export const absoluteUrl = (path: string) => new URL(path, siteUrl).toString();
+export const businessId = absoluteUrl("/#localbusiness");
+export const websiteId = absoluteUrl("/#website");
 
-export function policyMetadata(path: string, title: string, description: string) {
+export function websiteSocial(path: string, title: string, description: string, image: string, alt: string) {
   const social = {
     title: `${title} | Vedang Properties`,
     description,
-    images: [{ url: absoluteUrl("/images/vedang-logo-card.png"), alt: "Vedang Properties Mohali" }],
+    images: [{ url: absoluteUrl(image), alt }],
   };
   return {
-    title,
-    description,
-    alternates: { canonical: path },
     openGraph: {
       ...social,
       url: absoluteUrl(path),
@@ -32,6 +31,15 @@ export function policyMetadata(path: string, title: string, description: string)
       type: "website" as const,
     },
     twitter: { ...social, card: "summary_large_image" as const },
+  };
+}
+
+export function policyMetadata(path: string, title: string, description: string) {
+  return {
+    title,
+    description,
+    alternates: { canonical: path },
+    ...websiteSocial(path, title, description, "/images/vedang-logo-card.png", "Vedang Properties Mohali"),
   };
 }
 

@@ -1,3 +1,4 @@
+import { updates } from "./decemberGuides";
 import type { Article } from "./site";
 import { registrySources } from "./propertyRegistry";
 
@@ -294,7 +295,8 @@ export const upgradedMarketSellerGuides: Article[] = [
     excerpt:
       "Pick the right Greater Mohali corridor with zero bias: compare all five Tricity growth belts by exact budget tier (₹40L to ₹5 Cr+), GMADA planning vs private MC colonies, DC Collector floors, rental yields, and active 2026 road/bypass realities.",
     date: "19 Jun 2026",
-    updatedDate: "08 Dec 2026",
+    updatedDate: "18 Dec 2026",
+    webStorySlug: "aerocity-it-city-aerotropolis",
     author: baseAuthor,
     readTime: "16 min read",
     image: "/images/blog-document-checks.jpg",
@@ -343,6 +345,7 @@ export const upgradedMarketSellerGuides: Article[] = [
       href: "https://www.google.com/maps/search/?api=1&query=Aerocity+IT+City+Zirakpur+Kharar+Mohali",
     },
     sections: [
+      updates.compare,
       {
         heading:
           "1. Side-by-Side Comparison Matrix Across 5 Greater Mohali Corridors",

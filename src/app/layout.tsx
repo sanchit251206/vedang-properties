@@ -11,6 +11,9 @@ import {
   discoverRobotsMetadata,
   rssFeedAlternateTypes,
   siteUrl,
+  websiteSocial,
+  websiteId,
+  businessId,
 } from "@/data/seo";
 import "./globals.css";
 
@@ -40,7 +43,7 @@ export const viewport: Viewport = {
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
-  "@id": `${siteUrl}/#localbusiness`,
+  "@id": businessId,
   name: "Vedang Properties",
   description:
     "Vedang Properties is a Mohali real estate advisory and property consultant helping buyers, sellers, and investors compare residential, plot, and commercial property options across Mohali and Tricity.",
@@ -79,20 +82,14 @@ const localBusinessJsonLd = {
     areaServed: "IN",
     availableLanguage: ["English", "Hindi", "Punjabi"],
   },
-  sameAs: Array.from(
-    new Set(
-      [
-        contact.googleProfileUrl,
-        contact.googleMapsUrl,
-        contact.googleDirectionsUrl,
-        `https://wa.me/${contact.whatsapp}`,
-      ].filter((item): item is string => Boolean(item)),
-    ),
-  ),
+  sameAs: [contact.googleProfileUrl],
   areaServed: [
     "Mohali",
     "Aerocity Mohali",
     "IT City Mohali",
+    "Airport Road, Mohali",
+    "Aerotropolis, Mohali",
+    "Sectors 88 and 89, Mohali",
     "Kharar",
     "Zirakpur",
     "New Chandigarh",
@@ -144,42 +141,26 @@ export const metadata: Metadata = {
   alternates: {
     types: rssFeedAlternateTypes,
   },
-  openGraph: {
-    title: "Property Consultants in Mohali | Vedang Properties",
-    description:
-      "Local Mohali property consultants for residential homes, plots, commercial property, buyer & seller guidance across Tricity.",
-    url: siteUrl,
-    siteName: "Vedang Properties",
-    images: [
-      {
-        url: absoluteUrl("/images/vedang-logo-card.png"),
-        width: 1200,
-        height: 630,
-        alt: "Vedang Properties Mohali",
-      },
-    ],
-    locale: "en_IN",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Property Consultants in Mohali | Vedang Properties",
-    description:
-      "Compare property options across Mohali, Aerocity, IT City, Kharar, Zirakpur, and New Chandigarh.",
-    images: [absoluteUrl("/images/vedang-logo-card.png")],
-  },
+  ...websiteSocial(
+    "/",
+    "Property Consultants in Mohali",
+    "Compare homes, plots and commercial property in Aerocity, IT City, Kharar, Zirakpur and New Chandigarh with local advisors in Mohali.",
+    "/images/vedang-properties-areas-we-serve-landscape.webp",
+    "Mohali and the surrounding areas served by Vedang Properties",
+  ),
 };
 
 const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": `${siteUrl}/#website`,
+  "@id": websiteId,
+  inLanguage: "en-IN",
   url: siteUrl,
   name: "Vedang Properties",
   description:
     "Property consultants in Mohali for residential homes, plots, commercial property, and buyer/seller guidance.",
   publisher: {
-    "@id": `${siteUrl}/#localbusiness`,
+    "@id": businessId,
   },
 };
 

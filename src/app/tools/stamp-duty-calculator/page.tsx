@@ -5,10 +5,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { StampDutyCalculator } from "@/components/StampDutyCalculator";
 import { calculateSaleFees, registrySources } from "@/data/propertyRegistry";
-import {
-  absoluteUrl,
-  discoverRobotsMetadata,
-} from "@/data/seo";
+import { absoluteUrl, discoverRobotsMetadata, websiteSocial } from "@/data/seo";
 
 export const metadata: Metadata = {
   title: "Punjab Stamp Duty and Registry Fee Calculator",
@@ -18,13 +15,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/tools/stamp-duty-calculator",
   },
-  openGraph: {
-    title: "Punjab Stamp Duty and Registry Fee Calculator | Vedang Properties",
-    description:
-      "Estimate Punjab registry charges, property purchase TDS, and GMADA transfer fees.",
-    url: "/tools/stamp-duty-calculator",
-    images: [absoluteUrl("/images/mohali-collector-rate-property-tax-hero.jpg")],
-  },
+  ...websiteSocial(
+    "/tools/stamp-duty-calculator",
+    "Punjab Stamp Duty and Registry Fee Calculator",
+    "Estimate Punjab registry charges, property purchase TDS and GMADA transfer fees.",
+    "/images/mohali-collector-rate-property-tax-hero.jpg",
+    "Punjab property registration and collector rates",
+  ),
 };
 
 const calculatorFaqs = [

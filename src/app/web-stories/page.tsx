@@ -4,36 +4,26 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { webStories } from "@/data/webStories";
-import {
-  absoluteUrl,
-  coreSeoKeywords,
-  discoverRobotsMetadata,
-  rssFeedAlternateTypes,
-} from "@/data/seo";
+import { absoluteUrl, businessId, websiteId, coreSeoKeywords, discoverRobotsMetadata, rssFeedAlternateTypes, websiteSocial } from "@/data/seo";
+
+const storyDescription =
+  "Explore Mohali and Tricity property in short visual guides covering Eco City 3, Aerotropolis plots, IT City charges, documents and local transport routes.";
 
 export const metadata: Metadata = {
   title: "Mohali & Tricity Real Estate Web Stories",
-  description:
-    "Visual Web Stories covering Dec 2026 Mohali expressway & Aerotropolis SIA updates, Zirakpur PR-7 & Kharar Sector 115, New Chandigarh Eco City 1–4, Sectors 88–89 maps, IT City plots & SCO rental yields.",
+  description: storyDescription,
   alternates: {
     canonical: "/web-stories",
     types: rssFeedAlternateTypes,
   },
   robots: discoverRobotsMetadata,
-  openGraph: {
-    title: "Mohali & Tricity Real Estate Web Stories | Vedang Properties",
-    description:
-      "Visual Web Stories covering Dec 2026 Mohali infrastructure & SIA updates, Zirakpur PR-7 & Kharar Sector 115, New Chandigarh Eco City 1–4, Sectors 88–89 maps, IT City plots & SCO rental yields.",
-    url: "/web-stories",
-    images: [absoluteUrl(`${webStories[0].poster}-landscape.jpg`)],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Mohali & Tricity Real Estate Web Stories | Vedang Properties",
-    description:
-      "Visual Web Stories covering Dec 2026 Mohali expressway & SIA updates, Zirakpur PR-7, Kharar Sec 115, New Chandigarh, Sectors 88–89 & IT City Mohali.",
-    images: [absoluteUrl(`${webStories[0].poster}-landscape.jpg`)],
-  },
+  ...websiteSocial(
+    "/web-stories",
+    "Mohali & Tricity Real Estate Web Stories",
+    storyDescription,
+    `${webStories[0].poster}-landscape.jpg`,
+    webStories[0].slides[0].imageAlt,
+  ),
   keywords: [
     ...coreSeoKeywords,
     "Mohali real estate web stories",
@@ -51,13 +41,21 @@ export default function WebStoriesPage() {
         "@type": "CollectionPage",
         "@id": `${pageUrl}#collection`,
         name: "Mohali Real Estate Visual Web Stories | Vedang Properties",
-        description:
-          "Tap-through visual real estate stories for Mohali property buyers, investors, and NRIs by Vedang Properties.",
+        description: storyDescription,
         url: pageUrl,
-        publisher: {
-          "@type": "Organization",
-          name: "Vedang Properties",
-          url: absoluteUrl("/"),
+        isPartOf: { "@id": websiteId },
+        publisher: { "@id": businessId },
+        inLanguage: "en-IN",
+        mainEntity: {
+          "@type": "ItemList",
+          numberOfItems: webStories.length,
+          itemListElement: webStories.map((story, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            name: story.title,
+            url: absoluteUrl(`/web-stories/${story.slug}`),
+            image: absoluteUrl(`${story.poster}.jpg`),
+          })),
         },
       },
       {
@@ -100,7 +98,7 @@ export default function WebStoriesPage() {
             Mohali property Web Stories
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-7 text-white/80 md:text-lg">
-            Tap through plot maps, site-visit checks, and commercial lease comparisons.
+            Explore GMADA deadlines, plot documents, area comparisons and property checks in short visual guides.
           </p>
           <Link
             href="/blog"
@@ -113,7 +111,7 @@ export default function WebStoriesPage() {
 
       <section className="py-14 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-6 px-5 sm:grid-cols-2 lg:grid-cols-3 md:px-8">
-          {webStories.map((story) => (
+          {webStories.map((story, index) => (
             <article
               key={story.slug}
               className="group flex flex-col overflow-hidden rounded-xl border border-black/10 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl"
@@ -124,14 +122,15 @@ export default function WebStoriesPage() {
               >
                 <Image
                   src={`${story.poster}.jpg`}
-                  alt=""
+                  alt={story.slides[0].imageAlt}
+                  preload={index === 0}
                   fill
                   className="object-cover transition duration-500 group-hover:scale-105"
                   sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#091f21] via-[#091f21]/30 to-transparent" />
                 <div className="absolute top-4 left-4 flex items-center gap-2">
-                  <span className="rounded-full bg-[#10383a]/90 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#d6a74e] ring-1 ring-[#d6a74e]/40">
+                  <span className="rounded-full bg-[#10383a]/90 px-3 py-1 text-sm font-bold uppercase tracking-wider text-[#d6a74e] ring-1 ring-[#d6a74e]/40">
                     {story.category}
                   </span>
                 </div>

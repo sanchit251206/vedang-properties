@@ -7,11 +7,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { serviceGuides } from "@/data/services";
 import { contact } from "@/data/site";
-import {
-  absoluteUrl,
-  coreSeoKeywords,
-  discoverRobotsMetadata,
-} from "@/data/seo";
+import { absoluteUrl, businessId, websiteId, coreSeoKeywords, discoverRobotsMetadata, websiteSocial } from "@/data/seo";
 
 type ServicePageProps = {
   params: Promise<{ serviceSlug: string }>;
@@ -43,25 +39,13 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
     alternates: {
       canonical: `/${service.slug}`,
     },
-    openGraph: {
-      title: `${service.metaTitle} | Vedang Properties`,
-      description: service.metaDescription,
-      url: absoluteUrl(`/${service.slug}`),
-      images: [
-        {
-          url: absoluteUrl(service.image),
-          width: 1200,
-          height: 800,
-          alt: service.imageAlt,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${service.metaTitle} | Vedang Properties`,
-      description: service.metaDescription,
-      images: [absoluteUrl(service.image)],
-    },
+    ...websiteSocial(
+      `/${service.slug}`,
+      service.metaTitle,
+      service.metaDescription,
+      service.image,
+      service.imageAlt,
+    ),
   };
 }
 
@@ -86,8 +70,11 @@ export default async function ServicePage({ params }: ServicePageProps) {
         url: absoluteUrl(`/${service.slug}`),
         name: service.metaTitle,
         description: service.metaDescription,
-        isPartOf: { "@id": `${absoluteUrl("/")}#website` },
-        primaryImageOfPage: absoluteUrl(service.image),
+        isPartOf: { "@id": websiteId },
+        mainEntity: { "@id": absoluteUrl(`/${service.slug}#service`) },
+        inLanguage: "en-IN",
+        publisher: { "@id": businessId },
+        primaryImageOfPage: { "@type": "ImageObject", url: absoluteUrl(service.image), caption: service.imageAlt },
       },
       {
         "@type": "Service",
@@ -96,7 +83,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
         serviceType: service.title,
         description: service.metaDescription,
         url: absoluteUrl(`/${service.slug}`),
-        provider: { "@id": `${absoluteUrl("/")}#localbusiness` },
+        provider: { "@id": businessId },
         areaServed: [
           "Mohali",
           "Aerocity Mohali",

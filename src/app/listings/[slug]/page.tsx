@@ -8,7 +8,7 @@ import { ListingsHeader } from "@/components/ListingsHeader";
 import { MapFacade } from "@/components/MapFacade";
 import { getListing, listings } from "@/data/listings";
 import { contact } from "@/data/site";
-import { absoluteUrl, discoverRobotsMetadata } from "@/data/seo";
+import { absoluteUrl, businessId, discoverRobotsMetadata, websiteId, websiteSocial } from "@/data/seo";
 
 type ListingPageProps = {
   params: Promise<{ slug: string }>;
@@ -53,18 +53,13 @@ export async function generateMetadata({
     description: seoDesc,
     robots: discoverRobotsMetadata,
     alternates: { canonical: `/listings/${listing.slug}` },
-    openGraph: {
-      title: `${cleanTitle} | Vedang Properties`,
-      description: seoDesc,
-      url: absoluteUrl(`/listings/${listing.slug}`),
-      images: [{ url: absoluteUrl(listing.image), alt: listing.imageAlt }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${cleanTitle} | Vedang Properties`,
-      description: seoDesc,
-      images: [absoluteUrl(listing.image)],
-    },
+    ...websiteSocial(
+      `/listings/${listing.slug}`,
+      cleanTitle,
+      seoDesc,
+      listing.image,
+      listing.imageAlt,
+    ),
   };
 }
 
@@ -130,21 +125,16 @@ export default async function ListingPage({ params }: ListingPageProps) {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebPage",
-        "@id": `${listingUrl}#webpage`,
-        url: listingUrl,
-        name: listing.title,
-        description: listing.summary,
-        primaryImageOfPage: absoluteUrl(listing.image),
-      },
-      {
         "@type": "RealEstateListing",
+        inLanguage: "en-IN",
+        isPartOf: { "@id": websiteId },
+        publisher: { "@id": businessId },
         "@id": `${listingUrl}#listing`,
         name: listing.title,
         description: listing.summary,
         url: listingUrl,
         image: absoluteUrl(listing.image),
-        category: listing.category,
+        about: listing.category,
         mainEntity: mainEntityNode,
         offers: {
           "@type": "Offer",
@@ -154,27 +144,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
             priceCurrency: "INR",
             description: listing.priceNote || listing.price,
           },
-          seller: {
-            "@type": "RealEstateAgent",
-            name: "Vedang Properties",
-            url: absoluteUrl("/"),
-            telephone: contact.tel,
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "171, MCC - 2, GMADA Aerocity",
-              addressLocality: "Sahibzada Ajit Singh Nagar",
-              addressRegion: "Punjab",
-              postalCode: "140306",
-              addressCountry: "IN",
-            },
-          },
-        },
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: listing.locality,
-          addressRegion: "Punjab",
-          addressCountry: "IN",
-          streetAddress: listing.location,
+          itemOffered: { "@id": `${listingUrl}#property` },
         },
       },
       {

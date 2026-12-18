@@ -294,7 +294,7 @@ export const masterPlans: MasterPlanItem[] = [
     guideHref:
       "/blog/gmada-sector-88-89-mohali-layout-map-pdf-purab-premium-plot-rates-guide",
     guideLabel: "Sectors 88–89 Rates & Purab Guide",
-    areaHref: "/areas/airport-road-mohali",
+    areaHref: "/areas/sectors-88-89-mohali",
     keywords: [
       "sector 88",
       "sector 89",
@@ -328,7 +328,7 @@ export const masterPlans: MasterPlanItem[] = [
     guideHref:
       "/blog/gmada-aerotropolis-mohali-pockets-a-d-land-pooling-investment-guide",
     guideLabel: "Aerotropolis & Zonal Plan Guide",
-    areaHref: "/areas/aerocity-mohali",
+    areaHref: "/areas/aerotropolis-mohali",
     keywords: [
       "sas nagar",
       "mohali master plan",
@@ -340,3 +340,7 @@ export const masterPlans: MasterPlanItem[] = [
     ],
   },
 ];
+
+export function plansForArea(slug: string) {
+  return masterPlans.filter((plan) => plan.areaHref === `/areas/${slug}`);
+}

@@ -11,7 +11,7 @@ import {
   articleDateTime,
   discoverRobotsMetadata,
   rssFeedAlternateTypes,
-  siteUrl,
+  businessId,
 } from "@/data/seo";
 
 type BlogArticlePageProps = {
@@ -151,7 +151,11 @@ export default async function BlogArticlePage({
       ? [nextGuide, ...relatedArticles.slice(0, 2)]
       : relatedArticles;
 
-  const citationUrls = (article.sources || []).map((source) => source.href);
+  const citationUrls = [...new Set(article.sources?.map(({ href }) => absoluteUrl(href)))];
+  const sections = article.sections.map((section, index) => ({
+    ...section,
+    id: `section-${index + 1}`,
+  }));
 
   const articleUrl = absoluteUrl(`/blog/${article.slug}`);
   const jsonLd = {
@@ -168,17 +172,25 @@ export default async function BlogArticlePage({
         datePublished: isoDate,
         dateModified: modifiedIsoDate,
         wordCount,
+        hasPart: sections.map(({ heading, id }) => ({
+          "@type": "WebPageElement",
+          name: heading,
+          url: `${articleUrl}#${id}`,
+        })),
+        ...(article.webStorySlug
+          ? { subjectOf: { "@type": "Article", url: absoluteUrl(`/web-stories/${article.webStorySlug}`) } }
+          : {}),
         inLanguage: "en-IN",
         isAccessibleForFree: true,
         author: {
           "@type": "Organization",
-          "@id": `${siteUrl}/#localbusiness`,
+          "@id": businessId,
           name: authorName,
-          url: absoluteUrl("/about"),
+          url: absoluteUrl("/"),
         },
         publisher: {
           "@type": "Organization",
-          "@id": `${siteUrl}/#localbusiness`,
+          "@id": businessId,
           name: "Vedang Properties",
           url: absoluteUrl("/"),
           logo: {
@@ -262,6 +274,8 @@ export default async function BlogArticlePage({
                 <time dateTime={isoDate}>{article.date}</time>
                 <span className="text-white/30">/</span>
                 <span>{article.readTime}</span>
+                <span className="text-white/30">/</span>
+                <Link href="/about" rel="author" className="hover:underline">{authorName}</Link>
               </div>
               <h1 className="mt-4 max-w-4xl text-4xl font-semibold leading-tight md:text-6xl">
                 {article.title}
@@ -302,8 +316,42 @@ export default async function BlogArticlePage({
           <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-5 md:px-8 lg:grid-cols-[minmax(0,760px)_320px]">
             <div className="min-w-0 rounded-lg border border-black/10 bg-white p-5 shadow-sm sm:p-6 md:p-8">
               <div className="grid min-w-0 grid-cols-1 gap-9">
-                {article.sections.map((section) => (
-                  <section key={section.heading} className="min-w-0">
+                {article.keyTakeaways && article.keyTakeaways.length > 0 ? (
+                  <div className="min-w-0 rounded-xl border border-[#d6a74e]/50 bg-gradient-to-br from-[#fdfbf4] to-[#f7f0dc] p-5 md:p-6">
+                    <h2 className="text-base font-bold text-[#10383a]">Key takeaways</h2>
+                    <ul className="mt-4 grid grid-cols-1 gap-2.5">
+                      {article.keyTakeaways.map((takeaway) => (
+                        <li key={takeaway} className="flex min-w-0 items-start gap-2.5">
+                          <span className="mt-0.5 shrink-0 text-[#10383a]">
+                            <CheckCircleIcon />
+                          </span>
+                          <span className="min-w-0 text-base leading-7 text-slate-900 [overflow-wrap:anywhere]">
+                            {takeaway}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
+
+                {sections.length >= 4 && (
+                  <details className="rounded-lg border border-slate-200 px-4">
+                    <summary className="cursor-pointer py-3 font-semibold text-[#10383a]">
+                      In this article
+                    </summary>
+                    <nav aria-label="Article contents" className="grid gap-1 pb-3">
+                      {sections.map(({ id, heading }) => (
+                        <a key={id} href={`#${id}`} className="py-2 text-[#10383a] underline underline-offset-4">
+                          {heading}
+                        </a>
+                      ))}
+                      {article.faqs?.length ? <a href="#faq" className="py-2 underline">Frequently asked questions</a> : null}
+                      {article.sources?.length ? <a href="#sources" className="py-2 underline">Sources and references</a> : null}
+                    </nav>
+                  </details>
+                )}
+                {sections.map((section) => (
+                  <section id={section.id} key={section.id} className="min-w-0 scroll-mt-24">
                     <h2 className="text-2xl font-bold text-[#10383a] [overflow-wrap:anywhere]">
                       {section.heading}
                     </h2>
@@ -637,24 +685,6 @@ export default async function BlogArticlePage({
               </div>
 
               <div className="mt-10 min-w-0 space-y-6 border-t border-slate-200/80 pt-8">
-                {article.keyTakeaways && article.keyTakeaways.length > 0 ? (
-                  <div className="min-w-0 rounded-xl border border-[#d6a74e]/50 bg-gradient-to-br from-[#fdfbf4] to-[#f7f0dc] p-5 md:p-6">
-                    <h2 className="text-base font-bold text-[#10383a]">Key takeaways</h2>
-                    <ul className="mt-4 grid grid-cols-1 gap-2.5">
-                      {article.keyTakeaways.map((takeaway) => (
-                        <li key={takeaway} className="flex min-w-0 items-start gap-2.5">
-                          <span className="mt-0.5 shrink-0 text-[#10383a]">
-                            <CheckCircleIcon />
-                          </span>
-                          <span className="min-w-0 text-sm leading-6 font-medium text-slate-900 [overflow-wrap:anywhere]">
-                            {takeaway}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ) : null}
-
                 <div className="flex min-w-0 items-start gap-3 rounded-xl border border-[#10383a]/15 bg-[#faf8f2] p-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#10383a] text-[#d6a74e]">
                     <VerifiedShieldIcon />
@@ -695,7 +725,7 @@ export default async function BlogArticlePage({
               </div>
 
               {article.faqs && article.faqs.length > 0 ? (
-                <section className="mt-10 min-w-0 border-t border-slate-200/80 pt-8">
+                <section id="faq" className="mt-10 min-w-0 scroll-mt-24 border-t border-slate-200/80 pt-8">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded bg-[#10383a] px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-[#d6a74e]">
                       Buyer FAQs
@@ -770,8 +800,8 @@ export default async function BlogArticlePage({
                 shortlist options and tell you what to verify before a visit.
               </p>
 
-              {article.sources ? (
-                <div className="mt-5 min-w-0 border-t border-slate-200 pt-5">
+              {article.sources?.length ? (
+                <div id="sources" className="mt-5 min-w-0 scroll-mt-24 border-t border-slate-200 pt-5">
                   <p className="text-sm font-semibold text-slate-900">
                     Sources and references
                   </p>
@@ -812,7 +842,7 @@ export default async function BlogArticlePage({
 
               <div className="mt-5 border-t border-slate-200 pt-5">
                 <p className="text-sm font-semibold text-slate-900">
-                  Vedang on Google
+                  Vedang Properties on Google
                 </p>
                 <div className="mt-3 grid gap-2">
                   <a

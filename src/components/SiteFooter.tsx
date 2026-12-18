@@ -125,6 +125,7 @@ export function SiteFooter() {
                   Property Listings
                 </Link>
               </li>
+              <li><Link href="/areas" className="transition hover:text-white">Area guides</Link></li>
               <li>
                 <Link href="/master-plans" className="transition hover:text-white">
                   Master Plans &amp; 9 Map PDFs
@@ -219,7 +220,7 @@ export function SiteFooter() {
 
       {/* Bottom Bar */}
       <div className="border-t border-white/10 bg-[#071d1f]">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-6 text-xs text-white/60 sm:flex-row md:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 pt-6 pb-24 text-xs text-white/60 sm:flex-row md:px-8 lg:py-6">
           <p>
             © {new Date().getFullYear()} Vedang Properties. All rights reserved.
           </p>

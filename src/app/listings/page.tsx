@@ -5,7 +5,7 @@ import { ListingsFooter } from "@/components/ListingsFooter";
 import { ListingsHeader } from "@/components/ListingsHeader";
 import { listings } from "@/data/listings";
 import { contact } from "@/data/site";
-import { absoluteUrl, discoverRobotsMetadata } from "@/data/seo";
+import { absoluteUrl, businessId, websiteId, discoverRobotsMetadata, websiteSocial } from "@/data/seo";
 
 export const metadata: Metadata = {
   title: "Property Listings in Mohali & Tricity",
@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     "Browse vetted flats, GMADA Aerocity & IT City plots, commercial office spaces, and land listings from Vedang Properties in Mohali & Tricity.",
   robots: discoverRobotsMetadata,
   alternates: { canonical: "/listings" },
-  openGraph: {
-    title: "Property Listings in Mohali & Tricity | Vedang Properties",
-    description:
-      "Current flats, plots, commercial offices, and land options with practical details, location context and direct enquiry support.",
-    url: "/listings",
-    images: [absoluteUrl("/images/listings/aerocity-e-block-300-sqyd-plot.webp")],
-  },
+  ...websiteSocial(
+    "/listings",
+    "Property Listings in Mohali & Tricity",
+    "Browse flats, plots, commercial offices and land in and around Mohali. Compare locations, sizes and asking prices before planning a visit.",
+    "/images/listings/aerocity-e-block-300-sqyd-plot.webp",
+    "Residential plot listing in Aerocity Block E, Mohali",
+  ),
 };
 
 export default function ListingsPage() {
@@ -30,6 +30,10 @@ export default function ListingsPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
+    "@id": absoluteUrl("/listings#collection"),
+    inLanguage: "en-IN",
+    publisher: { "@id": businessId },
+    isPartOf: { "@id": websiteId },
     name: "Property Listings in Mohali and Tricity",
     url: absoluteUrl("/listings"),
     description:
@@ -41,6 +45,7 @@ export default function ListingsPage() {
         "@type": "ListItem",
         position: index + 1,
         name: listing.title,
+        image: absoluteUrl(listing.image),
         url: absoluteUrl(`/listings/${listing.slug}`),
       })),
     },

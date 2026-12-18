@@ -4,7 +4,7 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { businessHours, contact } from "@/data/site";
-import { absoluteUrl, discoverRobotsMetadata } from "@/data/seo";
+import { absoluteUrl, businessId, websiteId, discoverRobotsMetadata, websiteSocial } from "@/data/seo";
 
 export const metadata: Metadata = {
   title: "About Our Aerocity & Mohali Realty Advisors",
@@ -14,20 +14,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/about",
   },
-  openGraph: {
-    title: "About Our Aerocity & Mohali Realty Advisors | Vedang Properties",
-    description:
-      "Ground-verified residential, GMADA plot, commercial & RERA-checked real estate advisory in Aerocity Mohali.",
-    url: "/about",
-    images: [absoluteUrl("/images/vedang-aerocity-advisory-desk.webp")],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "About Our Aerocity & Mohali Realty Advisors | Vedang Properties",
-    description:
-      "Ground-verified real estate advisory in Aerocity, Mohali and Chandigarh Tricity.",
-    images: [absoluteUrl("/images/vedang-aerocity-advisory-desk.webp")],
-  },
+  ...websiteSocial(
+    "/about",
+    "About Our Aerocity & Mohali Realty Advisors",
+    "Meet Vedang Properties in Aerocity, Mohali. Learn how the team helps buyers and owners compare plots, flats and commercial property across Tricity.",
+    "/images/vedang-aerocity-advisory-desk.webp",
+    "Vedang Properties real estate advisory desk in Aerocity",
+  ),
 };
 
 const values = [
@@ -93,28 +86,8 @@ export default function AboutPage() {
         name: "About Vedang Properties - Real Estate Consultants in Mohali",
         description:
           "About Vedang Properties, a trusted property consultancy based in Aerocity, Mohali, offering residential, commercial, and plot advisory.",
-        mainEntity: {
-          "@type": "RealEstateAgent",
-          name: "Vedang Properties",
-          telephone: contact.tel,
-          url: absoluteUrl("/"),
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "171, MCC - 2, GMADA Aerocity",
-            addressLocality: "Matran, Sahibzada Ajit Singh Nagar",
-            addressRegion: "Punjab",
-            postalCode: "140306",
-            addressCountry: "IN",
-          },
-          openingHoursSpecification: [
-            {
-              "@type": "OpeningHoursSpecification",
-              dayOfWeek: businessHours.days,
-              opens: businessHours.opens,
-              closes: businessHours.closes,
-            },
-          ],
-        },
+        isPartOf: { "@id": websiteId },
+        mainEntity: { "@id": businessId },
       },
       {
         "@type": "BreadcrumbList",

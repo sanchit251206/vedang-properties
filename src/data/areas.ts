@@ -43,18 +43,17 @@ export type AreaGuide = {
 export const areaGuides: AreaGuide[] = [
   {
     slug: "aerocity-mohali",
-    title: "Property consultant in Aerocity Mohali",
+    title: "Aerocity Mohali property guide",
     shortTitle: "Aerocity",
-    metaTitle: "Property Consultant in Aerocity Mohali",
+    metaTitle: "Aerocity Mohali Guide to Plots & Blocks A–J",
     metaDescription:
-      "Compare homes, plots, and commercial property in Aerocity Mohali with practical local guidance from Vedang Properties.",
+      "Compare Aerocity blocks A–J, check a numbered plot against the layout and see how to assess access to Airport Road, parking and shops near MCC 2.",
     image: "/images/area-aerocity.jpg",
     imageAlt: "Modern residential house exterior for an Aerocity Mohali area guide",
     mapImage: "/images/map-aerocity-2027.webp",
-    copy:
-      "Airport-side residential and commercial options with access to MCC 2 and nearby sectors.",
+    copy: "Compare a numbered plot, an independent floor and a shop near MCC 2. Check how the block connects to Airport Road.",
     intro:
-      "Aerocity Mohali is a useful starting point for buyers comparing airport-side living, plots, independent homes, and commercial options. The right choice depends on the exact pocket, approach road, property type, and whether the requirement is for self-use, rental, or longer-term holding.",
+      "An Aerocity address tells you little about where you will turn off Airport Road or park after work. Start with the block and street, then compare the layout, the approach from both directions and the services outside the gate.",
     localContext:
       "Use the map and a real site visit together. The experience can change between internal roads, main corridors, and developing pockets, so a location pin alone should not be treated as a complete property assessment.",
     mapQuery: "Aerocity Mohali",
@@ -107,6 +106,10 @@ export const areaGuides: AreaGuide[] = [
     ],
     quickLinks: [
       {
+        label: "Aerotropolis Pocket H and Aerocity Block H",
+        href: "/blog/aerotropolis-block-h-loi-price-check",
+      },
+      {
         label: "300 sq yd Plot in Aerocity E Block (Listing)",
         href: "/listings/aerocity-e-block-300-sqyd-resale-plot",
       },
@@ -124,6 +127,27 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     detailSections: [
+      {
+        heading: "Trace an E Block plot from the plan to the street",
+        paragraphs: [
+          "For a 300 sq yd plot, write down the block, number, frontage and depth shown on the numbered layout. Find the nearest junction and two neighbouring plot numbers before visiting. A neighbouring boundary wall can be a useful landmark, but it cannot settle the dimensions of the site.",
+          "Walk from the junction to the frontage. Mark the drain, utility boxes and any change in street level on your sketch. If a corner premium is included, ask which two roads border the plot and locate each on the drawing.",
+        ],
+      },
+      {
+        heading: "Try the route that you will actually drive",
+        paragraphs: [
+          "Drive from the block towards your usual destination, then come back from the opposite direction. Include the service lane, median openings and the turn into the residential street. A short straight-line distance to Airport Road can hide a lengthy return loop.",
+          "For an independent floor, test the assigned parking space with the other bays occupied. Check whether a second car would have to move before yours can leave. Walk from the space to the entrance with the lift switched out of your route.",
+        ],
+      },
+      {
+        heading: "Compare two shopfronts near MCC 2",
+        paragraphs: [
+          "Stand where a customer first sees the sign, then follow the legal route to a parking bay. Repeat this on foot from the other side of the market. Check whether established businesses draw visitors past the premises or towards a different entrance.",
+          "Request a written breakdown of the rent, maintenance, signage costs, deposit and fit-out period. Ask the owner to identify which uses the premises can accommodate before paying for a design or kitchen plan.",
+        ],
+      },
       {
         heading: "Who may find Aerocity useful",
         paragraphs: [
@@ -167,6 +191,16 @@ export const areaGuides: AreaGuide[] = [
     ],
     faqs: [
       {
+        question: "How do I check a park-facing claim in Aerocity?",
+        answer:
+          "Find the adjoining land use on the latest approved layout. An empty plot can look like a green strip during a visit. Confirm which side of the home actually faces the designated park.",
+      },
+      {
+        question: "Can an Aerotropolis offer be compared with an Aerocity resale?",
+        answer:
+          "First match the documents. A numbered site in Aerocity and a land pooling entitlement in Aerotropolis can differ in transfer conditions, access and availability for possession. Compare properties at the same stage.",
+      },
+      {
         question: "Can Vedang Properties help me find property in Aerocity Mohali?",
         answer:
           "Vedang Properties can discuss your budget, purpose, property type, and preferred pocket, then help compare relevant options and arrange a site visit where suitable.",
@@ -180,18 +214,17 @@ export const areaGuides: AreaGuide[] = [
   },
   {
     slug: "it-city-mohali",
-    title: "Property consultant in IT City Mohali",
+    title: "IT City Mohali property guide",
     shortTitle: "IT City",
-    metaTitle: "Property Consultant in IT City Mohali",
+    metaTitle: "IT City Mohali Guide to Plots & Sectors",
     metaDescription:
-      "Explore residential, plot, and commercial property questions in IT City Mohali with a practical area guide from Vedang Properties.",
+      "Use the IT City sector plan to check a plot or office in Mohali. Compare access, permitted use and the documents to ask for before a site visit.",
     image: "/images/area-it-city.jpg",
     imageAlt: "Modern commercial building exterior for an IT City Mohali area guide",
     mapImage: "/images/map-it-city.webp",
-    copy:
-      "A newer-sector context for buyers comparing work access, residential use, and longer-horizon decisions.",
+    copy: "Check sector numbers, campus access and permitted use before comparing residential sites with offices.",
     intro:
-      "IT City Mohali is commonly considered by people comparing newer-sector surroundings, work access, residential options, and future usability. Buyers should judge the exact property and the current on-ground context separately from broad locality descriptions.",
+      "A residential plot in Sector 83-A and an office marketed near Sector 83 answer different needs. Match the sector suffix and land use on the paperwork, then test the journey to the workplace or campus gate you use most.",
     localContext:
       "Check the route at the time you expect to travel, along with nearby services, construction activity, road access, and how comfortable the location feels for the intended daily routine.",
     mapQuery: "IT City Mohali",
@@ -244,6 +277,10 @@ export const areaGuides: AreaGuide[] = [
     ],
     quickLinks: [
       {
+        label: "Check office documents before a visit",
+        href: "/blog/commercial-property-mohali-visit-checks",
+      },
+      {
         label: "Dec 2026 Infra Update: NH-205A Expressway & Airport Link",
         href: "/blog/mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide",
       },
@@ -261,6 +298,27 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     detailSections: [
+      {
+        heading: "Read the sector suffix first",
+        paragraphs: [
+          "Copy the sector exactly from the allotment or lease document, including any letter after the number. On the layout, find the intended use of the site and the road from which it takes access. A sales address that mentions a nearby institution is only a starting point.",
+          "If an agent describes a building as suitable for a clinic, office or shop, request written evidence for that use. Check the actual entrance, visitor parking and access outside normal office hours.",
+        ],
+      },
+      {
+        heading: "Test a working day near the campuses",
+        paragraphs: [
+          "For a home near Plaksha University or an IT office, mark the entrance open to your household on a weekday. Time the trip from your parking space to that gate. Check the journey home after the evening shift as well.",
+          "If you plan to rent the property out, walk to the nearest everyday shops and locate a safe cab pickup point. Check mobile reception inside the bedrooms and ask which internet providers already serve that street.",
+        ],
+      },
+      {
+        heading: "Compare usable office space and running costs",
+        paragraphs: [
+          "Ask for a dimensioned floor plan, the area used to calculate rent and the space that remains after corridors, shafts and common areas. Sketch your desks and meeting rooms before comparing the rent per square foot.",
+          "For each offer, add monthly maintenance, parking, backup electricity and after-hours cooling. Record the deposit and fit-out spend separately. Ask who maintains the lift and what happens to access when the main lobby closes.",
+        ],
+      },
       {
         heading: "Who may compare IT City",
         paragraphs: [
@@ -304,6 +362,16 @@ export const areaGuides: AreaGuide[] = [
     ],
     faqs: [
       {
+        question: "What should I ask about an enhancement demand?",
+        answer:
+          "Request a current ledger for the exact property and any revised demand letter. Ask the estate office which amount is still due and whether the particular service you need is affected.",
+      },
+      {
+        question: "How can I compare two IT City office leases?",
+        answer:
+          "Use the same number of workstations and parking bays in both estimates. For each space, compare the monthly occupancy cost per usable workstation and the one-time cost of moving in.",
+      },
+      {
         question: "Is IT City Mohali suitable for every buyer?",
         answer:
           "No single area suits every requirement. IT City should be compared by purpose, budget, commute, current services, property type, and expected holding period.",
@@ -317,18 +385,17 @@ export const areaGuides: AreaGuide[] = [
   },
   {
     slug: "airport-road-mohali",
-    title: "Property consultant for Airport Road Mohali",
+    title: "Airport Road Mohali property guide",
     shortTitle: "Airport Road",
-    metaTitle: "Property Consultant for Airport Road Mohali",
+    metaTitle: "Airport Road Mohali Guide to PR-7",
     metaDescription:
-      "Compare property options along Airport Road Mohali with practical guidance for homes, plots, and commercial property from Vedang Properties.",
+      "Compare flats and commercial sites along PR-7 in Mohali. Check service roads, turning points, noise and the return journey from each entrance.",
     image: "/images/area-airport-road.jpg",
     imageAlt: "Urban road and modern building visual for an Airport Road Mohali area guide",
     mapImage: "/images/map-airport-road.webp",
-    copy:
-      "A connectivity-led corridor linking Mohali, Aerocity, and nearby Tricity routes.",
+    copy: "Compare a home off PR-7 with a roadside shop or office. Look at turn restrictions, traffic noise and customer access.",
     intro:
-      "Airport Road is a corridor rather than one uniform property market. Buyers should compare the exact side road, access, traffic pattern, surrounding development, and property use before deciding whether a location works for them.",
+      "An Airport Road listing may face the main carriageway, a service lane or an internal street. The difference shows up when you drive home, open a bedroom window or try to reach a shop from the opposite side of the road.",
     localContext:
       "A map makes it easier to understand the corridor, but a site visit remains important for checking turns, service roads, parking, noise, frontage, and the final approach to the property.",
     mapQuery: "Airport Road Mohali",
@@ -380,6 +447,7 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     quickLinks: [
+      { label: "Compare the Aerocity blocks", href: "/areas/aerocity-mohali" },
       {
         label: "Commercial Plots & SCOs for Sale in Mohali",
         href: "/commercial-property-mohali",
@@ -394,6 +462,27 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     detailSections: [
+      {
+        heading: "Mark the entrance on the correct carriageway",
+        paragraphs: [
+          "Ask for the precise entry gate and the closest legal turn from your usual direction. On your first trip, follow the service road all the way to the entrance. On the return, check how you reach the opposite carriageway.",
+          "For a residential society, start the clock again at the gate. Include visitor screening, the basement ramp and the walk to the lift. A tower close to the road on a map can still take several minutes to reach inside a large complex.",
+        ],
+      },
+      {
+        heading: "Choose a quieter flat by room orientation",
+        paragraphs: [
+          "Visit the actual unit during a busy period. Listen from the bedroom and balcony with the windows open, then closed. Note the position of generators, loading areas, nearby commercial kitchens and the society gate.",
+          "If two flats have the same plan, compare the view from seated height, afternoon glare and privacy from opposite towers. Ask for the floor and view premiums separately so you can decide which differences matter.",
+        ],
+      },
+      {
+        heading: "Check a commercial unit from the customer’s side",
+        paragraphs: [
+          "Take a photograph from the permitted stopping point and another from the closest pedestrian approach. A sign visible from a moving car may disappear behind trees or parked vehicles as a visitor turns in.",
+          "For a shop, locate loading access and ask when deliveries are permitted. For an office, try the visitor entrance without a resident parking pass. Compare frontage, lift access and usable depth with a unit one street back.",
+        ],
+      },
       {
         heading: "Airport Road is a corridor, not one uniform option",
         paragraphs: [
@@ -437,6 +526,16 @@ export const areaGuides: AreaGuide[] = [
     ],
     faqs: [
       {
+        question: "How should I check an advertised airport travel time?",
+        answer:
+          "Time a trip from the actual building exit to the relevant terminal access point at a time you would normally travel. Record the route and repeat it in the other direction.",
+      },
+      {
+        question: "What is worth checking in a premium corner unit?",
+        answer:
+          "Inspect both frontages and confirm where entrances and signage are permitted. For a home, check privacy and exposure to noise from both roads. For a shop, check whether customers can stop on either side.",
+      },
+      {
         question: "Does Airport Road property always have better value?",
         answer:
           "Not automatically. Value depends on exact access, use, condition, paperwork, surrounding development, budget, and the buyer's intended holding period.",
@@ -450,18 +549,17 @@ export const areaGuides: AreaGuide[] = [
   },
   {
     slug: "kharar",
-    title: "Property consultant in Kharar",
+    title: "Kharar property guide",
     shortTitle: "Kharar",
-    metaTitle: "Property Consultant in Kharar & Sector 115",
+    metaTitle: "Kharar Guide to Sector 115 & Sunny Enclave",
     metaDescription:
-      "Compare 2–3 BHK flats, builder floors & plots across Kharar Sector 115 and Sunny Enclave (123–125) with GMADA approval checks.",
+      "Compare Sector 115 and Sunny Enclave in Kharar. Check builder floors, water supply, shared parking, travel routes and move-in costs.",
     image: "/images/area-kharar.jpg",
     imageAlt: "Residential home exterior for a Kharar property area guide",
     mapImage: "/images/map-kharar.webp",
-    copy:
-      "A varied residential market where buyers compare budget, access, family use, and exact pocket carefully.",
+    copy: "Compare Sector 115 and Sunny Enclave by commute, water supply, shared parking and the full cost of moving in.",
     intro:
-      "Kharar has different pockets and property formats, so broad labels are rarely enough for a serious decision. Buyers often need to compare family homes, builder floors, apartments, plots, and access to work or education routes.",
+      "In Kharar, the street between the main road and your front door deserves a separate visit. Compare a Sector 115 flat with a Sunny Enclave floor by tracing the school run, trying the parking space and asking how shared services are managed.",
     localContext:
       "Before shortlisting, check the exact neighbourhood, road width, traffic, drainage, parking, market distance, water and power arrangements, and whether the surroundings match the intended use.",
     mapQuery: "Kharar Punjab",
@@ -513,6 +611,7 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     quickLinks: [
+      { label: "Verify a Punjab RERA project", href: "/blog/punjab-rera-project-search-mohali" },
       {
         label: "Zirakpur PR-7 & Kharar Sector 115 Deep-Dive Guide",
         href: "/blog/zirakpur-pr7-kharar-sector-115-flat-rates-collector-rate-buyers-guide",
@@ -527,6 +626,27 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     detailSections: [
+      {
+        heading: "Sector 115 or Sunny Enclave for your routine?",
+        paragraphs: [
+          "Choose a common destination in Mohali and drive to it from both addresses on comparable weekdays. For a Sector 115 option, include the turn onto Kharar–Landran Road. For Sunny Enclave, identify the actual colony entrance and time the route from the internal lane.",
+          "Mark the nearest usable grocery store and pharmacy. Walk the section a child or older relative would use and look for a continuous footpath, crossing points, open drains and lighting after sunset.",
+        ],
+      },
+      {
+        heading: "Look closely at services in a small building",
+        paragraphs: [
+          "For a builder floor, ask how many homes share the water tank, pump, stairs and roof access. Find the electricity meters and check whether each unit has an identifiable parking space. Ask who pays if the common pump fails.",
+          "In a larger society, request recent maintenance bills and check how water deliveries, lift servicing and backup power are billed. Compare an ordinary month with a summer bill so that a single low charge does not distort the estimate.",
+        ],
+      },
+      {
+        heading: "Check the colony and the individual house",
+        paragraphs: [
+          "Ask for the exact colony, phase, revenue village and plot number before opening a plan. Locate the parcel on the approved layout and compare it with the actual floor drawing. Note any built-up area the owner cannot explain from the papers.",
+          "If an upper floor is offered separately, request the draft deed and a written description of roof, stair and parking rights. Have a property lawyer check what is transferable and whether the advertised portion matches the record.",
+        ],
+      },
       {
         heading: "Kharar needs pocket-level comparison",
         paragraphs: [
@@ -557,7 +677,7 @@ export const areaGuides: AreaGuide[] = [
     sourceLinks: [
       {
         label: "GMADA Kharar 2031 master plan",
-        href: "https://gmada.gov.in/en/master-plansapproved-master-plansgmada/kharar-2031",
+        href: "https://gmada.gov.in/en/master-plans/approved-master-plans",
       },
       {
         label: "GMADA approved colonies",
@@ -578,6 +698,16 @@ export const areaGuides: AreaGuide[] = [
     ],
     faqs: [
       {
+        question: "How should I compare a furnished resale with a new flat?",
+        answer:
+          "List the items included in writing. Get separate estimates for repairs, appliances, wardrobes, lighting and moving costs. Add these to each offer before comparing usable space.",
+      },
+      {
+        question: "Why ask for the revenue village when the listing gives a sector?",
+        answer:
+          "The collector schedules and land records use administrative boundaries. Check the tehsil and village on the property documents before choosing a valuation entry.",
+      },
+      {
         question: "What property types can I compare in Kharar?",
         answer:
           "Depending on current availability, buyers may compare sub-₹1 Crore 2–3 BHK apartments, independent builder floors (Sector 115 Kharar–Landran Road and Sunny Enclave Sectors 123–125), plots, and kothis—verified strictly against GMADA colony approvals and RERA.",
@@ -591,18 +721,17 @@ export const areaGuides: AreaGuide[] = [
   },
   {
     slug: "zirakpur",
-    title: "Property consultant in Zirakpur (PR-7 Airport Road & Aero City Belt)",
+    title: "Zirakpur property guide",
     shortTitle: "Zirakpur",
-    metaTitle: "Aero City Zirakpur & PR-7 Ready 3 BHK Guide",
+    metaTitle: "Zirakpur Flat Guide to PR-7 & VIP Road",
     metaDescription:
-      "Compare PR-7 Airport Road, VIP Road & Aero City Zirakpur ready-to-move 3 BHK flats, RERA numbers (PBRERA), schools, metro corridor & collector rates.",
+      "Compare flats around PR-7, VIP Road and Peer Muchalla in Zirakpur. Check tower access, parking, usable space and the daily commute.",
     image: "/images/area-zirakpur.jpg",
     imageAlt: "Modern villa exterior for a Zirakpur property area guide",
     mapImage: "/images/map-zirakpur.webp",
-    copy:
-      "Tricity highway & PR-7 corridor connecting Aero City Mohali to ready-to-move 2–4 BHK apartments, VIP Road retail, and Ambala/Panchkula routes.",
+    copy: "Compare PR-7, VIP Road and Peer Muchalla by tower access, usable space, maintenance and daily travel.",
     intro:
-      "Zirakpur PR-7 Airport Road sits directly next to GMADA Aerocity Mohali—which is why many buyers search for 'Aero City Zirakpur' or ready-to-move 3 BHK flats along PR-7. Before deciding, separate Municipal Council Zirakpur apartments (verified by society PBRERA ID and Occupancy Certificate) from plotted GMADA Aerocity sectors across the ring-road border.",
+      "A 3 BHK near PR-7 can feel very different from one on VIP Road or in Peer Muchalla. Start with the exact society and tower. Then compare the commute, the space inside the flat, basement access and recurring charges.",
     localContext:
       "Compare peak-hour traffic entry, municipal limits, society CAM charges, and verified RERA status. For ready-to-move 3 BHK buyers, check tower-specific OC, parking deed rights, and collector baselines before token payment.",
     mapQuery: "Zirakpur Punjab",
@@ -654,6 +783,8 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     quickLinks: [
+      { label: "Punjab RERA tower verification", href: "/blog/punjab-rera-project-search-mohali" },
+      { label: "Suman Marvellous 3 BHK", href: "/listings/suman-marvellous-1745-sqft-3bhk" },
       {
         label: "Atlantis 360 PR-7 (PBRERA-SAS79-PR1159)",
         href: "/listings/atlantis-360-2325-sqft-flat",
@@ -664,6 +795,27 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     detailSections: [
+      {
+        heading: "Plan a three-stop visit",
+        paragraphs: [
+          "Start at the entrance of the PR-7 society on your list and time the turn into the gate. At VIP Road, park legally and walk to the shops you would use most. In Peer Muchalla, try the route towards Panchkula at the hour you normally leave.",
+          "Record the travel time from each building to the same destination. Keep notes about school buses, delivery vehicles and the queue to rejoin traffic. A quiet midday inspection can miss the busiest part of the day.",
+        ],
+      },
+      {
+        heading: "Read the tower name on the certificate",
+        paragraphs: [
+          "Write down the phase, tower and unit from the price sheet. Match the Punjab RERA registration to that phase. If the seller describes a home as ready for possession, ask to see the completion or occupation document that covers the building and floor.",
+          "Visit the actual unit after the show flat. Turn on the taps, look around window frames and inspect common shafts where visible. Ask the maintenance team how a resident reports water ingress and whether any repairs are outstanding.",
+        ],
+      },
+      {
+        heading: "Compare the same area and monthly costs",
+        paragraphs: [
+          "Put the carpet area of each flat in a separate column from the area advertised by the seller. Measure the space left after wardrobes, door swings and beds. A third bedroom that only works as a study may change your shortlist.",
+          "Request a typical maintenance statement, a backup power bill and the parking allocation. Ask which charges are tied to area, which depend on use and whether the seller has outstanding society dues.",
+        ],
+      },
       {
         heading: "Aero City Zirakpur vs GMADA Aerocity: Ready-to-move 3 BHK clarity",
         paragraphs: [
@@ -698,7 +850,7 @@ export const areaGuides: AreaGuide[] = [
       },
       {
         label: "GMADA approved master plans",
-        href: "https://gmada.gov.in/en/master-plansapproved-master-plansgmada",
+        href: "https://gmada.gov.in/en/master-plans/approved-master-plans",
       },
       {
         label: "District S.A.S. Nagar Collector Rates (Dera Bassi / Zirakpur)",
@@ -714,6 +866,16 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     faqs: [
+      {
+        question: "Does a finished clubhouse mean every tower is ready?",
+        answer:
+          "Check access for the exact phase and ask when its residents can use the facilities. Visit the lift lobby, parking level and service areas of the offered tower as well as the clubhouse.",
+      },
+      {
+        question: "What should I inspect in a basement after rain?",
+        answer:
+          "Look for water marks at the ramp, lift entrance and assigned bay. Ask the facility manager where the drainage pumps are, how they are powered and how a flooded entry would affect access.",
+      },
       {
         question: "What is the difference between 'Aero City Zirakpur' flats and GMADA Aerocity Mohali?",
         answer:
@@ -738,17 +900,17 @@ export const areaGuides: AreaGuide[] = [
   },
   {
     slug: "new-chandigarh",
-    title: "Property consultant in New Chandigarh",
+    title: "New Chandigarh property guide",
     shortTitle: "New Chandigarh",
-    metaTitle: "Property Consultant in New Chandigarh Eco City",
+    metaTitle: "New Chandigarh Guide to Eco City & MediCity",
     metaDescription:
-      "Compare Eco City 1–4 plots, MediCity & longer-horizon residential choices in New Chandigarh with master plan and PLPA verification.",
+      "Compare New Chandigarh plots, homes and land pooling files. Check the Eco City phase, view the layout plans and test access from Mullanpur.",
     image: "/images/area-new-chandigarh.jpg",
     imageAlt: "Independent home exterior for a New Chandigarh property area guide",
     mapImage: "/images/map-new-chandigarh.webp",
-    copy: "A developing belt for buyers comparing longer-horizon residential and land decisions.",
+    copy: "Distinguish Eco City phases and land pooling files, then check the road to Mullanpur and the services available today.",
     intro:
-      "New Chandigarh may suit buyers who are comfortable comparing a developing locality over a longer horizon. The decision needs a clear distinction between current on-ground convenience, planned development, property paperwork, and the buyer's timeline.",
+      "A house you can occupy soon, a vacant Eco City plot and a land pooling file call for different checks in New Chandigarh. Identify the phase and paperwork first. Then plan a trip from the exact street to the part of Chandigarh you use most.",
     localContext:
       "Do not rely on a future promise alone. Visit the exact property, check present access and services, ask for written project or ownership details, and use appropriate official or professional verification before acting.",
     mapQuery: "New Chandigarh Punjab",
@@ -801,6 +963,10 @@ export const areaGuides: AreaGuide[] = [
     ],
     quickLinks: [
       {
+        label: "Eco City 3 land pooling forms and options",
+        href: "/blog/gmada-eco-city-3-land-pooling-new-chandigarh",
+      },
+      {
         label: "New Chandigarh Eco City 1–4 Rates & PDF Guide",
         href: "/blog/new-chandigarh-eco-city-1-2-3-4-layout-map-pdf-rates-guide",
       },
@@ -814,6 +980,27 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     detailSections: [
+      {
+        heading: "Choose the correct Eco City layout",
+        paragraphs: [
+          "Start with the project and phase on the allotment letter. Open the matching Eco City 1, Eco City 2 or extension drawing and find a nearby numbered junction. Note the drawing revision so you can ask for a newer version if the site differs.",
+          "For an Eco City 3 offer, ask whether the seller holds a filing receipt, an entitlement letter or a specific allotment. A plotted street shown on an earlier phase plan cannot locate a site in a different scheme.",
+        ],
+      },
+      {
+        heading: "Test the Mullanpur approach at two times",
+        paragraphs: [
+          "Choose one weekday destination, such as a workplace or a hospital appointment in Chandigarh. Time the outward and return journey from the plot or society gate. Repeat the final stretch after dark to check signage, crossings and street lights.",
+          "If a site is described by its proximity to the cricket stadium, check the ordinary approach as well as any diversions on an event day. Ask a resident how visitors and deliveries reach the street at those times.",
+        ],
+      },
+      {
+        heading: "Check whether a plot fits your construction date",
+        paragraphs: [
+          "Ask when physical possession was offered and whether the boundaries have been marked. Walk the length of the site and check the level against the adjoining road. Ask the authority or service provider what is required for a water and electricity connection.",
+          "For a household moving within a year, compare a completed resale on an occupied street with the full timetable for a fresh build. Include design time, approvals, utility work, interior finishes and the cost of staying elsewhere.",
+        ],
+      },
       {
         heading: "A longer-horizon decision needs present-day clarity",
         paragraphs: [
@@ -857,6 +1044,16 @@ export const areaGuides: AreaGuide[] = [
     ],
     faqs: [
       {
+        question: "How can I check a plot described as near MediCity?",
+        answer:
+          "Ask for the scheme, street, site number and usable approach. Locate the actual gate of the facility you mean to visit and drive there from the property. A boundary on a plan may be far from a public entrance.",
+      },
+      {
+        question: "What should a family check when several owners share acquired land?",
+        answer:
+          "Match each recorded share to the area covered by the award. Ask the Land Acquisition Collector how joint interests are treated for that file before applying a plot option table.",
+      },
+      {
         question: "Is New Chandigarh suitable for immediate self-use?",
         answer:
           "That depends on the exact pocket and the buyer's routine. Check current access, daily services, property readiness, and commute before deciding whether the location works today.",
@@ -870,18 +1067,17 @@ export const areaGuides: AreaGuide[] = [
   },
   {
     slug: "aerotropolis-mohali",
-    title: "Property consultant in GMADA Aerotropolis Mohali (Pockets A–I)",
+    title: "Aerotropolis Mohali property guide",
     shortTitle: "Aerotropolis",
-    metaTitle: "GMADA Aerotropolis Mohali Pockets A–I Guide",
+    metaTitle: "Aerotropolis Mohali Guide to LOIs & Plots",
     metaDescription:
-      "Compare GMADA Aerotropolis Pockets A–I along Zirakpur–Banur Road, LOI vs plot allotments, collector rate Hadbast checks, schools & airport access.",
+      "Compare Aerotropolis pockets, letters of intent and numbered plots. Check transfer records and distinguish Pocket H from Aerocity Block H.",
     image: "/images/gmada-aerotropolis-master-plan-preview.jpg",
     imageAlt: "GMADA Aerotropolis Mohali master plan pockets visual along Zirakpur Banur Road",
     mapImage: "/images/gmada-aerotropolis-master-plan-preview.jpg",
-    copy:
-      "GMADA's ~5,500-acre southern airport-corridor township (Pockets A–I along Zirakpur–Banur Road) spanning LOI plots, commercial belts & PR-7 adjacency.",
+    copy: "Trace an LOI, distinguish Pocket H from Aerocity Block H and check whether a specific site has been allotted.",
     intro:
-      "GMADA Aerotropolis extends immediately south of Aerocity along the Zirakpur–Banur expressway across designated land-pooling Pockets A through I. Because most early-stage inventory trades on Letters of Intent (LOIs) or fresh allotment draws, buyers must verify Hadbast village records, GMADA development stages, and transfer norms before committing.",
+      "For an Aerotropolis enquiry, start with the latest letter issued for the property. A village acquisition notice, a pooling entitlement and an allotment for a numbered site each tell you something different about what is being offered.",
     localContext:
       "Separate developed Aerocity blocks (Blocks A–J) from Aerotropolis land-pooling pockets (Pockets A–D closest to Airport Road; Pockets E–I extending toward Banur). Always check the exact pocket tender status and Hadbast tehsil schedule before comparing per sq yd rates.",
     mapQuery: "GMADA Aerotropolis Mohali Punjab",
@@ -895,7 +1091,7 @@ export const areaGuides: AreaGuide[] = [
     comparePoints: [
       {
         heading: "Pockets A–D (Airport Proximity)",
-        copy: "Closest to existing Aerocity Blocks I/J and PR-7 Airport Road; trades at a clear liquidity premium among LOI plot buyers.",
+        copy: "Try the approach from Aerocity Blocks I and J at peak hours. Ask which stretches are open to through traffic and check the return route.",
       },
       {
         heading: "Pockets E–I (Zirakpur–Banur Expansion)",
@@ -934,6 +1130,14 @@ export const areaGuides: AreaGuide[] = [
     ],
     quickLinks: [
       {
+        label: "Pocket H documents and a worked price comparison",
+        href: "/blog/aerotropolis-block-h-loi-price-check",
+      },
+      {
+        label: "Land pooling and LOIs in Pockets A–D",
+        href: "/blog/gmada-aerotropolis-mohali-pockets-a-d-land-pooling-investment-guide",
+      },
+      {
         label: "Dec 2026 Pocket-A 62A SIA & Dharamgarh Hearings Update",
         href: "/blog/mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide",
       },
@@ -956,17 +1160,38 @@ export const areaGuides: AreaGuide[] = [
     ],
     detailSections: [
       {
+        heading: "Identify the pocket and the original parcel",
+        paragraphs: [
+          "Ask for the full project name, revenue village, award reference and the latest letter in the holder’s name. For a Pocket H enquiry, the Bakarpur acquisition notice gives project context. You still need a document connecting the holder to the specific right on offer.",
+          "If someone sends an Aerocity Block H layout to support an Aerotropolis quote, ask for the matching scheme document. Both names can appear in an airport-side property search, but they refer to different records.",
+        ],
+      },
+      {
+        heading: "Read the entitlement one component at a time",
+        paragraphs: [
+          "Write down each residential area, any commercial share and any portion the holder intends to retain. Ask the estate office whether the proposed portion can be transferred separately and how the change would appear on the official record.",
+          "Make a timeline of the original letter, later endorsements and any changes in ownership. If a relative or representative is handling the file, ask a lawyer to verify their authority and check for missing signatures or competing claims.",
+        ],
+      },
+      {
+        heading: "Evaluate a site visit before and after numbering",
+        paragraphs: [
+          "For a file without a number, a visit can show the surrounding roads, farmland and current works. Label photographs with the location and date. A roadside marker or a pin sent by a broker cannot assign a specific corner to the file.",
+          "Once a number appears, match it to the current approved layout, then request the possession and boundary records. Walk the proposed access with the plan and record where the surfaced road, drains and utility connections actually end.",
+        ],
+      },
+      {
         heading: "Understanding Aerotropolis Pockets A–I & LOI Trading",
         paragraphs: [
           "Unlike fully inhabited sectors inside Aerocity (Blocks A–J), GMADA's ~5,500-acre Aerotropolis township is being rolled out across numbered Pockets A through I along the Zirakpur–Banur expressway. Early land-pooling participants receive Letters of Intent (LOIs) for standard plot sizes (typically 100 to 500 sq yd) prior to draw-of-lots plot numbering.",
-          "Resale prices vary widely by pocket maturity and draw status (with smaller 100 sq yd early-pocket LOIs often trading past ₹1.00–₹1.30 Cr+ depending on tender progress). Confirm whether your purchase is still at LOI stage or allotted with an explicit Sector/Plot number.",
+          "Ask for the latest letter showing the pocket, entitlement size and draw status. If the seller quotes a plot number, find that number on the allotment letter and match it to the layout before comparing the price.",
         ],
       },
       {
         heading: "Collector Rates, Hadbast Verification & Stamp Duty Timing",
         paragraphs: [
           "Because Aerotropolis spans acquired rural revenue estates bridging Tehsil Mohali, Dera Bassi/Zirakpur, and Banur, always verify the exact village Hadbast Collector Rate schedule published on sasnagar.nic.in rather than guessing uniform urban circle rates.",
-          "Un-allotted / un-conveyed GMADA transfers go through official Estate Office permissions on puda.gov.in, whereas eventual Conveyance Deed execution attracts full Punjab Stamp Duty (5% Female / 6% Joint / 7% Male + 1% Registration Fee capped at ₹2,00,000).",
+          "Ask the estate office which transfer permissions and dues apply at the current stage. Have the local registration office confirm the stamp duty and registration fee for the proposed document before budgeting for it.",
         ],
       },
       {
@@ -1002,6 +1227,16 @@ export const areaGuides: AreaGuide[] = [
     ],
     faqs: [
       {
+        question: "Can a tender establish a possession date?",
+        answer:
+          "A tender describes work an authority intends to procure. Ask for the applicable completion and possession records for the offered site before using a handover date in your plans.",
+      },
+      {
+        question: "How do I compare two LOI quotes?",
+        answer:
+          "Compare the same project stage, residential area, commercial rights and transfer conditions. Write down the seller’s price and any outstanding authority balance separately. Leave any unconfirmed charge open.",
+      },
+      {
         question: "How many pockets exist in GMADA Aerotropolis Mohali?",
         answer:
           "Official GMADA Aerotropolis master-plan pockets span Pockets A through I along the Zirakpur–Banur road corridor (with Pockets A–D situated closest to existing Aerocity and Airport Road, and Pockets E–I expanding southward).",
@@ -1015,18 +1250,17 @@ export const areaGuides: AreaGuide[] = [
   },
   {
     slug: "sectors-88-89-mohali",
-    title: "Property consultant in Sectors 88 & 89 Mohali",
+    title: "Mohali Sectors 88 and 89 property guide",
     shortTitle: "Sectors 88–89",
-    metaTitle: "Sectors 88 & 89 Mohali Plots, Purab & Flats",
+    metaTitle: "Mohali Sectors 88 & 89 Guide to Flats & Plots",
     metaDescription:
-      "Compare GMADA residential plots, Purab Premium Apartments & Hero Homes in Sectors 88–89 Mohali with ₹55k collector rate, school & hospital access.",
+      "Open the Sectors 88 and 89 layout plan in Mohali. Compare an apartment with a plot and check access, space, parking and upkeep on site.",
     image: "/images/gmada-sector-88-89-mohali-hero.jpg",
     imageAlt: "Residential towers and avenues across GMADA Sectors 88 and 89 Mohali",
     mapImage: "/images/gmada-sector-88-89-layout-map-preview.jpg",
-    copy:
-      "GMADA Sector 88–89 plotted blocks, Purab Premium Apartments & Hero Homes near Judicial Courts, Sohana Hospital, and Knowledge hubs.",
+    copy: "Compare a Sector 88 apartment, an independent floor and a Sector 89 plot with a focus on space, access and upkeep.",
     intro:
-      "GMADA Sectors 88 and 89 bridge central Mohali institutional landmarks (Judicial Courts Sector 76, DAC, and Sohana Hospital Sector 77) with high-growth Airport Road societies and wide plotted blocks. Under DC S.A.S. Nagar Order No. 1550, residential plots in Sectors 88–89 carry the ₹55,000/sq yd urban collector floor alongside strong corporate & judicial rental demand.",
+      "In Sectors 88 and 89, a society apartment, an independent floor and a numbered plot can share a commute while demanding very different amounts of time and upkeep. Use the sector layout to identify the block, then compare what you can use from day one.",
     localContext:
       "Compare GMADA residential plot dimensions (typically 100 to 500 sq yd) and Builder Floors against established gated towers such as Purab Premium Apartments and Hero Homes Sector 88—inspecting RERA/OC validity, society dues, and GMADA NDC status.",
     mapQuery: "Sector 88 89 Mohali Punjab",
@@ -1079,6 +1313,10 @@ export const areaGuides: AreaGuide[] = [
     ],
     quickLinks: [
       {
+        label: "Compare project phases on Punjab RERA",
+        href: "/blog/punjab-rera-project-search-mohali",
+      },
+      {
         label: "Sector 88–89 Layout Map PDF & Purab Rates Guide",
         href: "/blog/gmada-sector-88-89-mohali-layout-map-pdf-purab-premium-plot-rates-guide",
       },
@@ -1096,6 +1334,27 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     detailSections: [
+      {
+        heading: "Locate a Sector 89 plot by number",
+        paragraphs: [
+          "Open the sector numbering plan and find the block before the plot. Record the nearest junction and numbers on either side. Check the drawing against the allotment letter, particularly if an older sketch shows a different road or green strip.",
+          "On site, compare the frontage with adjacent plots and check whether a utility cabinet or drain crosses the proposed driveway. For a corner site, ask an architect how the applicable building controls affect access and the layout you want.",
+        ],
+      },
+      {
+        heading: "Check a Sector 88 apartment at tower level",
+        paragraphs: [
+          "When comparing a flat in Purab Premium or another society, note the tower, floor, entrance gate and parking level. Try the route from the bay to the flat while carrying a bag. Check how an older visitor would manage the same journey.",
+          "Ask the society for current monthly charges, approved special expenses and any outstanding balance against the unit. Compare the private flat with shared spaces such as the lift lobby, common terrace and service corridors.",
+        ],
+      },
+      {
+        heading: "Compare an independent floor with a society flat",
+        paragraphs: [
+          "For an independent floor, check the staircase, lift, water tank, roof access and parking arrangement against the proposed agreement. Ask how repair costs are divided if the owners disagree about a shared expense.",
+          "For the society alternative, compare carpet area and recurring charges. Time the trip to Sector 76 or Sohana from both entrances during the same working period, including time inside the complex.",
+        ],
+      },
       {
         heading: "Why Sectors 88 & 89 command central Mohali urban demand",
         paragraphs: [
@@ -1142,6 +1401,16 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     faqs: [
+      {
+        question: "How should I compare plots with different road widths?",
+        answer:
+          "Use the same plot size and ownership stage. Check the road width on the approved drawing and look at actual access, parked vehicles, traffic noise and usable entry space before adding a premium.",
+      },
+      {
+        question: "Which records matter for a resale flat in a phased project?",
+        answer:
+          "Match the tower to the applicable registration, approved drawing and occupation record. Request the seller’s ownership chain, current society statement and any mortgage release separately.",
+      },
       {
         question: "What is the official 2026 residential collector rate in Sectors 88 and 89 Mohali?",
         answer:

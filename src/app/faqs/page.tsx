@@ -3,11 +3,7 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { contact } from "@/data/site";
-import {
-  absoluteUrl,
-  coreSeoKeywords,
-  discoverRobotsMetadata,
-} from "@/data/seo";
+import { absoluteUrl, coreSeoKeywords, discoverRobotsMetadata, websiteSocial } from "@/data/seo";
 
 export const metadata: Metadata = {
   title: "Mohali Real Estate FAQs: Plots, RERA & Registry",
@@ -17,20 +13,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/faqs",
   },
-  openGraph: {
-    title: "Mohali Real Estate FAQs: Plots, RERA & Registry | Vedang Properties",
-    description:
-      "Practical answers on GMADA plots, stamp duty, collector rates, commercial yields & NRI transactions in Mohali.",
-    url: "/faqs",
-    images: [absoluteUrl("/images/vedang-logo-card.png")],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Mohali Real Estate FAQs | Vedang Properties",
-    description:
-      "Answers on GMADA Aerocity, IT City plots, stamp duty, collector rates & RERA checks in Mohali.",
-    images: [absoluteUrl("/images/vedang-logo-card.png")],
-  },
+  ...websiteSocial(
+    "/faqs",
+    "Mohali Real Estate FAQs",
+    "Answers on GMADA plots, stamp duty, collector rates, commercial property and Punjab RERA checks in Mohali.",
+    "/images/vedang-logo-card.png",
+    "Vedang Properties Mohali",
+  ),
   keywords: [
     ...coreSeoKeywords,
     "Mohali property FAQs",

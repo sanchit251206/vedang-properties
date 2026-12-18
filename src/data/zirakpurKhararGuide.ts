@@ -63,7 +63,7 @@ export const zirakpurKhararGuide: Article = {
         },
         {
           label: "Check Kharar 2031 Master Plan (GMADA)",
-          href: "https://gmada.gov.in/en/master-plansapproved-master-plansgmada/kharar-2031",
+          href: "https://www.gmada.gov.in/sites/default/files/documents/Kharar_master_plan.pdf",
           isExternal: true,
           variant: "secondary",
         },
@@ -373,7 +373,7 @@ export const zirakpurKhararGuide: Article = {
     },
     {
       label: "GMADA Master Plan Kharar 2031",
-      href: "https://gmada.gov.in/en/master-plansapproved-master-plansgmada/kharar-2031",
+      href: "https://www.gmada.gov.in/sites/default/files/documents/Kharar_master_plan.pdf",
     },
   ],
   map: {
