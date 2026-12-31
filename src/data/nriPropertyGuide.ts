@@ -12,8 +12,8 @@ export const nriPropertyGuide: Article = {
     "Frequently asked questions: NRI property purchase, sale TDS, POA stamping & repatriation in Mohali",
   excerpt:
     "Authoritative compliance manual built from official RBI FEMA regulations, the Income-tax Act 2025 (effective 2026), MEA attestation rules, and Punjab Stamp Act / GMADA procedures—covering permitted properties, Form 128 Lower TDS certificates, PAN-based Form 141 (Schedule E), 3-month Punjab POA adjudication, and USD 1 million NRO repatriation.",
-  date: "16 Dec 2026",
-  updatedDate: "16 Dec 2026",
+  date: "30 Dec 2026",
+  updatedDate: "30 Dec 2026",
   author: "Vedang Properties",
   readTime: "18 min read",
   image: "/images/nri-buying-selling-property-mohali-hero.webp",
@@ -29,6 +29,13 @@ export const nriPropertyGuide: Article = {
     "Form 145 Form 146 Repatriation",
     "GMADA NRI Property Transfer",
   ],
+  quickAnswer:
+    "For NRI/OCI property transactions in Mohali under the Income-tax Act, 2025 (w.e.f. April 1, 2026), resident Individual/HUF buyers deduct TDS under Section 393(2) using Buyer PAN via Form 141 (no TAN needed per CBDT Notif. 121/2026 w.e.f. Oct 1, 2026) and issue Form 132. Sellers use Form 128 for lower TDS and Form 145/146 for FEMA repatriation.",
+  geo: {
+    latitude: "30.6966",
+    longitude: "76.7311",
+    locality: "PUDA Bhawan Sector 62 & DAC Sector 76, SAS Nagar (Mohali)",
+  },
   keyTakeaways: [
     "Under RBI FEMA regulations, NRIs and OCIs can freely purchase residential and commercial real estate across Mohali (Aerocity, IT City, Sectors 88–89, New Chandigarh, Zirakpur) using inward forex remittances or NRE/FCNR(B)/NRO balances—but CANNOT purchase agricultural land, farmhouses, or plantation property (inheritance permitted, resale of agricultural land allowed only to resident Indian citizens).",
     "Under the Income-tax Act, 2025 (in force 2026) and CBDT Notification No. 121/2026 (effective Oct 1, 2026), resident Individual/HUF buyers buying from an NRI NO LONGER need a TAN: TDS under Section 393(2) is paid via PAN-based Form 141 (Schedule E), issuing Form 132 to the seller.",
@@ -263,7 +270,7 @@ export const nriPropertyGuide: Article = {
       heading:
         "6. How Vedang Properties supports NRI buyers and sellers on the ground in Mohali",
       paragraphs: [
-        "Headquartered permanently at #171 MCC-2 inside GMADA Aerocity, Vedang Properties handles remote NRI property verification, GMADA PUDA Bhawan dossier checks, Sub-Registrar DAC Sector 76 coordination, and transparent video site inspections across Aerocity, IT City, Sectors 88–89, New Chandigarh, Zirakpur PR-7, and Kharar.",
+        "Headquartered permanently at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306, Vedang Properties handles remote NRI property verification, GMADA PUDA Bhawan dossier checks, Sub-Registrar DAC Sector 76 coordination, and transparent video site inspections across Aerocity, IT City, Sectors 88–89, New Chandigarh, Zirakpur PR-7, and Kharar.",
         "We organize verified property options with Punjab RERA numbers or GMADA NDC trails upfront, coordinate with independent Mohali real estate advocates and CAs familiar with Form 128/Form 141/POA adjudication, and ensure overseas clients have complete clarity before sending a single token rupee.",
       ],
       links: [

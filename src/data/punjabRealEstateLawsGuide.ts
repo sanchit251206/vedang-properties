@@ -13,8 +13,8 @@ export const punjabRealEstateLawsGuide: Article = {
     "Frequently asked questions: Punjab real estate laws, PAPRA NOC exemption, RERA & builder floor rules",
   excerpt:
     "Check the approvals, RERA records and ownership documents that matter before buying in Mohali, Zirakpur, Kharar or New Chandigarh. The guide also covers stamp duty valuation, Easy Registry and mutation.",
-  date: "12 Dec 2026",
-  updatedDate: "12 Dec 2026",
+  date: "30 Dec 2026",
+  updatedDate: "30 Dec 2026",
   author: "Vedang Properties",
   readTime: "16 min read",
   image: "/images/punjab-property-laws-registration-hero.webp",
@@ -30,6 +30,13 @@ export const punjabRealEstateLawsGuide: Article = {
     "Easy Registry Punjab",
     "Builder Floor UDS Law",
   ],
+  quickAnswer:
+    "Mohali property registration requires four statutory checks: PAPRA 1995 & Amendment Act 2024 colony approval (pre-31 July 2024 ≤500 sq yd relief; strict ban on illegal colonies), Punjab RERA registration and 70% escrow tracking on rera.punjab.gov.in, PLRS Jamabandi/Intkal verification, and Easy Registry / NGDRS stamp duty compliance against DC S.A.S. Nagar Section 47-A Collector rates.",
+  geo: {
+    latitude: "30.7023",
+    longitude: "76.7018",
+    locality: "Sub-Registrar Office Sector 76, SAS Nagar (Mohali)",
+  },
   keyTakeaways: [
     "Under the Punjab Apartment and Property Regulation (Amendment) Act, 2024 (Punjab Act No. 11 of 2024), Sub-Registrars execute sale deeds without a development-authority NOC for qualifying plots up to 500 sq yd covered by stamp-paper agreements or POAs executed on or before July 31, 2024.",
     "Under RERA Punjab, any residential or commercial project exceeding 500 sq meters of land or 8 apartments must hold an active PBRERA registration on rera.punjab.gov.in, price exclusively on Net Usable Carpet Area, and keep 70% of buyer collections in a project escrow.",
@@ -196,7 +203,7 @@ export const punjabRealEstateLawsGuide: Article = {
         "Applying the statutory ₹2,00,000 Registration Fee ceiling correctly makes a major budgeting difference on homes and GMADA plots above ₹2 Crore:",
       ],
       bullets: [
-        "Stamp Duty Rates (Urban S.A.S. Nagar): Sole Female or Female+Female: 5% total (3% Basic + 1% PSSF + 1% PRIDB); Joint Male+Female: 6% total (4% Basic + 1% PSSF + 1% PRIDB); Sole Male or Firm: 7% total (5% Basic + 1% PSSF + 1% PRIDB).",
+        "Stamp Duty Rates (Urban S.A.S. Nagar): Sole Female or Female+Female: 5.25% total (3% Basic + 2.25% infra: 1% Social Infra + 1% PIDB + 0.25% Special Infra); Joint Male+Female: 6.25% total (4% Basic + 2.25% infra); Sole Male or Firm: 7.25% total (5% Basic + 2.25% infra).",
         "1% Registration Fee Capped at ₹2,00,000: The Punjab Revenue Department levies 1% Registration Fee on taxable value subject to a statutory maximum cap of ₹2,00,000 per deed. On a ₹3 Crore property, 1% computes to ₹3,00,000 mathematically, but actual payable registration fee stops at ₹2,00,000.",
         "Section 47-A Under-Valuation Enforcement: Statutory duties always compute on whichever is HIGHER between your Sale Agreement consideration and the notified District Collector Rate (DC Order No. 1550 for Tehsil Mohali; separate schedules for Sub-Tehsil Majri, Kharar, and Dera Bassi). Impounded deeds face 12%–18% p.a. penal interest plus penalties.",
         "Eligible lifetime transfers between specified relatives or spouses may qualify for remissions. Before preparing the deed, confirm eligibility, proof of relationship, and the remaining fees with the Sub-Registrar.",

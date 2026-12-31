@@ -31,7 +31,7 @@ const pictures = {
     768,
     "Illustration of property verification in Mohali",
   ],
-  desk: ["vedang-aerocity-advisory-desk.webp", 1024, 1024, "Vedang Properties advisory desk"],
+  desk: ["vedang-aerocity-advisory-desk-portrait.webp", 756, 1344, "Vedang Properties GMADA Aerocity Advisory & Resale Desk portrait poster"],
   docs: [
     "punjab-property-laws-registration-hero.webp",
     1344,
@@ -65,7 +65,8 @@ function story(
     articleSlug,
     category,
     description,
-    date: "2026-12-18",
+    date: "2026-12-30",
+    updatedDate: "2026-12-30",
     largeText: true,
     poster,
     title: frames[0][2],
@@ -81,7 +82,7 @@ function story(
         image: i === 0 ? poster + ".jpg" : "/images/" + file,
         imageWidth: i === 0 ? 768 : width,
         imageHeight: i === 0 ? 1024 : height,
-        fit: file.includes("plan-preview") ? "detail" : undefined,
+        fit: file.includes("plan-preview") ? "contain" : undefined,
       };
     }),
   };
@@ -96,7 +97,7 @@ export const decemberStories = [
     [
       [
         "eco",
-        "18 December 2026",
+        "30 December 2026",
         "Is Eco City 3 open for public booking?",
         "The December extension covers landowners. It gives no public booking date.",
       ],

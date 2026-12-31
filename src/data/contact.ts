@@ -1,5 +1,5 @@
 const vedangGoogleQuery =
-  "Vedang Properties 171 MCC 2 GMADA Aerocity Mohali";
+  "Vedang Properties 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306";
 
 // Verified Google Business Profile Share URL
 const googleProfileUrl =
@@ -33,9 +33,10 @@ export const contact = {
   phoneDisplay: "+91 82646 30736",
   tel: "+918264630736",
   whatsapp: "918264630736",
-  addressShort: "#171 MCC 2, Aerocity, Mohali",
+  addressShort:
+    "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
   addressFull:
-    "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
+    "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
   // Update this only after confirming the verified Google Business Profile uses the same hours.
   officeHoursDisplay: businessHours.officeHoursDisplay,
   hoursDisplay: `${businessHours.officeHoursDisplay} | ${businessHours.onlineInquiryDisplay}`,

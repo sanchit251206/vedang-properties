@@ -13,8 +13,8 @@ export const collectorRateAndTaxGuide: Article = {
     "Frequently asked questions: SAS Nagar Mohali Collector Rates 2026 & MC Mohali property tax online",
   excerpt:
     "Comprehensive statutory guide pairing official Deputy Commissioner S.A.S. Nagar (Tehsil Mohali) Collector Rates in force for 2026 with MC Mohali Property Tax calculation rules, 125 sq yd exemptions, early-bird rebates vs OTS schemes, and mSeva / e-Nigam online receipts.",
-  date: "05 Dec 2026",
-  updatedDate: "18 Dec 2026",
+  date: "30 Dec 2026",
+  updatedDate: "30 Dec 2026",
   author: "Vedang Properties",
   readTime: "15 min read",
   image: "/images/mohali-collector-rate-property-tax-hero.jpg",
@@ -30,6 +30,13 @@ export const collectorRateAndTaxGuide: Article = {
     "Section 47-A Stamp Act",
     "125 Sq Yd Exemption Mohali",
   ],
+  quickAnswer:
+    "Under DC S.A.S. Nagar Order No. 1550 (w.e.f. 23 October 2025) and Section 47-A, primary GMADA sectors, Aerocity, and IT City 66A/82A carry a ₹55,000/sq yd residential collector rate (₹36,000/sq yd in Sector 83-A; ₹60,000/sq yd in Sub-Tehsil Majri New Chandigarh). Punjab Stamp Duty (7% Male / 5% Female / 6% Joint + 1% Registration) applies on the higher of sale price or collector value.",
+  geo: {
+    latitude: "30.7023",
+    longitude: "76.7018",
+    locality: "District Administrative Complex Sector 76, SAS Nagar (Mohali)",
+  },
   keyTakeaways: [
     "Active 2026 Mohali registry valuations come from DC S.A.S. Nagar Order No. 1550 dated 14/10/2025 (enforced 23/10/2025 onwards until further orders), supplemented by targeted 2026 notices including Order No. 1338 (09–11/06/2026 fixing Sector 62 chunk sites 12 & 14 at ₹1,27,000/sq yd on easyregistry.punjab.gov.in).",
     "Core Mohali urban sectors (48-C, 53–61, 63–71, 76–80, 85–89, 90–91, Aerocity, and IT City 66A/82A) share a residential plot collector rate of ₹55,000/sq yd (+22% from ₹45,000), while Sector 83-A and Sectors 92–104+ stand at ₹36,000/sq yd.",
@@ -294,11 +301,11 @@ export const collectorRateAndTaxGuide: Article = {
         businessName: "Vedang Properties",
         ratingText: "5.0 ★ Rating on Google (Verified Aerocity & Mohali Advisory)",
         address:
-          "#171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Mohali, Punjab 140306",
+          "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
         profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
         reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
         directionsUrl:
-          "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
         badge: "Stamp Duty, Collector Rate & GMADA NDC Guidance",
       },
     },

@@ -31,7 +31,15 @@ export async function generateMetadata({ params }: AreaPageProps): Promise<Metad
     title: area.metaTitle,
     description: area.metaDescription,
     robots: discoverRobotsMetadata,
-    keywords: null,
+    keywords: [
+      area.shortTitle,
+      `${area.shortTitle} property rates`,
+      `${area.shortTitle} plots and flats`,
+      "Mohali real estate",
+      "GMADA Mohali",
+      "Sahibzada Ajit Singh Nagar",
+      "Vedang Properties",
+    ],
     alternates: {
       canonical: `/areas/${area.slug}`,
     },
@@ -58,6 +66,17 @@ export default async function AreaPage({ params }: AreaPageProps) {
   )}`;
 
   const plans = plansForArea(area.slug);
+  const areaGeoCoords: Record<string, { latitude: string; longitude: string }> = {
+    "aerocity-mohali": { latitude: "30.6335", longitude: "76.7684" },
+    "it-city-mohali": { latitude: "30.6720", longitude: "76.7550" },
+    "airport-road-mohali": { latitude: "30.6805", longitude: "76.7270" },
+    kharar: { latitude: "30.7463", longitude: "76.6469" },
+    zirakpur: { latitude: "30.6425", longitude: "76.8173" },
+    "new-chandigarh": { latitude: "30.8050", longitude: "76.7420" },
+    "aerotropolis-mohali": { latitude: "30.6185", longitude: "76.7795" },
+    "sectors-88-89-mohali": { latitude: "30.6789", longitude: "76.6975" },
+  };
+  const coords = areaGeoCoords[area.slug];
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -70,11 +89,27 @@ export default async function AreaPage({ params }: AreaPageProps) {
         inLanguage: "en-IN",
         isPartOf: { "@id": websiteId },
         publisher: { "@id": businessId },
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "[data-area-intro]", "#questions"],
+        },
         about: {
           "@type": "Place",
           name: area.shortTitle,
           hasMap: area.mapUrl,
-          containedInPlace: { "@type": "AdministrativeArea", name: "Punjab, India" },
+          ...(coords
+            ? {
+                geo: {
+                  "@type": "GeoCoordinates",
+                  latitude: coords.latitude,
+                  longitude: coords.longitude,
+                },
+              }
+            : {}),
+          containedInPlace: {
+            "@type": "AdministrativeArea",
+            name: "Sahibzada Ajit Singh Nagar, Punjab, India",
+          },
         },
         primaryImageOfPage: { "@type": "ImageObject", url: absoluteUrl(area.image), caption: area.imageAlt },
         citation: [
@@ -137,7 +172,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
             <h1 className="mt-4 max-w-3xl text-4xl font-semibold leading-tight md:text-6xl">
               {area.title}
             </h1>
-            <p className="mt-5 max-w-2xl text-lg leading-8 text-white/78">
+            <p data-area-intro="true" className="mt-5 max-w-2xl text-lg leading-8 text-white/78">
               {area.intro}
             </p>
             <div className="mt-7 flex flex-wrap gap-3">

@@ -21,7 +21,19 @@ export const metadata: Metadata = {
     types: rssFeedAlternateTypes,
   },
   robots: discoverRobotsMetadata,
-  keywords: null,
+  keywords: [
+    "Mohali property guides",
+    "registry fee in Punjab 2026 2027",
+    "stamp duty Mohali",
+    "blood relation transfer stamp duty Punjab",
+    "TDI City Sector 117 118 Mohali plots rates",
+    "Gillco Valley Sector 127 Kharar",
+    "Dera Bassi flats rates 2027",
+    "Lalru warehousing plots NH-152",
+    "GMADA Aerocity IT City plots",
+    "Aero City Zirakpur vs Mohali 3 BHK",
+    "Punjab RERA project search",
+  ],
   ...websiteSocial(
     "/blog",
     blogTitle,
@@ -125,6 +137,42 @@ export default function BlogPage() {
               className="inline-flex h-10 items-center gap-2 rounded-md bg-[#d6a74e] px-4 text-xs font-bold uppercase tracking-wider text-[#102f33] transition hover:bg-[#e5ba67]"
             >
               Stamp Duty &amp; Registry Calculator →
+            </Link>
+            <Link
+              href="/blog/stamp-duty-and-property-registration-mohali-2026"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              Punjab Registry Fee 2026–2027 →
+            </Link>
+            <Link
+              href="/blog/punjab-blood-relation-property-transfer-gift-deed-gmada-intkal-guide"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              0% Blood-Relation &amp; Gift Deed →
+            </Link>
+            <Link
+              href="/blog/tdi-city-sector-117-118-119-mohali-gillco-valley-collector-rate-guide"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              TDI City 117–119 &amp; Gillco 127 →
+            </Link>
+            <Link
+              href="/blog/dera-bassi-lalru-nh152-mohali-flats-plots-warehousing-collector-rate-guide"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              Dera Bassi &amp; Lalru NH-152 →
+            </Link>
+            <Link
+              href="/blog/aero-city-zirakpur-vs-gmada-aerocity-mohali-3bhk-flats-guide"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              Aero City Zirakpur vs Mohali 3 BHK →
+            </Link>
+            <Link
+              href="/blog/expo-city-mohali-sector-101-dharamgarh-banur-tepla-eco-city-4-kansal-guide"
+              className="inline-flex h-10 items-center gap-2 rounded-md border border-[#d6a74e]/60 bg-[#102f33] px-4 text-xs font-bold uppercase tracking-wider text-[#f2d68c] transition hover:bg-[#d6a74e] hover:text-[#102f33]"
+            >
+              Expo City, Banur–Tepla &amp; Eco City 4 →
             </Link>
             <Link
               href="/blog/punjab-real-estate-laws-papra-rera-stamp-act-registry-guide"

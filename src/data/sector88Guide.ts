@@ -12,8 +12,8 @@ export const sector88And89Guide: Article = {
     "Frequently asked questions: GMADA Sectors 88 and 89 layout map, Purab Premium, Hero Homes & plot rates",
   excerpt:
     "Ground-verified 2026–2027 guide to GMADA Sectors 88 and 89, S.A.S. Nagar (PIN 140308): download the official Revised Layout-cum-Numbering Plan PDF (2,127 plots across 518.45 acres), check Purab Premium NCDRC completion rulings and Hero Homes RERA pricing, and compare market quotes with the ₹55,000/sq yd District Collector rate.",
-  date: "05 Dec 2026",
-  updatedDate: "05 Dec 2026",
+  date: "30 Dec 2026",
+  updatedDate: "30 Dec 2026",
   author: "Vedang Properties",
   webStorySlug: "gmada-sector-88-89-mohali-guide",
   readTime: "16 min read",
@@ -30,6 +30,13 @@ export const sector88And89Guide: Article = {
     "Mohali PIN 140308",
     "Mohali Collector Rate",
   ],
+  quickAnswer:
+    "Contiguous GMADA Sectors 88 and 89 span 518.45 acres south of Sector 76 DAC (Plan D.T.P.(S) 2319/18), with 2,127 freehold 100–500 sq yd residential plots, Purab Premium Apartments (37.45 acres), Hero Homes (18.49 acres), and a ₹55,000/sq yd collector rate. Sector 88 focuses on 400–500 sq yd plots; Sector 89 offers 100–300 sq yd blocks.",
+  geo: {
+    latitude: "30.6833",
+    longitude: "76.6914",
+    locality: "GMADA Sectors 88 & 89, SAS Nagar (Mohali)",
+  },
   keyTakeaways: [
     "GMADA Sectors 88 & 89 (PIN Code 140308) cover 518.45 acres directly opposite the Sector 76 District Administrative & Judicial Court Complex across a 150-foot dividing road.",
     "Official GMADA Revised Layout Plan D.T.P.(S) 2319/18 demarcates exactly 2,127 residential plots across 121.776 acres: 566 large kothi plots (400 & 500 sq yd) in Sector 88 and 1,561 plots (100, 200, 300 & 500 sq yd) in Sector 89.",
@@ -363,11 +370,11 @@ export const sector88And89Guide: Article = {
         businessName: "Vedang Properties",
         ratingText: "5.0 ★ Rating on Google (Verified Mohali & Aerocity Advisory)",
         address:
-          "#171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Mohali, Punjab 140306",
+          "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
         profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
         reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
         directionsUrl:
-          "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
         badge: "Sector 88–89 Plot & RERA Verification",
       },
     },

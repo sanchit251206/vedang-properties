@@ -13,8 +13,8 @@ export const ecoCityNewChandigarhGuide: Article = {
     "Frequently asked questions: New Chandigarh, Eco City 1–4 map PDFs, collector rates & PLPA legal checks (2026–2027)",
   excerpt:
     "Ground-verified 2026–2027 reference to New Chandigarh (Mullanpur LPA) and GMADA Eco City 1, 2, 2 Extension, 3 & 4: download 5 official D.T.P. vector layout maps, examine exact plot tables (50 to 2,000 sq yd), ₹60,000/sq yd Majri collector rates, MediCity & PCA Stadium hubs, and PLPA legal checks.",
-  date: "05 Dec 2026",
-  updatedDate: "18 Dec 2026",
+  date: "30 Dec 2026",
+  updatedDate: "30 Dec 2026",
   author: "Vedang Properties",
   webStorySlug: "new-chandigarh-eco-city-maps-guide",
   readTime: "16 min read",
@@ -31,6 +31,13 @@ export const ecoCityNewChandigarhGuide: Article = {
     "Majri Collector Rate 2026",
     "PLPA Check New Chandigarh",
   ],
+  quickAnswer:
+    "New Chandigarh (Mullanpur) properties fall under Sub-Tehsil Majri rather than Tehsil Mohali, with a ₹60,000/sq yd residential collector rate across Eco City 1, Eco City 2, and DLF Hyde Park. Verify GMADA LOI or allotment records, official layout plans for Eco City 1–3, PLPA forest/khad compliance, and Eco City 4 hearing status before transacting.",
+  geo: {
+    latitude: "30.8050",
+    longitude: "76.7420",
+    locality: "Eco City 1–4, New Chandigarh (Mullanpur), SAS Nagar",
+  },
   keyTakeaways: [
     "Under official Proposed Zonal Land Use Plan Drawing 2252/15/D.T.P.(S) (Sectors 1–27), New Chandigarh integrates GMADA Eco City 1 & 2, the 258.68-acre MediCity healthcare belt, PCA Cricket Stadium, EduCity, and private townships (Omaxe, DLF Hyde Park, Altus, Manohar, Suntech).",
     "GMADA Eco City Phase 1 (Sectors 5 & 6, D.T.P. 2152/13) spans 404.17 acres with 3,029 numbered plots (50 to 500 sq yd), trading around ₹65,000–₹95,000+/sq yd depending on sector, park, and road width.",
@@ -466,11 +473,11 @@ export const ecoCityNewChandigarhGuide: Article = {
         businessName: "Vedang Properties",
         ratingText: "5.0 ★ Rating on Google (Verified Mohali & New Chandigarh Advisory)",
         address:
-          "#171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Mohali, Punjab 140306",
+          "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
         profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
         reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
         directionsUrl:
-          "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
         badge: "GMADA Eco City & PLPA Due Diligence",
       },
     },

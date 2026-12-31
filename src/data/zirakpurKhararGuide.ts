@@ -12,8 +12,8 @@ export const zirakpurKhararGuide: Article = {
     "Frequently asked questions: Zirakpur PR-7, Kharar Sector 115, NHAI bypass & RERA checks",
   excerpt:
     "Compare Zirakpur PR-7 and VIP Road with Kharar Sector 115 and Sunny Enclave. Use the asking-price ranges as a starting point and check the exact property’s collector schedule, RERA record, road access and municipal dues before committing.",
-  date: "12 Dec 2026",
-  updatedDate: "12 Dec 2026",
+  date: "30 Dec 2026",
+  updatedDate: "30 Dec 2026",
   author: "Vedang Properties",
   webStorySlug: "zirakpur-pr7-kharar-sector-115-guide",
   readTime: "18 min read",
@@ -30,6 +30,13 @@ export const zirakpurKhararGuide: Article = {
     "Zirakpur Bypass NHAI",
     "Sub 1 Crore Flats Mohali",
   ],
+  quickAnswer:
+    "Zirakpur PR-7 and Sector 115 Kharar (NH-21) capture most sub-₹1 Crore 3 BHK and family flat demand across Mohali Tricity, whereas GMADA Aerocity and IT City command higher plotted premiums. Before shortlisting, compare net RERA carpet-area cost, municipal council vs GMADA civic status, approved colony status, and tower-level occupation certificates.",
+  geo: {
+    latitude: "30.6425",
+    longitude: "76.8173",
+    locality: "Zirakpur PR-7 & Kharar Sector 115 Corridor, SAS Nagar",
+  },
   keyTakeaways: [
     "Under ₹1 Crore, Kharar (Sector 115 & Sunny Enclave 123–125) stretches budgets into larger 2–3 BHK flats & independent builder floors (₹38L–₹85L+, ₹4,200–₹5,800/sq ft), whereas Zirakpur PR-7 & VIP Road prioritize high-rise clubhouses & Panchkula/Airport access (₹5,200–₹8,500+/sq ft).",
     "Zirakpur DC Collector floors sit around ₹2,800–₹4,400/sq ft for flats (PR-7 ₹3,500–₹4,400/sq ft) and ₹25,000–₹42,000+/sq yd for plots (with market deals 25%–45% above circle values), while Kharar baselines sit near ₹18,000–₹28,000/sq yd plots and ₹2,500–₹4,200/sq ft flats across pockets.",
@@ -48,7 +55,7 @@ export const zirakpurKhararGuide: Article = {
       bullets: [
         "Pick Zirakpur (PR-7 / VIP Rd / Peer Muchalla) when daily commuting relies on Panchkula, Ambala Highway (NH-152/NH-44), or Chandigarh Airport—prioritizing gated high-rise clubhouses, Mivan towers, and steady ~3.2%–4.2% corporate tenancy.",
         "Pick Kharar (Sec 115 / Sec 117–119 / Sunny Enclave 123–125) when maximizing carpet area per rupee matters—giving access to wider 3 BHK low-rise floors, 100–150 sq yd plots, and Sector 70/QuarkCity/Chandigarh University rental demand.",
-        "Verify Both Jurisdictions Equally: Both belts sit in District S.A.S. Nagar under Punjab RERA (rera.punjab.gov.in) and Punjab Easy Registry (easyregistry.punjab.gov.in), sharing uniform 5%–7% Stamp Duty + 1% Registration rules.",
+        "Verify Both Jurisdictions Equally: Both belts sit in District S.A.S. Nagar under Punjab RERA (rera.punjab.gov.in) and Punjab Easy Registry (easyregistry.punjab.gov.in), sharing uniform 5.25%–7.25% Stamp Duty & Infra + 1% Registration (capped at ₹2,00,000) rules.",
       ],
       links: [
         {
@@ -169,14 +176,14 @@ export const zirakpurKhararGuide: Article = {
           "Tehsil / Corridor Pocket",
           "Official Flat Collector Baseline",
           "Official Plot Collector Baseline",
-          "Worked ₹75 Lakh Statutory Outlay (5%–7% Duty + 1% Reg.)",
+          "Worked ₹75 Lakh Statutory Outlay (5.25%–7.25% Duty+Infra + 1% Reg.)",
         ],
         rows: [
           [
             "Zirakpur PR-7 & Core Urban Strips",
             "₹3,500 – ₹4,400 / sq ft",
             "₹28,000 – ₹42,000+ / sq yd",
-            "Female (6%): ₹4.50L | Joint (7%): ₹5.25L | Male (8%): ₹6.00L",
+            "Female (6.25%): ₹4,68,750 | Joint (7.25%): ₹5,43,750 | Male (8.25%): ₹6,18,750",
           ],
           [
             "Zirakpur VIP Road & Peer Muchalla",
@@ -194,7 +201,7 @@ export const zirakpurKhararGuide: Article = {
             "Kharar Sector 115 & Sunny Enclave (123–125)",
             "₹2,500 – ₹3,800 / sq ft (Bajwa Sec 125 ₹2,500 Order 1550)",
             "₹18,000 – ₹28,000 / sq yd (Sunny Enclave Tehsil Mohali ₹15,000)",
-            "For ₹50L Kharar 2 BHK: Female ₹3.00L | Joint ₹3.50L | Male ₹4.00L",
+            "For ₹50L Kharar 2 BHK: Female ₹3,12,500 | Joint ₹3,62,500 | Male ₹4,12,500",
           ],
           [
             "Sectors 117–119 (Gillco Park Hills / TDI)",
@@ -323,11 +330,11 @@ export const zirakpurKhararGuide: Article = {
         businessName: "Vedang Properties",
         ratingText: "5.0 ★ Rating on Google (Verified Mohali & Tricity Advisory)",
         address:
-          "#171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Mohali, Punjab 140306",
+          "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
         profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
         reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
         directionsUrl:
-          "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
         badge: "Zirakpur PR-7 & Kharar Verified Shortlisting",
       },
       links: [

@@ -59,7 +59,7 @@ const milestones = [
   {
     figure: "7 Days",
     label: "Open for Consultations",
-    subtext: `${businessHours.officeHoursDisplay} at MCC-2 Aerocity.`,
+    subtext: `${businessHours.officeHoursDisplay} at 171, MCC - 2, Gmada Aerocity, Matran.`,
   },
   {
     figure: "100%",

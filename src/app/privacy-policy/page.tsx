@@ -85,7 +85,7 @@ export default function PrivacyPolicyPage() {
               <p className="mt-3">
                 Vedang Properties (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) operates the real
                 estate consultancy and property advisory platform based at 171,
-                MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar (Mohali),
+                MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran,
                 Punjab 140306.
               </p>
               <p className="mt-3">

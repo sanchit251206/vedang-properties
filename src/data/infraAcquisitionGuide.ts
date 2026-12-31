@@ -11,8 +11,8 @@ export const infraAcquisitionGuide: Article = {
   faqHeading: "Questions about Mohali roads, Aerotropolis and the Tricity Metro",
   excerpt:
     "Which parts of NH-205A are open? Check the Ambala and Kurali routes, Aerotropolis hearing dates and Tricity Metro plans.",
-  date: "16 Dec 2026",
-  updatedDate: "18 Dec 2026",
+  date: "30 Dec 2026",
+  updatedDate: "30 Dec 2026",
   author: "Vedang Properties",
   webStorySlug: "mohali-december-2026-infrastructure-sia-metro",
   readTime: "11 min read",
@@ -34,11 +34,18 @@ export const infraAcquisitionGuide: Article = {
     "Chandigarh Tricity Metro Status",
     "Bakarpur Chatt Naraingarh SIA",
   ],
+  quickAnswer:
+    "The 30-km Ambala–IT City Package-I greenfield corridor connects into the operational 31.23-km IT City–Kurali NH-205A stretch alongside a 10.30-km PR-07 spur and 8.5-km airport link. Separately, GMADA notified a 62-acre Aerotropolis Pocket-A SIA on December 8, 2026 across Chatt, Bakarpur, and Naraingarh, while MoHUA confirms no Tricity Metro DPR is submitted yet.",
+  geo: {
+    latitude: "30.6335",
+    longitude: "76.7684",
+    locality: "NH-205A Ambala–Mohali–Kurali Corridor & Aerotropolis Pocket-A, SAS Nagar",
+  },
   keyTakeaways: [
-    "IT City Chowk to Kurali is open. As of 18 December 2026, we could not verify an NHAI opening notice for the Ambala stretch.",
+    "IT City Chowk to Kurali is open. As of 30 December 2026, we could not verify an official NHAI opening notice confirming full traffic on the Ambala stretch (Package 1).",
     "The alternate airport route opened in stages. The PR-7 spur is a separate project linking NH-205A with the Zirakpur Bypass.",
     "The 8 December social impact assessment covers 62 acres across Chatt, Bakarpur and Naraingarh.",
-    "Separate public hearings are scheduled for 18 and 22 December for the Aerotropolis Extension and 24 December for Dharamgarh.",
+    "Separate Section 16(5) public hearings were notified for 18 and 22 December (Aerotropolis Extension) and 24 December (Dharamgarh); verify post-hearing orders directly on gmada.gov.in.",
     "The parliamentary replies cited here describe metro planning. They give no construction start date.",
   ],
   sources: [
@@ -121,7 +128,7 @@ export const infraAcquisitionGuide: Article = {
         "The table separates roads in use from planned links and lists the land notices affecting villages around Aerotropolis.",
       ],
       table: {
-        caption: "Mohali road projects and land notices as of 18 December 2026",
+        caption: "Mohali road projects and land notices as of 30 December 2026",
         headers: [
           "Project / Statutory Notice",
           "Length / Acreage",
@@ -141,7 +148,7 @@ export const infraAcquisitionGuide: Article = {
             "NH-205A Package 1 (Devinagar / Ambala to IT City Chowk)",
             "~30 km (~30.8 km w/ Lalru spur, 6-lane)",
             "NHAI Bharatmala (₹1,641.66 Cr)",
-            "15 December was the reported target. Opening to traffic was unconfirmed as of 18 December 2026.",
+            "15 December was the reported target. Official NHAI opening remained unconfirmed as of 30 December 2026.",
             "Check the route with NHAI before relying on this bypass for travel via IT City.",
           ],
           [
@@ -247,7 +254,7 @@ export const infraAcquisitionGuide: Article = {
       heading: "3. Aerotropolis land assessment and GMADA hearing dates",
       paragraphs: [
         "On 8 December 2026, Punjab’s housing department ordered a social impact assessment (SIA) for 62 acres in Aerotropolis Pocket A. The study covers 32 acres in Chatt, 26 in Bakarpur and 4 in Naraingarh. It follows a High Court decision setting aside earlier acquisition proceedings.",
-        "Separate hearings cover resettlement for the Aerotropolis Extension and Expo City. The reported schedule places Sekhan Majra and Khijargarh on 18 December, Banur and Tangori on 22 December, and Dharamgarh on 24 December. Confirm the time and venue in the latest GMADA notice before travelling.",
+        "Separate hearings cover resettlement for the Aerotropolis Extension and Expo City. The December 2026 notice schedule listed Sekhan Majra and Khijargarh for 18 December, Banur and Tangori for 22 December, and Dharamgarh for 24 December. Those dates have passed—check gmada.gov.in for post-hearing orders, minutes, or adjourned dates.",
       ],
       masterPlan: {
         title: "Mohali master plan",
@@ -282,7 +289,7 @@ export const infraAcquisitionGuide: Article = {
           [
             "Mohali Expo City (Village Dharamgarh Parcel)",
             "75.0563 Acres in Dharamgarh (inside ~183-acre project w/ Safipur, Ladiyali & Rurka)",
-            "Section 16(5) RFCTLARR Public Hearing scheduled Dec 24, 2026 (11:30 AM, Gurdwara Pind Dharamgarh)",
+            "Section 16(5) RFCTLARR Public Hearing notified for Dec 24, 2026 (11:30 AM, Gurdwara Pind Dharamgarh; confirm post-hearing record)",
             "Commercial/exhibition/tech hub where policy provides commercial plot pooling (~800 sq yd/acre for eligible owners)",
           ],
         ],
@@ -345,7 +352,7 @@ export const infraAcquisitionGuide: Article = {
         "2. Check GMADA Plot Status & Transfer Permission: Confirm whether an urban estate parcel holds a registered Conveyance Deed, Allotment Letter, or Land-Pooling LOI—check original estate ledgers on puda.gov.in and budget GMADA 2.5% transfer fee (for un-conveyed sites) where applicable.",
         "3. Confirm Highway Access & CLU Zoning on Ground: For parcels targeting commercial, warehousing, or industrial use along Banur–Tepla, PR-9, or Ghanaur Road, verify Change of Land Use (CLU) permissibility and highway Right-of-Way / access NOC rules rather than verbal highway frontage assurances.",
         "4. Cross-Check RERA & Collector Floors: Every plotted/group-housing promoter asset (>500 sq m / >8 units) must carry a live Punjab RERA registration on rera.punjab.gov.in, and Stamp Duty applies on the higher of agreement price or sasnagar.nic.in DC Collector Rate.",
-        "5. Model Total All-In Cash Outflow Early: Run agreement value and applicable SAS Nagar Tehsil (Mohali, Kharar, Dera Bassi, or Banur) collector baseline through Punjab's 5%–7% Stamp Duty + 1% Registration Fee ceiling (₹2,00,000) and TDS thresholds before closing.",
+        "5. Model Total All-In Cash Outflow Early: Run agreement value and applicable SAS Nagar Tehsil (Mohali, Kharar, Dera Bassi, or Banur) collector baseline through Punjab's 5.25%–7.25% Stamp Duty & Infrastructure Charges + 1% Registration Fee ceiling (₹2,00,000) and TDS thresholds before closing.",
       ],
       links: [
         {
@@ -371,7 +378,7 @@ export const infraAcquisitionGuide: Article = {
       question:
         "Did the Ambala–Mohali Greenfield Expressway (NH-205A) open by December 2026?",
       answer:
-        "The 31.23 km section between IT City Chowk and Kurali is open. Reports gave 15 December 2026 as a target for the 30 km section from Devinagar near Ambala to IT City Chowk. As of 18 December, we could not verify an NHAI notice confirming that traffic had started on that section.",
+        "The 31.23 km section between IT City Chowk and Kurali is open. Reports gave 15 December 2026 as a target for the 30 km section from Devinagar near Ambala to IT City Chowk. As of 30 December 2026, we could not verify an official NHAI notice confirming full traffic had started on that section.",
     },
     {
       question:
@@ -383,7 +390,7 @@ export const infraAcquisitionGuide: Article = {
       question:
         "What is the December 24, 2026 GMADA hearing for Village Dharamgarh and Expo City?",
       answer:
-        "GMADA's Land Acquisition Collector (S.A.S. Nagar) scheduled a statutory public hearing under Section 16(5) of the RFCTLARR Act, 2013 on December 24, 2026 (11:30 AM at Gurdwara Pind Dharamgarh) covering 75.0563 acres in Village Dharamgarh as part of the ~183-acre Mohali Expo City project (alongside Safipur, Ladiyali, and Rurka), alongside Dec 18 and Dec 22 Section 16(5) hearings for the ~1,311-acre Aerotropolis Extension in Sekhan Majra and Tangori.",
+        "GMADA's Land Acquisition Collector (S.A.S. Nagar) notified a statutory public hearing under Section 16(5) of the RFCTLARR Act, 2013 for December 24, 2026 (11:30 AM at Gurdwara Pind Dharamgarh) covering 75.0563 acres in Village Dharamgarh as part of the ~183-acre Mohali Expo City project (alongside Safipur, Ladiyali, and Rurka), alongside Dec 18 and Dec 22 Section 16(5) hearings for the ~1,311-acre Aerotropolis Extension in Sekhan Majra and Tangori.",
     },
     {
       question:

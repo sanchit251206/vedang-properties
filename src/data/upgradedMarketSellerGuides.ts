@@ -17,11 +17,11 @@ export const upgradedMarketSellerGuides: Article[] = [
       "Frequently asked questions: Mohali real estate trends, demand drivers & buyer search intent",
     excerpt:
       "Track what homebuyers, NRIs, and commercial investors are searching across Mohali, Zirakpur PR-7, Kharar Sector 115, Sector 66B/IT City, Sectors 88–89, Aerotropolis, and New Chandigarh—mapped against ₹8,528 Cr GMADA e-auction realizations and late-2026 policy updates.",
-    date: "14 Jul 2026",
-    updatedDate: "12 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     author: baseAuthor,
     readTime: "14 min read",
-    image: "/images/blog-area-comparison.jpg",
+    image: "/images/mohali-skyline-hero-v2.png",
     imageAlt:
       "Modern urban commercial and residential skyline in Greater Mohali Punjab",
     tags: [
@@ -32,6 +32,13 @@ export const upgradedMarketSellerGuides: Article[] = [
       "Flats in Zirakpur PR-7",
       "Flats in Kharar Sector 115",
     ],
+    quickAnswer:
+      "Late-2026 buyer search demand across Greater Mohali splits cleanly into sub-₹1 Cr residential corridors (Zirakpur PR-7, Kharar Sector 115, Dera Bassi), ₹1–3 Cr family upgrades (GMADA Aerocity, IT City, Sectors 88–89, TDI City 117–119, New Chandigarh), and commercial/land enquiries around Banur–Tepla and Dharamgarh—backed by ₹8,528 Cr GMADA e-auction realizations and statutory collector-rate revisions.",
+    geo: {
+      latitude: "30.6805",
+      longitude: "76.7270",
+      locality: "Greater Mohali & Chandigarh Tricity, Punjab",
+    },
     keyTakeaways: [
       "Over 60% of high-intent Mohali residential searches now target ₹1 Crore+ assets (Sector 66B/IT City, Sectors 88–89, Aerocity, Eco City 1–2), while sub-₹1 Crore demand drives high search volume in Zirakpur PR-7 and Kharar Sector 115.",
       "GMADA shifted residential supply almost entirely from lottery draws to online e-auctions on puda.enivida.com—generating ₹3,136.97 Cr in March 2026 and ₹5,391.49 Cr in August 2026 (including Sector 62's 27.78-acre ₹1,742.31 Cr deal).",
@@ -294,8 +301,8 @@ export const upgradedMarketSellerGuides: Article[] = [
       "Frequently asked questions: choosing between Aerocity, IT City, Kharar, Zirakpur & New Chandigarh",
     excerpt:
       "Pick the right Greater Mohali corridor with zero bias: compare all five Tricity growth belts by exact budget tier (₹40L to ₹5 Cr+), GMADA planning vs private MC colonies, DC Collector floors, rental yields, and active 2026 road/bypass realities.",
-    date: "19 Jun 2026",
-    updatedDate: "18 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     webStorySlug: "aerocity-it-city-aerotropolis",
     author: baseAuthor,
     readTime: "16 min read",
@@ -310,6 +317,13 @@ export const upgradedMarketSellerGuides: Article[] = [
       "New Chandigarh vs IT City",
       "Tricity Corridor Matrix 2027",
     ],
+    quickAnswer:
+      "Compare Tricity corridors by budget and jurisdiction: Kharar Sector 115 (~₹42L–₹82L) and Dera Bassi (~₹32L–₹75L+) maximize sub-₹85L space; Zirakpur PR-7 (~₹80L–₹1.60 Cr+) serves high-rise amenities; TDI City 117–119 (~₹75L–₹1.35 Cr+) bridges PR-7 and NH-21; while GMADA Aerocity, IT City, and New Chandigarh command higher plotted premiums backed by structured urban estates.",
+    geo: {
+      latitude: "30.6550",
+      longitude: "76.7450",
+      locality: "Aerocity, IT City, Kharar, Zirakpur & New Chandigarh, Punjab",
+    },
     keyTakeaways: [
       "Planning authority creates a sharp structural divide: Aerocity, IT City, Sectors 88–89, and New Chandigarh Eco City 1–2 are GMADA-engineered sector estates, whereas Zirakpur (Dera Bassi tehsil) and Kharar depend on individual RERA/CLU colonies inside Municipal limits.",
       "Under ₹1 Crore buyers belong mainly in Kharar Sector 115 / Sunny Enclave (₹38L–₹85L+ flats & floors maximizing sq ft) or Zirakpur PR-7 / VIP Road (₹52L–₹1.05 Cr+ high-rises maximizing Panchkula/Ambala/Airport links).",
@@ -523,11 +537,11 @@ export const upgradedMarketSellerGuides: Article[] = [
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Mohali & Tricity Advisory)",
           address:
-            "#171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Mohali, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Compare Mohali, Zirakpur, Kharar & New Chandigarh",
         },
         links: [
@@ -601,8 +615,8 @@ export const upgradedMarketSellerGuides: Article[] = [
       "Frequently asked questions: selling flats, plots & kothis cleanly in Mohali (2026–2027)",
     excerpt:
       "Prepare for a property sale in Mohali, Zirakpur, Kharar, or New Chandigarh. Review the asking price, seller documents, GMADA dues, withholding, and how you will hand over the property.",
-    date: "19 Jun 2026",
-    updatedDate: "12 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     author: baseAuthor,
     readTime: "16 min read",
     image: "/images/blog-owner-checklist.jpg",
@@ -616,6 +630,13 @@ export const upgradedMarketSellerGuides: Article[] = [
       "NRI Sell Property Mohali TDS",
       "Property TDS Form 141",
     ],
+    quickAnswer:
+      "Before listing a Mohali property for sale, verify your Conveyance Deed vs un-conveyed GMADA allotment status, pull a dated UPN zero-dues ledger/NDC on puda.gov.in (or mSeva UPID tax receipt), budget GMADA's 2.5% administrative transfer fee for applicable un-conveyed sales, confirm 12.5% LTCG / buyer TDS compliance (Form 141 Sch B for residents or Sch E for NRIs), and check active S.A.S. Nagar collector floors.",
+    geo: {
+      latitude: "30.6371",
+      longitude: "76.7582",
+      locality: "GMADA Aerocity & S.A.S. Nagar (Mohali), Punjab",
+    },
     keyTakeaways: [
       "Properties held >24 months qualify for LTCG: acquisitions on/after July 23, 2024 pay flat 12.5% without indexation, whereas Resident Individuals & HUFs holding property bought BEFORE July 23, 2024 can pay whichever is LOWER—12.5% (no indexation) OR 20% (with CII indexation).",
       "Save Capital Gains tax cleanly via Section 54 (reinvesting residential gains) or Section 54F (reinvesting net consideration from plots/commercial into one Indian residential house), both capped at ₹10 Crore, using PSU CGAS accounts before ITR due date.",
@@ -650,9 +671,9 @@ export const upgradedMarketSellerGuides: Article[] = [
       },
     ],
     map: {
-      title: "Sell Your Property in Mohali — Vedang Properties Desk (Aerocity MCC 2)",
-      query: "Vedang Properties 171 MCC 2 GMADA Aerocity Mohali",
-      href: "https://www.google.com/maps/search/?api=1&query=Vedang+Properties+171+MCC+2+GMADA+Aerocity+Mohali",
+      title: "Sell Your Property in Mohali — Vedang Properties Desk (171, MCC - 2, Gmada Aerocity, Matran)",
+      query: "Vedang Properties 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
+      href: "https://www.google.com/maps/search/?api=1&query=Vedang+Properties+171,+MCC+-+2,+Gmada+Aerocity,+Sahibzada+Ajit+Singh+Nagar,+Matran,+Punjab+140306",
     },
     sections: [
       {
@@ -803,11 +824,11 @@ export const upgradedMarketSellerGuides: Article[] = [
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Aerocity & Mohali Advisory)",
           address:
-            "#171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Mohali, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Pre-Vetted Owner Resale & NRI Assistance",
         },
         links: [

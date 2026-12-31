@@ -16,26 +16,26 @@ export function ListingCard({ listing }: { listing: PropertyListing }) {
     <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-black/10 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-950/10">
       <Link
         href={`/listings/${listing.slug}`}
-        className="relative block aspect-[4/3] overflow-hidden bg-[#ece7da]"
+        className="relative block aspect-square overflow-hidden bg-[#f4efe3]"
       >
         <Image
           src={listing.image}
           alt={listing.imageAlt}
           fill
-          className="object-cover transition duration-500 group-hover:scale-[1.025]"
+          className="object-contain transition duration-500 group-hover:scale-[1.02]"
           sizes="(min-width: 1280px) 31vw, (min-width: 768px) 46vw, 100vw"
         />
-        <div className="absolute left-3 top-3 flex flex-wrap gap-2">
-          <span className="rounded-full bg-[#10383a] px-3 py-1 text-xs font-semibold text-white shadow-sm">
-            {listing.category}
-          </span>
-          <span className="rounded-full bg-[#d6a74e] px-3 py-1 text-xs font-semibold text-[#10383a] shadow-sm">
-            {listing.status}
-          </span>
-        </div>
       </Link>
 
       <div className="flex flex-1 flex-col p-5">
+        <div className="mb-3 flex flex-wrap gap-2">
+          <span className="rounded-full bg-[#10383a] px-2.5 py-0.5 text-xs font-semibold text-white">
+            {listing.category}
+          </span>
+          <span className="rounded-full bg-[#d6a74e] px-2.5 py-0.5 text-xs font-semibold text-[#10383a]">
+            {listing.status}
+          </span>
+        </div>
         <p className="text-xs font-semibold uppercase tracking-[0.08em] text-clay">
           {listing.transaction}
         </p>

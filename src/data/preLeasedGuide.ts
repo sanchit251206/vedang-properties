@@ -13,8 +13,8 @@ export const preLeasedCommercialGuide: Article = {
     "Frequently asked questions: Pre-leased commercial property, SCO yields & GST/TDS in Mohali",
   excerpt:
     "Compare pre-leased retail, bank and office spaces in CP67, PR-7 Airport Road, Jubilee Walk and Sector 82. Estimate net yield after acquisition costs, maintenance and vacancy, and check how GST and withholding affect cash flow.",
-  date: "05 Dec 2026",
-  updatedDate: "12 Dec 2026",
+  date: "30 Dec 2026",
+  updatedDate: "30 Dec 2026",
   author: "Vedang Properties",
   webStorySlug: "pre-leased-commercial-mohali-yields",
   readTime: "13 min read",
@@ -31,6 +31,13 @@ export const preLeasedCommercialGuide: Article = {
     "Sector 82 JLPL",
     "Commercial Rent GST and TDS",
   ],
+  quickAnswer:
+    "Pre-leased commercial suites and SCO floors in CP67 (Sector 67), Jubilee Walk (Sector 70), PR-7 Airport Road, and Sector 82 JLPL typically earn 6.0%–8.5% gross rental yields with ~15% escalations every 3 years. Official DC commercial land collector rates sit at ₹84,000/sq yd in Aerocity/IT City 82A, ₹1,26,000/sq yd in Sectors 63–69, and ₹1,54,000/sq yd in Sector 70.",
+  geo: {
+    latitude: "30.6805",
+    longitude: "76.7270",
+    locality: "CP67 Sector 67, PR-7 Airport Road & Sector 82 JLPL, Mohali",
+  },
   keyTakeaways: [
     "Pre-leased commercial assets across CP67 (Sector 67), PR-7 Airport Road, Jubilee Walk, and Sector 82 generate 6.0%–8.5% gross yields vs roughly 1.5%–3.5% for Tricity residential flats.",
     "Divide annual rent after operating expenses and vacancy by the total cost of buying the property, including stamp duty and registration.",
@@ -233,11 +240,11 @@ export const preLeasedCommercialGuide: Article = {
         businessName: "Vedang Properties",
         ratingText: "5.0 ★ Rating on Google (Verified Mohali & Aerocity Advisory)",
         address:
-          "#171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Mohali, Punjab 140306",
+          "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
         profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
         reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
         directionsUrl:
-          "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+          "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
         badge: "Pre-Leased Yield & Lease Verification Desk",
       },
     },

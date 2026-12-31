@@ -1,4 +1,4 @@
-export const reviewed = "18 Dec 2026";
+export const reviewed = "30 Dec 2026";
 export const sources = {
   eco: "https://gmada.gov.in/sites/default/files/2026-12/New%20Doc%2012-11-2026%2009.51.pdf",
   form: "https://gmada.gov.in/sites/default/files/2026-02/Eco%20City%203%20Form%20Updated.pdf",

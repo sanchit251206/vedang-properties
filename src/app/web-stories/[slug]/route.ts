@@ -95,7 +95,7 @@ export async function GET(
         : "";
 
       return `
-    <amp-story-page id="slide-${escapeHtml(slide.id)}" class="${isLast ? "with-outlink" : "story-page"}">
+    <amp-story-page id="slide-${escapeHtml(slide.id)}" class="${isLast ? "with-outlink" : "story-page"}${slide.fit ? " has-map" : ""}">
       <amp-story-grid-layer template="fill" class="${imageClass}">
         <amp-img
           src="${escapeHtml(slideImageUrl)}"
@@ -160,16 +160,37 @@ export async function GET(
     amp-img img {
       object-fit: cover;
     }
-    .map-image amp-img img {
-      object-fit: contain;
-      object-position: center 24%;
+    .map-image,
+    .map-detail {
+      background: linear-gradient(180deg, #0d2b2d 0%, #081c1e 100%);
+      padding: 54px 14px 205px;
+      align-content: center;
+      justify-content: center;
     }
+    .with-outlink .map-image,
+    .with-outlink .map-detail {
+      padding-bottom: 245px;
+    }
+    .map-image amp-img,
     .map-detail amp-img {
+      width: 100%;
+      height: 100%;
+      max-height: 100%;
       overflow: hidden;
     }
+    .map-image amp-img img,
     .map-detail amp-img img {
-      object-position: 82% center;
-      transform: scale(1.75);
+      object-fit: contain;
+      object-position: center center;
+    }
+    .has-map .scrim {
+      background: linear-gradient(
+        180deg,
+        rgba(8, 28, 30, 0) 0%,
+        rgba(8, 28, 30, 0) 62%,
+        rgba(8, 28, 30, 0.94) 74%,
+        #081c1e 100%
+      );
     }
     .scrim {
       width: 100%;

@@ -25,6 +25,8 @@ export type WebStory = {
   slides: WebStorySlide[];
 };
 
+const expoEcoPoster = "/images/web-story-expo-city-eco-city-4";
+const aeroZirakpurPoster = "/images/web-story-aero-city-zirakpur-mohali";
 const infraDecPoster = "/images/web-story-mohali-highway-december-2026";
 const zirakpurKhararPoster = "/images/web-story-zirakpur-kharar";
 const ecoCityPoster = "/images/web-story-new-chandigarh-eco-city";
@@ -35,6 +37,156 @@ const itCityPoster = "/images/web-story-gmada-it-city";
 export const webStories: WebStory[] = [
   ...decemberStories,
   {
+    slug: "expo-city-eco-city-4-mohali-brief",
+    articleSlug:
+      "expo-city-mohali-sector-101-dharamgarh-banur-tepla-eco-city-4-kansal-guide",
+    title: "Expo City Dharamgarh, Banur–Tepla & Eco City 4 Kansal",
+    description:
+      "Separate Dec 2026 GMADA hearings in Dharamgarh and Kansal from ready IT City Sector 83 commercial leases and Banur–Tepla industrial land.",
+    category: "Acquisition & Land",
+    date: "2026-12-31",
+    updatedDate: "2026-12-31",
+    poster: expoEcoPoster,
+    largeText: true,
+    ctaLabel: "Read the acquisition brief",
+    slides: [
+      {
+        id: "cover",
+        kicker: "31 December 2026",
+        headline: "Expo City, Banur–Tepla & Eco City 4",
+        summary:
+          "Which corridors have plots or space today, and which villages are still in land hearings?",
+        image: `${expoEcoPoster}.jpg`,
+        imageAlt:
+          "Architectural view of a modern convention campus beside open green Mohali fields at golden hour",
+        imageWidth: 768,
+        imageHeight: 1024,
+      },
+      {
+        id: "expo-dharamgarh",
+        kicker: "Expo City · ~183 Acres",
+        headline: "Dharamgarh & Banur hearings",
+        summary:
+          "Banur (22 Dec) and 75.05 acres in Dharamgarh (24 Dec) passed initial Sec 16(5) hearing dates. No public booth draw is live.",
+        image: "/images/expo-city-eco-city-4-banur-mohali-hero.webp",
+        imageAlt:
+          "Modern convention centre and wide landscaped boulevard leading into Punjab green fields",
+        imageWidth: 1376,
+        imageHeight: 768,
+      },
+      {
+        id: "sec101-83",
+        kicker: "IT City Sectors 83 & 101",
+        headline: "Ready commercial leases",
+        summary:
+          "IT City Sector 83 and 101-A hold active sector grids—including 15,000 sq ft commercial office space ready to inspect.",
+        image: "/images/area-it-city.jpg",
+        imageAlt: "Contemporary corporate office complex in IT City Mohali",
+        imageWidth: 1400,
+        imageHeight: 933,
+      },
+      {
+        id: "banur-tepla",
+        kicker: "Banur–Tepla & Rajpura",
+        headline: "Industrial & warehouse belts",
+        summary:
+          "Private industrial plots quote ~₹1,600–₹2,400+/sq ft; raw highway bighas require PLRS Jamabandi, CLU and NHAI checks.",
+        image: "/images/gmada-aerotropolis-master-plan-preview.jpg",
+        imageAlt:
+          "S.A.S. Nagar regional zoning plan showing Sector 101, Aerotropolis and southern Banur feeder corridors",
+        imageWidth: 1400,
+        imageHeight: 1211,
+        fit: "contain",
+      },
+      {
+        id: "eco-city-4",
+        kicker: "Eco City 4 · Kansal",
+        headline: "518–526 acres in hearings",
+        summary:
+          "Kansal (~183 Ac) held its Section 16(5) hearing on 16 Dec 2026. No brochure, map, or plot draw exists yet.",
+        image: "/images/gmada-eco-city-1-layout-preview.jpg",
+        imageAlt: "GMADA Eco City numbered layout drawing for Phase 1 in New Chandigarh",
+        imageWidth: 1600,
+        imageHeight: 1080,
+        fit: "contain",
+      },
+    ],
+  },
+  {
+    slug: "aero-city-zirakpur-vs-mohali-3bhk",
+    articleSlug:
+      "aero-city-zirakpur-vs-gmada-aerocity-mohali-3bhk-flats-guide",
+    title: "Aero City Zirakpur vs GMADA Aerocity: 3 BHK Guide",
+    description:
+      "Compare PR-7 Zirakpur 3 BHK societies with GMADA Aerocity Blocks A–J by price per sq ft, carpet area, OC and S+4 bank-loan rules.",
+    category: "3 BHK Buyers",
+    date: "2026-12-31",
+    updatedDate: "2026-12-31",
+    poster: aeroZirakpurPoster,
+    largeText: true,
+    ctaLabel: "Read 3 BHK comparison",
+    slides: [
+      {
+        id: "cover",
+        kicker: "3 BHK Comparison · 2026",
+        headline: "Aero City Zirakpur vs Mohali?",
+        summary:
+          "Clarify PR-7 Zirakpur high-rises against GMADA Aerocity floors before paying a token.",
+        image: `${aeroZirakpurPoster}.jpg`,
+        imageAlt:
+          "Golden-hour residential apartment towers along a landscaped airport highway boulevard",
+        imageWidth: 768,
+        imageHeight: 1024,
+      },
+      {
+        id: "two-sides",
+        kicker: "Check the boundary",
+        headline: "Two different jurisdictions",
+        summary:
+          "PR-7 Zirakpur flats sit under MC Zirakpur; GMADA Aerocity (Blocks A–J) follows Tehsil Mohali plotted rules.",
+        image: "/images/aero-city-zirakpur-vs-mohali-3bhk-hero.webp",
+        imageAlt:
+          "200-foot landscaped boulevard separating gated high-rise towers from plotted independent homes",
+        imageWidth: 1376,
+        imageHeight: 768,
+      },
+      {
+        id: "price-bands",
+        kicker: "Rates by pocket",
+        headline: "PR-7 vs VIP vs Peer Muchalla",
+        summary:
+          "PR-7 runs ~₹5,200–₹6,800+/sq ft, VIP Road ~₹5,400–₹5,800+, Peer Muchalla ~₹5,000–₹6,400, vs ₹8k–₹12k+ in Aerocity.",
+        image: "/images/area-zirakpur.jpg",
+        imageAlt: "Modern residential development in the Zirakpur PR-7 corridor",
+        imageWidth: 1400,
+        imageHeight: 1400,
+      },
+      {
+        id: "s4-loans",
+        kicker: "Builder floor check",
+        headline: "S+4 withdrawn in April 2026",
+        summary:
+          "Reverted PUDA 2021 / Municipal 2018 height rules mean an unsanctioned 4th floor risks OC gaps and home-loan refusal.",
+        image: "/images/area-aerocity.jpg",
+        imageAlt: "Plotted independent residential house in GMADA Aerocity Mohali",
+        imageWidth: 1400,
+        imageHeight: 933,
+      },
+      {
+        id: "rera-oc",
+        kicker: "Before paying bayana",
+        headline: "Verify tower OC & PSPCL",
+        summary:
+          "Match the Punjab RERA phase (PBRERA-SAS79-*), licensed colony PDF, domestic meters, and carpet area.",
+        image: "/images/gmada-aerocity-master-plan-preview.jpg",
+        imageAlt: "Official GMADA Aerocity Blocks A to J layout plan near Airport Road",
+        imageWidth: 1600,
+        imageHeight: 1200,
+        fit: "contain",
+      },
+    ],
+  },
+  {
     slug: "mohali-december-2026-infrastructure-sia-metro",
     articleSlug:
       "mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide",
@@ -42,15 +194,15 @@ export const webStories: WebStory[] = [
     description:
       "A December 2026 guide to NH-205A, the airport link, the 62-acre Aerotropolis study and the proposed Tricity Metro.",
     category: "Market News",
-    date: "2026-12-16",
-    updatedDate: "2026-12-18",
+    date: "2026-12-30",
+    updatedDate: "2026-12-30",
     poster: infraDecPoster,
     largeText: true,
     ctaLabel: "Read the full Mohali guide",
     slides: [
       {
         id: "cover",
-        kicker: "16 December 2026",
+        kicker: "30 December 2026",
         headline: "What’s changing in Mohali?",
         summary:
           "Follow the expressway, check airport access and see which villages the Aerotropolis study covers.",
@@ -65,7 +217,7 @@ export const webStories: WebStory[] = [
         kicker: "NH-205A",
         headline: "IT City to Kurali is open",
         summary:
-          "15 December was the target for the Ambala section. As of 18 December, we could not confirm it had opened.",
+          "15 December was the target for the Ambala section. As of 30 December, official NHAI opening remained unconfirmed.",
         image: "/images/zirakpur-pr7-kharar-corridor-hero.jpg",
         imageAlt: "Divided road lined with apartment buildings and trees",
         imageWidth: 1376,
@@ -92,7 +244,7 @@ export const webStories: WebStory[] = [
         imageAlt: "Detail of the Mohali zonal plan around the airport and Bakarpur",
         imageWidth: 1400,
         imageHeight: 1211,
-        fit: "detail",
+        fit: "contain",
       },
       {
         id: "tricity-metro-check",
@@ -114,9 +266,9 @@ export const webStories: WebStory[] = [
     description:
       "Compare Zirakpur PR-7 & VIP Road against Kharar Sector 115 & Sunny Enclave (123–125): ₹38L–₹95L flat rates, collector floors, NHAI bypass & RERA checks.",
     category: "Zirakpur & Kharar",
-    date: "2026-12-07",
+    date: "2026-12-30",
     poster: zirakpurKhararPoster,
-    updatedDate: "2026-12-12",
+    updatedDate: "2026-12-30",
     ctaLabel: "Read corridor guide",
     slides: [
       {
@@ -188,9 +340,9 @@ export const webStories: WebStory[] = [
     description:
       "Tap through official GMADA Eco City 1, 2 & MediCity maps, Majri ₹60,000/sq yd collector rates, Eco City 3 LOI cautions, and PLPA legal checks.",
     category: "New Chandigarh",
-    date: "2026-12-05",
+    date: "2026-12-30",
     poster: ecoCityPoster,
-    updatedDate: "2026-12-12",
+    updatedDate: "2026-12-30",
     ctaLabel: "Read map guide",
     slides: [
       {
@@ -263,9 +415,9 @@ export const webStories: WebStory[] = [
     title: "GMADA Sectors 88 and 89, Mohali",
     description: "Read the GMADA layout, match a plot to the plan, and know what to ask on a site visit.",
     category: "Plot guide",
-    date: "2026-12-05",
+    date: "2026-12-30",
     poster: sectorPoster,
-    updatedDate: "2026-12-12",
+    updatedDate: "2026-12-30",
     ctaLabel: "Read map guide",
     slides: [
       {
@@ -317,7 +469,8 @@ export const webStories: WebStory[] = [
     title: "Pre-leased commercial property in Mohali",
     description: "Compare lease terms, verify rent received, and calculate yield using your full acquisition cost.",
     category: "Commercial guide",
-    date: "2026-12-05",
+    date: "2026-12-30",
+    updatedDate: "2026-12-30",
     poster: commercialPoster,
     ctaLabel: "Read yield guide",
     slides: [
@@ -369,9 +522,9 @@ export const webStories: WebStory[] = [
     title: "GMADA IT City Mohali: A plot buyer’s guide",
     description: "Shortlist plots in Sectors 82-A, 83-A, and 101-A using the layout, site access, and property records.",
     category: "Buyer guide",
-    date: "2026-12-01",
+    date: "2026-12-30",
     poster: itCityPoster,
-    updatedDate: "2026-12-12",
+    updatedDate: "2026-12-30",
     ctaLabel: "Read IT City guide",
     slides: [
       {

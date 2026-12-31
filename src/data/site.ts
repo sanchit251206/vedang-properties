@@ -97,10 +97,16 @@ export type Article = {
   imageVariants?: string[];
   heroQuality?: 60 | 75;
   tags: string[];
+  quickAnswer?: string;
   keyTakeaways?: string[];
   webStorySlug?: string;
   sections: ArticleSection[];
   sources?: { label: string; href: string }[];
+  geo?: {
+    latitude: string;
+    longitude: string;
+    locality: string;
+  };
   map?: {
     title: string;
     query: string;
@@ -130,14 +136,21 @@ export const articles: Article[] = [
       "Frequently asked questions: GMADA IT City Mohali plot rates, allotment & investment (2027)",
     excerpt:
       "Comprehensive 2027 investment analysis of GMADA IT City Mohali across Sectors 82-A, 83-A, and 101-A: residential plot price matrix, IT corridors, circle rates, building bylaws, and buyer due diligence.",
-    date: "12 Nov 2026",
-    updatedDate: "18 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     author: "Vedang Properties",
     webStorySlug: "gmada-it-city-mohali-2027-guide",
     readTime: "14 min read",
-    image: "/images/gmada-it-city-master-plan-preview.jpg",
+    image: "/images/gmada-it-city-mohali-hero.jpg",
     imageAlt:
-      "Official GMADA IT City Mohali layout plan covering Sectors 82-A, 83-A, and 101-A along Airport Road PR-7",
+      "Golden-hour view of GMADA IT City Mohali corporate office campuses, 200-foot sector avenues, and plotted residential blocks toward the Shivalik hills",
+    quickAnswer:
+      "GMADA IT City Mohali spans Sectors 66B, 82A, 83A, and 101A along the airport corridor, combining residential plots, corporate campuses, and IT/ESDM commercial parcels. Compare exact block allotments against Tehsil Mohali collector baselines (residential ₹36,000/sq yd; IT City commercial SCO ₹84,000/sq yd), PUDA UPN ledgers, and active enhancement-charge notices before paying a token.",
+    geo: {
+      latitude: "30.6720",
+      longitude: "76.7550",
+      locality: "GMADA IT City (Sectors 66B, 82A, 83A & 101A), Mohali, Punjab",
+    },
     tags: [
       "GMADA IT City",
       "Sector 82-A Mohali",
@@ -352,18 +365,18 @@ export const articles: Article[] = [
       {
         heading: "How Vedang Properties assists IT City buyers and investors",
         paragraphs: [
-          "Located at #171 MCC-2 in GMADA Aerocity — directly on the Airport Road corridor and just 3 minutes from IT City Sectors 82-A and 83-A — Vedang Properties operates as an on-ground real estate advisory firm rather than an open-market broker.",
+          "Located at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306 — directly on the Airport Road corridor and just 3 minutes from IT City Sectors 82-A and 83-A — Vedang Properties operates as an on-ground real estate advisory firm rather than an open-market broker.",
           "Our advisory team performs physical plot demarcation checks, scrutinizes GMADA PUDA file records, facilitates direct seller negotiations with zero artificial markups, and coordinates seamless registration at the SAS Nagar Sub-Registrar office.",
         ],
         googleProfileCard: {
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
           address:
-            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Verified Aerocity & IT City Real Estate Hub",
         },
         links: [
@@ -386,7 +399,7 @@ export const articles: Article[] = [
       },
       {
         label: "District Administration SAS Nagar (Collector Rate Schedules)",
-        href: "https://sasnagar.punjab.gov.in/",
+        href: "https://sasnagar.nic.in/",
       },
       {
         label: "Real Estate Regulatory Authority (RERA Punjab)",
@@ -453,13 +466,20 @@ export const articles: Article[] = [
       "Frequently asked questions: GMADA Aerotropolis Mohali land pooling, pockets & allotment (2027)",
     excerpt:
       "Comprehensive 2027 investor roadmap for GMADA Aerotropolis Mohali across 5,500 acres: Pockets A to D layout, 14 revenue villages, land pooling LOI mechanics, pricing trends, and due diligence.",
-    date: "11 Nov 2026",
-    updatedDate: "18 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     webStorySlug: "aerotropolis-loi-numbered-plot",
     readTime: "15 min read",
-    image: "/images/gmada-aerotropolis-master-plan-preview.jpg",
+    image: "/images/aerotropolis-mohali-hero.jpg",
     imageAlt:
-      "GMADA Aerotropolis SAS Nagar regional master plan showing Pockets A, B, C, D expansion southward from Aerocity",
+      "Aerial view of GMADA Aerotropolis planned sectors and expressway approach leading toward Mohali International Airport",
+    quickAnswer:
+      "GMADA Aerotropolis spans planned southern airport pockets (A–I) along Zirakpur–Banur Road, largely originating as farmer land-pooling entitlements (LOIs) rather than numbered freehold plots. Always separate unnumbered LOIs from allotted plots, check active Section 4(1) SIA / Section 16(5) hearing boundaries on gmada.gov.in, and verify exact village Hadbast collector records before comparing quotes.",
+    geo: {
+      latitude: "30.6185",
+      longitude: "76.7795",
+      locality: "GMADA Aerotropolis (Pockets A–I), S.A.S. Nagar, Punjab",
+    },
     tags: [
       "GMADA Aerotropolis",
       "Aerotropolis Mohali",
@@ -652,18 +672,18 @@ export const articles: Article[] = [
       {
         heading: "How Vedang Properties guides Aerotropolis investors",
         paragraphs: [
-          "Based at #171 MCC-2 in GMADA Aerocity — just minutes from Pocket A and the Aerotropolis expansion zone — Vedang Properties provides specialized land-pooling advisory.",
+          "Based at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306 — just minutes from Pocket A and the Aerotropolis expansion zone — Vedang Properties provides specialized land-pooling advisory.",
           "We assist clients with direct, verified farmer-to-buyer LOI acquisitions, revenue record scrutiny at the Tehsil office, GMADA file verification at PUDA Bhawan, and transparent single-window transfer completions.",
         ],
         googleProfileCard: {
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
           address:
-            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Verified Aerocity & Aerotropolis Real Estate Hub",
         },
         links: [
@@ -690,7 +710,7 @@ export const articles: Article[] = [
       },
       {
         label: "District Administration SAS Nagar (Master Plan 2031)",
-        href: "https://sasnagar.punjab.gov.in/",
+        href: "https://sasnagar.nic.in/",
       },
     ],
     map: {
@@ -753,12 +773,19 @@ export const articles: Article[] = [
       "Frequently asked questions: Builder floors vs luxury apartments in Mohali (2027)",
     excerpt:
       "Detailed 2027 comparison between independent builder floors and luxury high-rise apartments in Mohali: land ownership (UDS), monthly maintenance, rental yields, amenities, and capital growth.",
-    date: "10 Nov 2026",
-    updatedDate: "18 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     readTime: "14 min read",
     image: "/images/builder-floors-vs-luxury-apartments-hero.jpg",
     imageAlt:
       "Architectural comparison between modern independent builder floors and luxury high-rise condominium towers in Mohali",
+    quickAnswer:
+      "Independent builder floors in Mohali deliver larger usable layouts, direct land/UDS share, and lower monthly CAM than gated high-rise apartments—while luxury towers on PR-7 Airport Road offer clubhouses, full security, power backup, and simpler resale financing. Check Punjab's April 2026 withdrawal of Stilt+4 rules for sanctioned height compliance before shortlisting any top floor.",
+    geo: {
+      latitude: "30.6805",
+      longitude: "76.7270",
+      locality: "Mohali Airport Road & GMADA Residential Sectors, Punjab",
+    },
     tags: [
       "Builder Floors Mohali",
       "Luxury Apartments Mohali",
@@ -892,17 +919,17 @@ export const articles: Article[] = [
         paragraphs: [
           "Choose an Independent Builder Floor if: You prioritize tangible freehold land equity, want low monthly holding costs (saving ₹1.5 Lakh+ annually in CAM), value private stilt parking without elevator waits, and seek maximum long-term capital compounding tied to rising GMADA land rates.",
           "Choose a Luxury High-Rise Apartment if: You prioritize resort-grade amenities, active social communities for children and seniors, 24/7 multi-tier security, and are comfortable paying recurring monthly maintenance charges.",
-          "At Vedang Properties (#171 MCC-2, GMADA Aerocity), our advisory team conducts unbiased side-by-side site inspections for both formats, reviewing title deeds, maintenance audits, and actual carpet area ratios before you commit.",
+          "At Vedang Properties (171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306), our advisory team conducts unbiased side-by-side site inspections for both formats, reviewing title deeds, maintenance audits, and actual carpet area ratios before you commit.",
         ],
         googleProfileCard: {
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
           address:
-            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Verified Mohali Residential Advisory Hub",
         },
         links: [
@@ -929,7 +956,7 @@ export const articles: Article[] = [
       },
       {
         label: "District Administration SAS Nagar (Collector Rate Schedules)",
-        href: "https://sasnagar.punjab.gov.in/",
+        href: "https://sasnagar.nic.in/",
       },
     ],
     map: {
@@ -992,12 +1019,19 @@ export const articles: Article[] = [
       "Frequently asked questions: Commercial property & SCO plots on Airport Road Mohali (2027)",
     excerpt:
       "Comprehensive 2027 investor roadmap for commercial real estate on Airport Road Mohali (PR-7): GMADA SCO plots, double-storey shop booths, rental yields (6-8%), LRD financing, and due diligence.",
-    date: "09 Nov 2026",
-    updatedDate: "12 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     readTime: "14 min read",
     image: "/images/gallery-commercial.jpg",
     imageAlt:
       "Modern commercial retail showroom and SCO facade on Airport Road PR-7 Mohali",
+    quickAnswer:
+      "Airport Road (PR-7) Mohali commercial assets—GMADA SCO plots, double-storey booths, and high-street retail showrooms—deliver typical gross rentals around ~6%–8% depending on frontage, anchor tenants, and catchment occupancy. Audit net yield after CAM/property tax/GST, sanctioned parking bays, registered lease lock-in clauses, and collector valuations before committing capital.",
+    geo: {
+      latitude: "30.6805",
+      longitude: "76.7270",
+      locality: "Airport Road (PR-7) Commercial Corridor, Mohali, Punjab",
+    },
     tags: [
       "Commercial Property Mohali",
       "Airport Road Mohali",
@@ -1043,7 +1077,7 @@ export const articles: Article[] = [
           "The commercial character of Airport Road varies by micro-corridor, each catering to specific tenant profiles and customer catchments:",
         ],
         bullets: [
-          "MCC-1 & MCC-2 (Mohali Commercial Complex, Aerocity): Regarded as the undisputed crown jewel of Airport Road commercial hubs. Featuring wide 60-foot service roads, expansive pedestrian promenades, and direct highway visibility. MCC-2 has established itself as the prime banking, advisory, and healthcare hub of southern Mohali (where Vedang Properties is headquartered at #171).",
+          "MCC-1 & MCC-2 (Mohali Commercial Complex, Aerocity): Regarded as the undisputed crown jewel of Airport Road commercial hubs. Featuring wide 60-foot service roads, expansive pedestrian promenades, and direct highway visibility. MCC-2 has established itself as the prime banking, advisory, and healthcare hub of southern Mohali (where Vedang Properties is headquartered at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306).",
           "Sector 82 Industrial-Commercial Belt: Characterized by automotive display showrooms, hardware/building material headquarters, and heavy retail anchors benefiting from high container and logistics access.",
           "Sector 83 IT City Commercial Corridor: High-density commercial SCO and retail clusters catering directly to corporate tech professionals from Infosys, Plaksha, and STPI. Rapidly becoming a culinary and high-street cafe destination.",
         ],
@@ -1141,18 +1175,18 @@ export const articles: Article[] = [
       {
         heading: "Partner with Vedang Properties Commercial Advisory",
         paragraphs: [
-          "Headquartered at #171 MCC-2 in GMADA Aerocity — directly on the Airport Road commercial corridor — Vedang Properties provides specialized commercial real estate advisory.",
+          "Headquartered at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306 — directly on the Airport Road commercial corridor — Vedang Properties provides specialized commercial real estate advisory.",
           "We assist business owners, family offices, and NRI investors with GMADA SCO plot acquisitions, pre-leased property Cap Rate audits, commercial lease deed drafting, corporate tenant negotiations, and smooth single-window GMADA transfer completions.",
         ],
         googleProfileCard: {
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
           address:
-            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Verified Airport Road Commercial Advisory Desk",
         },
         links: [
@@ -1177,11 +1211,11 @@ export const articles: Article[] = [
       },
       {
         label: "District Administration SAS Nagar (Commercial Circle Rates)",
-        href: "https://sasnagar.punjab.gov.in/",
+        href: "https://sasnagar.nic.in/",
       },
       {
         label: "Punjab Goods and Services Tax Department (GST Guidelines)",
-        href: "https://gst.punjab.gov.in/",
+        href: "https://www.gst.gov.in/",
       },
     ],
     map: {
@@ -1244,11 +1278,19 @@ export const articles: Article[] = [
       "Frequently asked questions: Wave Estate Mohali Sector 85 & 99 resale rates & amenities (2027)",
     excerpt:
       "Comprehensive 2027 review of Wave Estate Mohali across Sectors 85 and 99: resale plot prices (150–500 sq yd), luxury villas, gated township amenities, developer transfer protocol, and buyer due diligence.",
-    date: "08 Nov 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     readTime: "14 min read",
     image: "/images/gallery-villa.jpg",
     imageAlt:
       "Luxury independent villas and landscaped avenues inside Wave Estate Mohali Sectors 85 and 99",
+    quickAnswer:
+      "Wave Estate Mohali spans Sectors 85 and 99 as a gated integrated township offering 150–500 sq yd resale plots, villas, and residential floors near Sector 82 and Airport Road. Confirm exact sector pocket jurisdiction, developer CAM zero-dues NOC, active RERA/OC filings, and freehold conveyance status alongside revised S.A.S. Nagar collector baselines before executing a resale deed.",
+    geo: {
+      latitude: "30.6685",
+      longitude: "76.7010",
+      locality: "Wave Estate (Sectors 85 & 99), Mohali, Punjab",
+    },
     tags: [
       "Wave Estate Mohali",
       "Sector 85 Mohali",
@@ -1399,17 +1441,17 @@ export const articles: Article[] = [
       {
         heading: "Consult Vedang Properties for Wave Estate purchases",
         paragraphs: [
-          "At Vedang Properties (#171 MCC-2, GMADA Aerocity), our advisory team provides verified resale inventory in Wave Estate Sectors 85 and 99. We conduct end-to-end due diligence with Wave Infratech estate offices, ensure transparent price negotiations, and facilitate smooth deed registrations.",
+          "At Vedang Properties (171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306), our advisory team provides verified resale inventory in Wave Estate Sectors 85 and 99. We conduct end-to-end due diligence with Wave Infratech estate offices, ensure transparent price negotiations, and facilitate smooth deed registrations.",
         ],
         googleProfileCard: {
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
           address:
-            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Verified Wave Estate Property Advisory Hub",
         },
         links: [
@@ -1432,7 +1474,7 @@ export const articles: Article[] = [
       },
       {
         label: "District Administration SAS Nagar (Collector Rate Schedules)",
-        href: "https://sasnagar.punjab.gov.in/",
+        href: "https://sasnagar.nic.in/",
       },
       {
         label: "Punjab State Power Corporation Limited (PSPCL)",
@@ -1499,12 +1541,19 @@ export const articles: Article[] = [
       "Frequently asked questions: GMADA Aerocity Mohali property investment & plot rates (2027)",
     excerpt:
       "Comprehensive 2027 investment guide to GMADA Aerocity Mohali: block-wise plot rates (A–J), plots vs apartments, PR-7/PR-9 connectivity, and buyer due diligence.",
-    date: "07 Nov 2026",
-    updatedDate: "18 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     readTime: "15 min read",
     image: "/images/area-aerocity.jpg",
     imageAlt:
       "GMADA Aerocity Mohali 2027 Investment Analysis, Master Plan Layout and Plot Price Guide",
+    quickAnswer:
+      "GMADA Aerocity Mohali (Blocks A–J) remains one of Tricity's strongest airport-adjacent plotted townships thanks to numbered D.T.P. layouts, proximity to Shaheed Bhagat Singh International Airport and PR-7/PR-9 links, and steady end-user kothi demand. Compare exact block location, road width, PUDA UPN dues, conveyance-deed status, and full registry costs (6.25%–8.25% incl. 2.25% infra + 1% reg.) before investing.",
+    geo: {
+      latitude: "30.6335",
+      longitude: "76.7684",
+      locality: "GMADA Aerocity (Blocks A–J), Mohali, Punjab",
+    },
     tags: [
       "Aerocity Mohali",
       "GMADA Aerocity plot price",
@@ -1533,17 +1582,17 @@ export const articles: Article[] = [
       },
       {
         label: "IGRS Punjab Collector Rates (SAS Nagar Mohali)",
-        href: "https://igrspunjab.gov.in/",
+        href: "https://revenue.punjab.gov.in/",
       },
       {
         label: "NGDRS Punjab Online Land Registry Portal",
-        href: "https://punjab.ngdrs.gov.in/",
+        href: "https://ngdrs.gov.in/",
       },
     ],
     map: {
       title: "GMADA Aerocity Mohali & Vedang Properties Advisory Hub",
       query:
-        "GMADA Aerocity Mohali Vedang Properties 171 MCC 2",
+        "Vedang Properties 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
       href: "https://www.google.com/maps/search/?api=1&query=GMADA+Aerocity+Mohali+Vedang+Properties",
     },
     sections: [
@@ -1668,11 +1717,11 @@ export const articles: Article[] = [
           "How Vedang Properties guides your Aerocity property acquisition",
         image: "/images/vedang-aerocity-advisory-desk.webp",
         imageAlt:
-          "Vedang Properties Real Estate Advisory Office at #171 MCC-2 GMADA Aerocity Mohali",
+          "Vedang Properties Real Estate Advisory Office at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306 Mohali",
         imageCaption:
-          "Vedang Properties (vedangproperties.in): Stationed permanently at #171 MCC-2 GMADA Aerocity for verified direct-owner plot and builder-floor inventory.",
+          "Vedang Properties (vedangproperties.in): Stationed permanently at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306 for verified direct-owner plot and builder-floor inventory.",
         paragraphs: [
-          "At Vedang Properties, GMADA Aerocity is not merely a market we track—it is our permanent home. Headquartered right on-ground at #171 MCC-2 in GMADA Aerocity, our advisory team operates with a strict philosophy of grounded reality, verified legal documentation, and zero sales pressure.",
+          "At Vedang Properties, GMADA Aerocity is not merely a market we track—it is our permanent home. Headquartered right on-ground at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306, our advisory team operates with a strict philosophy of grounded reality, verified legal documentation, and zero sales pressure.",
           "Whether you are acquiring a residential plot for custom kothi construction, securing a high-yield builder floor, or investing in a commercial SCO, here are the verified inventory options currently managed directly by our Aerocity desk:",
         ],
         bullets: [
@@ -1686,11 +1735,11 @@ export const articles: Article[] = [
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
           address:
-            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Verified Aerocity Real Estate Hub",
         },
         links: [
@@ -1720,7 +1769,7 @@ export const articles: Article[] = [
           },
           {
             label: "Get Turn-by-Turn Directions to Aerocity Office",
-            href: "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            href: "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
             isExternal: true,
             variant: "direction",
           },
@@ -1810,7 +1859,7 @@ export const articles: Article[] = [
         question:
           "Where is the Vedang Properties office located in Aerocity Mohali?",
         answer:
-          "Vedang Properties is permanently stationed on-ground at #171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306. Directly accessible from PR-7 Airport Road, our advisory desk is open 7 days a week (9:00 AM to 8:00 PM) for verified plot shortlisting, official GMADA file inspections, title scrutiny, and physical site tours across Blocks A through J.",
+          "Vedang Properties is permanently stationed on-ground at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306. Directly accessible from PR-7 Airport Road, our advisory desk is open 7 days a week (9:00 AM to 8:00 PM) for verified plot shortlisting, official GMADA file inspections, title scrutiny, and physical site tours across Blocks A through J.",
       },
     ],
   },
@@ -1824,11 +1873,19 @@ export const articles: Article[] = [
       "Compare 2026 resale prices, floor plans & DC collector rates for Marbella Grand, Homeland Heights, Falcon View & Hero Homes on Airport Road Mohali.",
     excerpt:
       "Compare 2026 resale prices, floor plans, appreciation rates & verified location highlights for Marbella Grand, Homeland Heights, Falcon View & Hero Homes in Mohali.",
-    date: "01 Nov 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     readTime: "14 min read",
-    image: "/images/google-ads-marbella-grand-clean-landscape.jpg",
+    image: "/images/luxury-apartments-airport-road-hero.jpg",
     imageAlt:
       "Luxury flats in Mohali on Airport Road: Marbella Grand, Homeland Heights, Falcon View and Hero Homes",
+    quickAnswer:
+      "Flagship gated luxury societies along Mohali's Airport Road (PR-7)—including Marbella Grand, Homeland Heights, Falcon View, and Hero Homes—span distinct ready-to-move vs under-construction timelines, carpet-area ratios, and maintenance profiles. Compare prices strictly on Section 2(k) RERA carpet area, verify tower-specific OC and quarterly filings on rera.punjab.gov.in, and test peak-hour gate traffic.",
+    geo: {
+      latitude: "30.6805",
+      longitude: "76.7270",
+      locality: "Airport Road (PR-7) Luxury Residential Belt, Mohali, Punjab",
+    },
     tags: [
       "Luxury flats in Mohali",
       "Marbella Grand Mohali",
@@ -1852,11 +1909,11 @@ export const articles: Article[] = [
       },
       {
         label: "IGRS Punjab Collector Rates (SAS Nagar)",
-        href: "https://igrspunjab.gov.in/",
+        href: "https://revenue.punjab.gov.in/",
       },
       {
         label: "NGDRS Punjab Registration Portal",
-        href: "https://punjab.ngdrs.gov.in/",
+        href: "https://ngdrs.gov.in/",
       },
     ],
     map: {
@@ -1888,7 +1945,7 @@ export const articles: Article[] = [
       {
         heading:
           "1. Marbella Grand (Sector 82A) – Resale prices, 3 & 4 BHK floor plans and amenities",
-        image: "/images/google-ads-marbella-grand-clean-landscape.jpg",
+        image: "/images/luxury-apartments-airport-road-hero.jpg",
         imageAlt:
           "Marbella Grand Luxury Apartments Sector 82A Airport Road Mohali",
         imageCaption:
@@ -2031,7 +2088,7 @@ export const articles: Article[] = [
           "2. Builder No Dues Certificate (NDC): Before paying any advance token, demand an official No Objection Certificate (NOC) and NDC from the developer confirming that all construction installments, interest charges, and maintenance fees are fully cleared.",
           "3. Non-Encumbrance Verification (Form 15/16): Verify that the apartment is not pledged against an unpaid home loan or builder mortgage through certified searches at the Sub-Registrar DAC Sector 76.",
           "4. Clarify Incidental One-Time Charges: Always ask for a written breakdown of one-time charges, including IFMS (Interest-Free Maintenance Security), sinking funds, club membership fees, dual parking allocation charges, and power backup meter connection dues.",
-          "5. Punjab Stamp Duty Math: Calculate statutory charges accurately. Punjab levies 7% stamp duty for male buyers, 5% for female buyers, and 6% for joint ownership, plus 1% registration fee based on SAS Nagar District Collector Rates under Section 47-A.",
+          "5. Punjab Stamp Duty Math: Calculate statutory charges accurately. Punjab levies 7.25% stamp duty & infrastructure charges for male buyers (5% basic + 2.25% infra), 5.25% for sole female buyers (3% basic + 2.25% infra), and 6.25% for joint male+female buyers (4% basic + 2.25% infra), plus 1% registration fee (capped at ₹2,00,000) based on SAS Nagar District Collector Rates under Section 47-A.",
         ],
       },
       {
@@ -2043,7 +2100,7 @@ export const articles: Article[] = [
         imageCaption:
           "Vedang Properties (vedangproperties.in): Unbiased inventory comparison, title scrutiny, and purchase due diligence across Marbella Grand, Homeland Heights, Falcon View, and Hero Homes.",
         paragraphs: [
-          "Navigating high-ticket luxury real estate along Mohali's Airport Road requires grounded local clarity, not sales talk. At Vedang Properties, headquartered permanently at #171 MCC-2 in GMADA Aerocity, we act as your dedicated buyer advocates throughout the entire property acquisition journey.",
+          "Navigating high-ticket luxury real estate along Mohali's Airport Road requires grounded local clarity, not sales talk. At Vedang Properties, headquartered permanently at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306, we act as your dedicated buyer advocates throughout the entire property acquisition journey.",
           "Here is exactly how our advisory team assists you in securing the best home across Marbella Grand, Homeland Heights, Falcon View, Hero Homes, or other premium societies:",
         ],
         bullets: [
@@ -2057,11 +2114,11 @@ export const articles: Article[] = [
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
           address:
-            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Verified Real Estate Advisory Hub",
         },
         links: [
@@ -2073,7 +2130,7 @@ export const articles: Article[] = [
           },
           {
             label: "Get Turn-by-Turn Directions to Aerocity Office",
-            href: "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            href: "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
             isExternal: true,
             variant: "direction",
           },
@@ -2145,7 +2202,7 @@ export const articles: Article[] = [
         question:
           "How can Vedang Properties help me buy an apartment in Marbella Grand, Homeland, Falcon View, or Hero Homes?",
         answer:
-          "Vedang Properties (headquartered at #171 MCC-2 in GMADA Aerocity) acts as your independent buyer consultant. We compare direct developer inventory with genuine private resale listings to secure the best rates, inspect unit-level sunlight/privacy factors, verify all title and encumbrance papers, and physically accompany you through registry execution at the Sub-Registrar DAC Sector 76.",
+          "Vedang Properties (headquartered at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306) acts as your independent buyer consultant. We compare direct developer inventory with genuine private resale listings to secure the best rates, inspect unit-level sunlight/privacy factors, verify all title and encumbrance papers, and physically accompany you through registry execution at the Sub-Registrar DAC Sector 76.",
       },
     ],
   },
@@ -2159,13 +2216,20 @@ export const articles: Article[] = [
       "Compare Mohali, Aerocity & IT City property dealers and consultants by Punjab RERA status, collector-rate clarity, local office proof & verification checks.",
     excerpt:
       "A practical, verified guide to the top property dealers and real estate consultants in Mohali, SAS Nagar, and Aerocity—categorized by micro-market specialization, RERA compliance, and buyer due diligence.",
-    date: "22 Oct 2026",
-    updatedDate: "08 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     author: "Vedang Properties",
     readTime: "14 min read",
-    image: "/images/blog-area-comparison.jpg",
+    image: "/images/gmada-aerocity-property-verification.jpg",
     imageAlt:
       "Top property dealers and real estate consultants in Mohali SAS Nagar",
+    quickAnswer:
+      "Evaluate property dealers and consultants in Mohali by verifiable S.A.S. Nagar physical office presence, Punjab RERA transparency, upfront sharing of exact sector/plot/UPN numbers, and willingness to support independent advocate checks—never by verbal promises of fixed returns or cash-token urgency. Vedang Properties operates from 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306 (30.6371, 76.7582).",
+    geo: {
+      latitude: "30.6371",
+      longitude: "76.7582",
+      locality: "GMADA Aerocity, S.A.S. Nagar (Mohali), Punjab",
+    },
     tags: [
       "Property dealers in Mohali",
       "Real estate consultants",
@@ -2185,11 +2249,11 @@ export const articles: Article[] = [
       },
       {
         label: "IGRS Punjab Collector Rates (SAS Nagar)",
-        href: "https://igrspunjab.gov.in/",
+        href: "https://revenue.punjab.gov.in/",
       },
       {
         label: "NGDRS Punjab Registration Portal",
-        href: "https://punjab.ngdrs.gov.in/",
+        href: "https://ngdrs.gov.in/",
       },
       {
         label: "PUDA Citizen Services (NDC & Ownership Change)",
@@ -2198,8 +2262,8 @@ export const articles: Article[] = [
     ],
     map: {
       title: "Mohali Real Estate Advisory Hub & Aerocity Corridor",
-      query: "Vedang Properties 171 MCC 2 GMADA Aerocity Mohali",
-      href: "https://www.google.com/maps/search/?api=1&query=Vedang+Properties+171+MCC+2+GMADA+Aerocity+Mohali",
+      query: "Vedang Properties 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
+      href: "https://www.google.com/maps/search/?api=1&query=Vedang+Properties+171,+MCC+-+2,+Gmada+Aerocity,+Sahibzada+Ajit+Singh+Nagar,+Matran,+Punjab+140306",
     },
     sections: [
       {
@@ -2237,24 +2301,24 @@ export const articles: Article[] = [
         imageAlt:
           "Vedang Properties - Verified Google Business Profile & Mohali Advisory",
         imageCaption:
-          "Verified Business Profile & Micro-markets: Vedang Properties, #171 MCC-2, GMADA Aerocity, Mohali",
+          "Verified Business Profile & Micro-markets: Vedang Properties, 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
         googleProfileCard: {
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Business Profile)",
           address:
-            "171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl:
             "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl:
             "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Verified Google Business Profile",
         },
         bullets: [
-          "Headquarters: #171 MCC 2, GMADA Aerocity, SAS Nagar, Punjab 140306 | Phone: +91 82646 30736.",
+          "Headquarters: 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306 | Phone: +91 82646 30736.",
           "Core Specialization: GMADA Plotted Land (Aerocity Blocks A to G, IT City Sectors 82 & 83), Airport Road Commercial SCOs & Showrooms, Premium Independent Builder Floors, and Statutory Legal Due Diligence.",
-          "Key Strengths: Stationed directly on-ground in Aerocity MCC-2, Vedang Properties has earned a reputation for zero-pressure advisory and rigorous document scrutiny. They provide mathematically worked-out statutory breakdowns covering Punjab stamp duty (including women's concessions), collector rate cross-verifications, and complete Sub-Registrar execution support at the Sector 76 District Administrative Complex.",
+          "Key Strengths: Stationed directly on-ground at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306, Vedang Properties has earned a reputation for zero-pressure advisory and rigorous document scrutiny. They provide mathematically worked-out statutory breakdowns covering Punjab stamp duty (including women's concessions), collector rate cross-verifications, and complete Sub-Registrar execution support at the Sector 76 District Administrative Complex.",
           "Best Suited For: Buyers seeking GMADA-approved residential or commercial plots, investors seeking prime Airport Road commercial frontage, and NRI clients requiring end-to-end legal title verification and digital mutation tracking.",
         ],
         links: [
@@ -2266,7 +2330,7 @@ export const articles: Article[] = [
           },
           {
             label: "Get Office Directions on Google Maps",
-            href: "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            href: "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
             isExternal: true,
             variant: "direction",
           },
@@ -2510,7 +2574,7 @@ export const articles: Article[] = [
         heading:
           "Quick comparison: Which Mohali property consultant matches your requirement?",
         bullets: [
-          "Plotted Land in Aerocity (Blocks A–G) or IT City: Choose Vedang Properties (#171 MCC-2 Aerocity) for on-ground plot verification, GMADA NDC checks, and collector rate accuracy.",
+          "Plotted Land in Aerocity (Blocks A–G) or IT City: Choose Vedang Properties (171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306) for on-ground plot verification, GMADA NDC checks, and collector rate accuracy.",
           "Luxury High-Rise Flats on Airport Road: Consider Whitestone Realty or Alvis Estates for gated society amenities and multi-story developer options.",
           "Independent Kothis in Mature Sectors (Sec 68–71, 79–80): Consult Royals Property Consultant or Fortune Real Estate for established neighborhood resales.",
           "Budget Housing & Floors in Kharar / Landran: Look at Taneja Realtors for affordable suburban developments.",
@@ -2532,13 +2596,13 @@ export const articles: Article[] = [
       {
         heading:
           "How Vedang Properties delivers grounded advisory in GMADA Aerocity",
-        image: "/images/vedang-properties-introduction.webp",
+        image: "/images/vedang-aerocity-advisory-desk.webp",
         imageAlt:
           "Vedang Properties In-Person Consultation Hub in Aerocity Mohali",
         imageCaption:
-          "Visit Vedang Properties at #171 MCC 2, GMADA Aerocity for verified ground intelligence and document verification.",
+          "Visit Vedang Properties at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306 for verified ground intelligence and document verification.",
         paragraphs: [
-          "At Vedang Properties, based permanently at #171 MCC 2 in GMADA Aerocity, we operate on a strict philosophy of zero hype, transparent documentation, and client-first due diligence.",
+          "At Vedang Properties, based permanently at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306, we operate on a strict philosophy of zero hype, transparent documentation, and client-first due diligence.",
           "Whether you are purchasing a 200 sq. yard plot in Aerocity Block C, an industrial asset in IT City, or commercial SCO space along Airport Road, we walk you through every step: GMADA allotment letters, non-encumbrance status, statutory stamp duty calculations, and final execution at the Sub-Registrar DAC Sector 76.",
           "We invite you to visit our office in Aerocity to discuss your real estate requirements over coffee—grounded in real numbers, verified facts, and zero sales pressure.",
         ],
@@ -2551,7 +2615,7 @@ export const articles: Article[] = [
           },
           {
             label: "Get Turn-by-Turn Directions to Aerocity Office",
-            href: "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            href: "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
             isExternal: true,
             variant: "direction",
           },
@@ -2574,7 +2638,7 @@ export const articles: Article[] = [
       "Frequently asked questions: choosing property dealers & consultants in Mohali",
     keyTakeaways: [
       "Prefer a verified local Mohali office (like GMADA Aerocity, IT City, Sector 70, or Sector 82) with Punjab RERA clarity over anonymous phone brokers.",
-      "Every genuine consultant separates market asking prices from official DC Collector Rates (Order No. 1550) and explains 5%–7% stamp duty + 1% registration upfront.",
+      "Every genuine consultant separates market asking prices from official DC Collector Rates (Order No. 1550) and explains 5.25%–7.25% stamp duty & infrastructure charges + 1% registration (capped at ₹2,00,000) upfront.",
       "Inspect original GMADA Allotment / Conveyance Deeds, PLRS Jamabandi Fard, and active RERA status before signing any Biana or paying token money.",
       "Avoid unregistered General Power of Attorney (GPA) shortcuts or urgent-cash token pressure without advocate verification timelines.",
     ],
@@ -2604,55 +2668,73 @@ export const articles: Article[] = [
   {
     slug: "stamp-duty-and-property-registration-mohali-2026",
     category: "Buyer Guide",
-    title: "Punjab Stamp Duty and Property Registration in Mohali",
-    metaTitle: "Punjab Stamp Duty and Registry Fees in Mohali",
+    title:
+      "Registry Fee in Punjab (2026–2027) & Mohali Stamp Duty Guide: Rates, ₹2L Cap, Easy Registry & Worked Examples",
+    metaTitle: "Registry Fee in Punjab (2026–2027) & Mohali Stamp Duty Guide",
     metaDescription:
-      "Understand Mohali property registration, including basic stamp duty, infrastructure charges, the registration fee cap, collector valuations and Easy Registry.",
+      "Exact 2026–2027 registry fee in Punjab & Mohali stamp duty guide: 8.25% male, 7.25% joint, 6.25% female (incl. 2.25% infra + 1% reg. cap ₹2L), Form 141 TDS & Easy Registry.",
     excerpt:
-      "A complete, mathematically worked-out statutory guide to the 2026 registry fee in Punjab, stamp duty rates, women's concessions, ₹2 lakh registration fee ceiling, SAS Nagar collector rates, Easy Registry / NGDRS online procedures, and GMADA transfer fees.",
-    date: "16 Oct 2026",
-    updatedDate: "12 Dec 2026",
+      "Complete CAG-reconciled breakdown of Punjab property registry fees (2026–2027) in Mohali: why statutory outflow is 8.25% / 7.25% / 6.25% (not 8% / 7% / 6%), worked tables for ₹50L to ₹2.50 Cr, 31 March 2026 concession expiry, Form 141 Schedule B TDS, SAS Nagar Easy Registry desks, and PLRS Intkal.",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     author: "Vedang Properties",
-    readTime: "12 min read",
+    readTime: "14 min read",
     image: "/images/blog-verify-documents.jpg",
     imageAlt:
-      "Official property registration and document verification in Mohali Punjab",
+      "Official property registration, stamp duty calculation and document verification in Mohali Punjab",
+    quickAnswer:
+      "For ordinary urban freehold Sale Deeds in Mohali (S.A.S. Nagar), Punjab statutory charges total 8.25% (standard/male), 7.25% (joint male+female), or 6.25% (sole/joint female) of the higher of agreement price or District Collector value—comprising 5%/4%/3% basic stamp duty, 2.25% combined infrastructure charges (1% Social Infra Cess + 1% PIDB Infra Fee + 0.25% Special Infra Fee), and 1% registration fee capped at ₹2,00,000. Eligible blood-relation transfers pay 0% stamp duty and 0% registration fee, while temporary promotional concessions expired 31 March 2026. Budget 1% resident TDS (Form 141, Schedule B) if valuation is ₹50 lakh or above.",
+    geo: {
+      latitude: "30.7023",
+      longitude: "76.7018",
+      locality: "Sub-Registrar DAC Sector 76, S.A.S. Nagar (Mohali), Punjab",
+    },
     tags: [
       "Registry fee in Punjab 2026",
+      "Registry fee in Punjab 2027",
       "Stamp duty Mohali",
-      "Punjab property registry",
+      "Punjab property registry charges",
       "Easy Registry Punjab",
       "NGDRS Punjab",
       "Collector rates SAS Nagar",
+      "Registration fee cap 2 lakh Punjab",
+      "0.25% special infrastructure fee Punjab",
+      "Form 141 Schedule B property TDS",
       "GMADA transfer fee",
-      "Legal due diligence",
+      "PLRS Intkal mutation",
     ],
     keyTakeaways: [
-      "Budget separately for basic stamp duty, infrastructure charges, and the registration fee. The fee for an ordinary sale deed is generally 1% of the applicable value with a ₹2 lakh cap.",
-      "Under Section 47-A of the Indian Stamp Act, duties always apply on whichever is HIGHER: your actual agreement price or the active District Collector Rate under DC Order No. 1550.",
-      "Punjab's Easy Registry system (easyregistry.punjab.gov.in) integrated with NGDRS delivers a 48-hour digital draft deed pre-check before payment and flexible Sub-Registrar slot choice across S.A.S. Nagar district desks.",
-      "Executing the Sale Deed does not automatically update revenue or authority ownership—complete PLRS Intkal (Mutation) on plrs.org.in and GMADA Re-Allotment endorsement on puda.gov.in immediately afterward.",
+      "Total statutory registry cost in Mohali equals basic stamp duty (5% male / 4% joint / 3% female) + 2.25% combined infrastructure levies (1% Social Infra + 1% PIDB + 0.25% Special Infra Fee) + 1% registration fee capped at ₹2,00,000.",
+      "Many informal blogs mistakenly quote 8% / 7% / 6% because they omit the 0.25% Special Infrastructure Development Fee documented in CAG Revenue Report 6 of 2025 (p. 77).",
+      "Temporary promotional stamp-duty concessions announced in prior budget windows expired on 31 March 2026—always calculate against standing statutory rates and confirm the exact challan on easyregistry.punjab.gov.in.",
+      "Under Section 47-A of the Indian Stamp Act, duties apply on whichever is HIGHER: your agreement price or the active S.A.S. Nagar District Collector Rate.",
+      "For resident sellers where valuation is ₹50 lakh or above, deduct and deposit 1% TDS via Form 141, Schedule B (Section 393 framework for payments/credits from 1 April 2026).",
+      "Executing a Sale Deed does NOT auto-update GMADA or revenue ownership—immediately complete PLRS Intkal (plrs.org.in) and PUDA Bhawan Sector 62 Re-Allotment endorsement (puda.gov.in).",
     ],
     sources: [
-      { label: "CAG report on Punjab stamp duty and registration fees", href: registrySources.punjabFees },
+      { label: "CAG Report 6 of 2025 — Punjab Stamp Duty & Registration Fees", href: registrySources.punjabFees },
       {
         label: "Punjab Easy Registry Portal (easyregistry.punjab.gov.in)",
         href: "https://easyregistry.punjab.gov.in/",
       },
       {
         label: "NGDRS Punjab (Official Registration & Appointment Portal)",
-        href: "https://punjab.ngdrs.gov.in/",
+        href: "https://ngdrs.gov.in/",
       },
       {
-        label: "IGRS Punjab (District Collector Rates SAS Nagar)",
-        href: "https://igrspunjab.gov.in/",
+        label: "IGRS Punjab (Stamp Duty & Collector Rates)",
+        href: "https://revenue.punjab.gov.in/",
       },
       {
-        label: "PLRS Jamabandi & Digital Land Records (Fard & Mutation)",
+        label: "District S.A.S. Nagar Collector Rate PDFs (sasnagar.nic.in)",
+        href: "https://sasnagar.nic.in/document-category/collector-rates-of-property/",
+      },
+      {
+        label: "PLRS Jamabandi & Digital Land Records (Fard & Intkal)",
         href: "https://plrs.org.in/",
       },
       {
-        label: "PUDA / GMADA Online Citizen Services (NDC & Ownership Change)",
+        label: "PUDA / GMADA Online Citizen Services (UPN, NDC & Ownership Change)",
         href: "https://puda.gov.in/",
       },
       {
@@ -2660,8 +2742,12 @@ export const articles: Article[] = [
         href: "https://www.shcilestamp.com/",
       },
       {
+        label: "Income Tax Department — Property Purchase TDS Guidance",
+        href: registrySources.propertyTds,
+      },
+      {
         label: "SAS Nagar District Administration (DAC Sector 76)",
-        href: "https://sasnagar.punjab.gov.in/",
+        href: "https://sasnagar.nic.in/",
       },
     ],
     map: {
@@ -2672,23 +2758,35 @@ export const articles: Article[] = [
     },
     sections: [
       {
-        heading: "The true acquisition cost equation in SAS Nagar (Mohali)",
+        heading: "1. Punjab stamp duty & registry fee rate breakdown (2026–2027)",
         paragraphs: [
-          "When purchasing real estate across Mohali, Aerocity, IT City, Kharar, or Zirakpur, many buyers mistakenly budget solely for the agreed base property price. In Punjab, however, mandatory statutory levies—primarily stamp duty, the state registration fee, and rural/social infrastructure cesses—add between 6% and 9% to the total capital outlay.",
-          "Failing to account for these government charges in advance leads to unexpected liquidity shortfalls when executing deeds at the Sub-Registrar's office. Understanding Punjab's statutory fee structure allows families to legally optimize their ownership setup through government-notified concessions.",
+          "If you searched 'registry fee in Punjab 2026' or 'stamp duty in Mohali', you have probably seen conflicting figures—some portals quote 6%, 7%, and 8%, while others mention 6.25%, 7.25%, and 8.25%. The difference comes down to one line item frequently missed by informal calculators: the 0.25% Special Infrastructure Development Fee recorded alongside the 1% Social Infrastructure Cess and 1% PIDB Infrastructure Development Fee in the Comptroller and Auditor General (CAG) Revenue Report 6 of 2025 (p. 77).",
+          "Use the table below to reconcile every component payable on ordinary urban freehold Sale Deeds in District S.A.S. Nagar (Mohali, Aerocity, IT City, Kharar, Zirakpur, Dera Bassi, and New Chandigarh). Registration fee is calculated at 1% (minimum ₹50) and capped at ₹2,00,000 per deed.",
         ],
-      },
-      {
-        heading: "Punjab stamp duty rate matrix (2026 statutory rates)",
-        paragraphs: [
-          "Under the Indian Stamp Act, 1899 (as amended by the State of Punjab), stamp duty is a mandatory state tax payable on instruments of conveyance, sale, gift, and exchange. Punjab revenue rules offer progressive, gender-differentiated duty tiers specifically to encourage property ownership among women:",
-        ],
-        bullets: [
-          "For the ordinary sale examples below, the basic stamp duty assumptions are 3% for a sole female buyer, 4% for joint male and female buyers, and 5% at the standard rate. Confirm the concession for the deed with the Sub-Registrar.",
-          "The CAG report records a 1% Social Infrastructure Cess, 1% Infrastructure Development Fee, and 0.25% Special Infrastructure Development Fee on applicable purchases.",
-          "Registration Fee: 1% of the total transaction or collector value, capped at a statutory maximum ceiling of ₹2,00,000 per deed across Punjab.",
-          "Check the official challan for any further charges and exemptions.",
-        ],
+        table: {
+          caption: "2026–2027 Statutory Registry Rate Breakdown in Urban Mohali (S.A.S. Nagar)",
+          headers: [
+            "Buyer Ownership Category",
+            "Basic Stamp Duty",
+            "Social Infra Cess",
+            "PIDB Infra Fee",
+            "Special Infra Fee",
+            "Reg. Fee (Cap ₹2L)",
+            "Effective Total (Pre-Cap)",
+          ],
+          rows: [
+            ["Sole / Joint Female Buyer", "3.00%", "1.00%", "1.00%", "0.25%", "1.00%", "6.25%"],
+            ["Joint Male + Female Buyers", "4.00%", "1.00%", "1.00%", "0.25%", "1.00%", "7.25%"],
+            ["Standard / Sole Male / Company", "5.00%", "1.00%", "1.00%", "0.25%", "1.00%", "8.25%"],
+            ["Eligible Blood-Relation Transfer / Gift", "0.00%", "0.00%", "0.00%", "0.00%", "0.00%", "0%* (+ ~₹1k–₹5k SRO fees)"],
+          ],
+          note: "*Under Notification S.O.28/C.A.2/1899/S.9/2014 for eligible lifetime nil-consideration transfers (spouse, parents, children, grandparents, grandchildren, siblings). Confirm exact challan breakup and any local municipal/rural variation directly on easyregistry.punjab.gov.in.",
+        },
+        callout: {
+          tone: "warning",
+          title: "Temporary promotional stamp-duty concessions expired 31 March 2026",
+          body: "Several viral reels and older blog posts still advertise temporary 2%–2.25% promotional registry cuts from earlier Punjab rebate windows. Those temporary concessions expired on 31 March 2026—do NOT under-budget your closing liquidity assuming an expired rebate. Always verify live applicable rates on the official Easy Registry portal challan.",
+        },
         links: [
           {
             label: "Open Live Punjab Stamp Duty & Registry Calculator →",
@@ -2696,134 +2794,214 @@ export const articles: Article[] = [
             variant: "primary",
           },
           {
-            label: "Punjab Real Estate Laws Guide (PAPRA, RERA & Sec 47-A)",
-            href: "/blog/punjab-real-estate-laws-papra-rera-stamp-act-registry-guide",
+            label: "0% Blood-Relation Transfer & Gift Deed Guide →",
+            href: "/blog/punjab-blood-relation-property-transfer-gift-deed-gmada-intkal-guide",
             variant: "guide",
           },
         ],
       },
       {
-        heading: "Circle rate (Collector rate) versus Agreement value: Section 47-A",
+        heading: "2. Worked registry cost table: ₹50L, ₹80L, ₹1.50 Cr & ₹2.50 Cr (with TDS)",
         paragraphs: [
-          "Under Punjab Stamp Rules, stamp duty and registration fees must be computed on whichever figure is HIGHER: the actual transaction/agreement consideration, or the notified District Collector Rate (Circle Rate) published by the SAS Nagar District Administration.",
-          "Collector-rate schedules vary by locality and property category. Check the applicable tehsil schedule and later notices on the District S.A.S. Nagar website before budgeting for registration.",
-          "Important Legal Note (Section 47-A): If an agreement is registered below the prevailing collector rate, the Sub-Registrar will impound the instrument and forward it to the Collector under Section 47-A of the Indian Stamp Act for recovery of deficit stamp duty, along with penal interest (typically 12% to 18% per annum) and statutory fines.",
+          "The figures below match the exact formula inside our live Stamp Duty Calculator (calculateSaleFees) using the higher of agreement consideration or applicable District Collector value under Section 47-A of the Indian Stamp Act. Notice how the ₹2,00,000 registration-fee ceiling automatically saves ₹50,000 on a ₹2.50 Cr property (1% would otherwise be ₹2,50,000).",
+          "Separately, for eligible purchases from a resident seller where valuation reaches ₹50,00,000 or above, buyers must deduct 1% TDS and deposit it via Form 141, Schedule B (Section 393 framework applicable to payments/credits from 1 April 2026). TDS is withheld from the seller's payout—not an extra stamp tax—so total cash leaving your account equals the agreed price plus SRO registry charges.",
         ],
+        table: {
+          caption: "Exact Punjab SRO Registry Costs (Incl. 2.25% Infra + 1% Reg. Fee Capped at ₹2,00,000)",
+          headers: [
+            "Property Valuation",
+            "Sole Female (Basic 3%)",
+            "Joint M+F (Basic 4%)",
+            "Standard / Male (Basic 5%)",
+            "Reg. Fee Included",
+            "1% Resident TDS (Form 141 Sch B)",
+          ],
+          rows: [
+            ["₹50,00,000 (₹50L)", "₹3,12,500", "₹3,62,500", "₹4,12,500", "₹50,000", "₹50,000"],
+            ["₹80,00,000 (₹80L)", "₹5,00,000", "₹5,80,000", "₹6,60,000", "₹80,000", "₹80,000"],
+            ["₹1,50,00,000 (₹1.50 Cr)", "₹9,37,500", "₹10,87,500", "₹12,37,500", "₹1,50,000", "₹1,50,000"],
+            ["₹2,50,00,000 (₹2.50 Cr)*", "₹15,12,500", "₹17,62,500", "₹20,12,500", "₹2,00,000 (capped)", "₹2,50,000"],
+          ],
+          note: "*At ₹2.50 Cr, the statutory ₹2,00,000 registration-fee ceiling saves ₹50,000 across all three buyer categories. Excludes nominal pasting/facilitation, deed drafting, advocate fees, and GMADA administrative transfer charges where applicable. Non-resident (NRI) sellers trigger separate higher TDS rules under Form 141, Schedule E.",
+        },
         links: [
           {
-            label: "How to check Mohali collector rates and property tax",
+            label: "NRI Seller TDS (Form 141 Schedule E & Form 128) →",
+            href: "/blog/nri-buying-selling-property-mohali-punjab-tds-form-128-poa-repatriation",
+            variant: "guide",
+          },
+          {
+            label: "Check Mohali Collector Rates & MC Property Tax",
             href: "/blog/mohali-collector-rate-2026-mc-mohali-online-property-tax-guide",
             variant: "guide",
           },
+        ],
+      },
+      {
+        heading: "3. Transaction type matrix: Sale Deed vs GMADA Transfer vs Gift vs Blood-Relation",
+        paragraphs: [
+          "Not every Mohali property change goes through an identical tax slab. Buying an un-conveyed GMADA plot in Aerocity or IT City follows a completely different fee schedule from registering a freehold Conveyance Deed or transferring a family kothi to your daughter:",
+        ],
+        table: {
+          caption: "Which Fee Structure Applies to Each Mohali / Punjab Property Transaction?",
+          headers: [
+            "Transaction Type",
+            "Governing Office / Portal",
+            "Stamp Duty & Reg. Basis",
+            "Typical Extra / Hidden Step",
+          ],
+          rows: [
+            [
+              "Freehold Sale Deed (Plot / Kothi / Flat / SCO)",
+              "Easy Registry + Sub-Registrar (SRO)",
+              "6.25% (F) / 7.25% (J) / 8.25% (Std) pre-cap; reg. capped at ₹2L",
+              "Section 47-A collector check + Form 141 Sch B 1% TDS (≥₹50L) + PLRS Intkal",
+            ],
+            [
+              "Un-Conveyed GMADA Plot Transfer (Pre-Registry)",
+              "puda.gov.in / PUDA Bhawan Sec 62",
+              "GMADA transfer/administrative fee (commonly 2.5% policy basis for third-party sales; confirm live fee slip)",
+              "Full stamp duty defers until final owner executes Freehold Conveyance Deed later",
+            ],
+            [
+              "Blood-Relation Transfer / Gift Deed (Nil Consideration)",
+              "Easy Registry + SRO (+ GMADA if allotted)",
+              "0% stamp duty & 0% reg. fee (S.O.28/2014) + ~₹1k–₹5k SRO charges",
+              "Strict relative list (excludes in-laws, cousins, nephews/nieces) + GMADA endorsement & Intkal",
+            ],
+            [
+              "Non-Blood-Relation Gift Deed",
+              "Easy Registry + SRO",
+              "Full ordinary tier (6.25% / 7.25% / 8.25% pre-cap)",
+              "Check Income-tax Sec 56(2)(x) taxability in recipient's hands",
+            ],
+            [
+              "Builder Floor / New Society Flat (First Sale)",
+              "Easy Registry + SRO + RERA/OC check",
+              "Duty on higher of consideration or floor collector rate (incl. GST check pre-OC)",
+              "Confirm April 2026 Stilt+4 compliance, OC & separate domestic PSPCL meter",
+            ],
+          ],
+          note: "Confirm the exact GMADA transfer fee percentage and processing charges on puda.gov.in before signing an Agreement to Sell on any un-conveyed allotment letter or LOI.",
+        },
+      },
+      {
+        heading: "4. Section 47-A Circle Rate (Collector Rate) vs Agreement Value",
+        paragraphs: [
+          "Under Section 47-A of the Indian Stamp Act, 1899 (as applicable in Punjab), stamp duty and registration fees MUST be paid on whichever figure is HIGHER: your actual agreement/deed consideration, or the active District Collector Rate notified by the District Administration S.A.S. Nagar for your exact tehsil, sector, or revenue village Hadbast number.",
+          "With recent upward collector-rate revisions across several Mohali, TDI City (Sectors 117–119), Gillco Valley (Sector 127), Dera Bassi, Pandwala, Mubarikpur, and Majri/Eco City pockets, never copy a 2024–2025 rate sheet from an old broker PDF. Pull the latest active PDF directly from sasnagar.nic.in.",
+          "If a deed is presented below the notified Collector Rate, the Sub-Registrar impounds it under Section 47-A and refers valuation to the Collector—exposing the buyer to deficit stamp duty recovery, penal interest (commonly 12%–18% p.a.), and statutory penalties.",
+        ],
+        links: [
           {
-            label: "GMADA Sectors 88 and 89 layout map",
-            href: "/blog/gmada-sector-88-89-mohali-layout-map-pdf-purab-premium-plot-rates-guide",
+            label: "TDI City 117–119 & Gillco Valley 127 Collector Hike Guide",
+            href: "/blog/tdi-city-sector-117-118-119-mohali-gillco-valley-collector-rate-guide",
+            variant: "guide",
+          },
+          {
+            label: "Dera Bassi & Lalru (NH-152) Collector Hike Guide",
+            href: "/blog/dera-bassi-lalru-nh152-mohali-flats-plots-warehousing-collector-rate-guide",
             variant: "guide",
           },
         ],
       },
       {
-        heading:
-          "Worked Calculation 1: 3 BHK Apartment in Sector 82 / Airport Road (₹80 Lakhs)",
+        heading: "5. SAS Nagar Easy Registry desks & 48-hour online pre-check workflow",
         paragraphs: [
-          "For an illustrative ₹80 lakh valuation, the figures below include basic stamp duty, the 2.25% combined infrastructure charges, and registration. Check the actual challan for any other charges.",
+          "Punjab's Easy Registry system (easyregistry.punjab.gov.in integrated with NGDRS) replaces repeated manual SRO trips with a 48-hour online pre-scrutiny window and single-visit biometric registration across designated S.A.S. Nagar desks:",
         ],
+        table: {
+          caption: "S.A.S. Nagar Sub-Registrar / Easy Registry Desk Coverage",
+          headers: ["Easy Registry Desk / Tehsil", "Primary Corridors Covered", "Typical Online Check First"],
+          rows: [
+            ["Mohali (DAC Sector 76)", "Aerocity, IT City (66B/82A/83A/101A), Sec 66–89, Phase 1–11, TDI pockets", "Tehsil Mohali PDF + PUDA UPN/NDC"],
+            ["Kharar", "Kharar Sec 115, Sunny Enclave (123–125), Gillco Valley Sec 127, Landran", "Tehsil Kharar PDF + GMADA Licensed PDF"],
+            ["Zirakpur", "PR-7 Airport Rd, VIP Road, Peer Muchalla, Gazipur, Baltana", "MC Zirakpur UPID + RERA Phase OC"],
+            ["Dera Bassi", "Gulabgarh, Mubarikpur, Pandwala, ATS Golf Meadows, Lalru (NH-152)", "Tehsil Dera Bassi PDF + CLU (for industrial)"],
+            ["Banur", "Banur–Tepla logistics axis, Dharamgarh / Expo zone villages", "Tehsil Banur PDF + PLRS Khasra / Acquisition"],
+            ["Majri (New Chandigarh)", "Eco City 1–4, MediCity, Mullanpur, Kansal, Omaxe/DLF zones", "Sub-Tehsil Majri PDF + PLPA check"],
+          ],
+          note: "Verify your exact revenue village Hadbast dropdown inside easyregistry.punjab.gov.in—some border townships straddle Mohali and Kharar/Zirakpur tehsil desks.",
+        },
         bullets: [
-          "Standard rate: ₹4,00,000 basic stamp duty + ₹1,80,000 infrastructure charges + ₹80,000 registration = ₹6,60,000.",
-          "Sole female buyer: ₹2,40,000 basic stamp duty + ₹1,80,000 infrastructure charges + ₹80,000 registration = ₹5,00,000.",
-          "Joint male and female buyers: ₹3,20,000 basic stamp duty + ₹1,80,000 infrastructure charges + ₹80,000 registration = ₹5,80,000.",
+          "Step 1 — Title & Dues Clearance: Verify chain deeds, GMADA NDC (puda.gov.in), or MC property-tax UPID receipt (mseva.lgpunjab.gov.in) plus society CAM NOC.",
+          "Step 2 — Draft Deed & e-Stamp: Draft the deed with a licensed Punjab deed writer/advocate stating exact Khasra/Plot boundaries, area, and payment UTR trail. Procure SHCIL e-Stamp or NGDRS online payment matching exact duty + 2.25% infra charges.",
+          "Step 3 — 48-Hour Easy Registry Pre-Check: Upload unsigned draft deed, Aadhaar/PAN, and valuation details to easyregistry.punjab.gov.in. Clear objections digitally before locking your slot.",
+          "Step 4 — Single-Visit Biometric Registration: Buyer, seller, and two independent adult witnesses attend once with originals for thumbprints, webcam photo, and Sub-Registrar endorsement.",
+          "Step 5 — Post-Registry Intkal & GMADA Endorsement: Immediately file for PLRS Intkal (plrs.org.in / Sewa Kendra), submit the certified deed on puda.gov.in (for GMADA plots), and update PSPCL meter + mSeva UPID tax records.",
         ],
       },
       {
-        heading:
-          "Worked Calculation 2: GMADA Plotted Land in Aerocity / IT City (₹1.50 Crore)",
-        paragraphs: [
-          "For plotted developments in GMADA Aerocity (Blocks A–G) or IT City, transaction structures vary depending on whether the property is being transferred prior to conveyance (Direct Allotment Transfer via GMADA) or registered as a Freehold Conveyance Deed at the Sub-Registrar office.",
-          "When executing a Freehold Registered Sale Deed on a 200 sq. yard plot with an evaluated value of ₹1,50,00,000 (₹1.50 Crore):",
-        ],
+        heading: "6. Mandatory document checklist & post-registration imperatives",
         bullets: [
-          "Standard rate: ₹12,37,500 including basic duty, infrastructure charges, and registration.",
-          "Sole female buyer: ₹9,37,500 on the same assumptions.",
-          "Joint male and female buyers: ₹10,87,500 on the same assumptions.",
-          "GMADA Transfer Permission (Unregistered Plot Rights): If buying an un-conveyed allotment, transfer occurs through GMADA/PUDA citizen e-services. GMADA levies an administrative transfer fee (subject to current PUDA policy notifications) rather than immediate full Sub-Registrar stamp duty. Once the allotment is fully paid up, the final buyer executes the Conveyance Deed paying applicable stamp duty.",
+          "Original Parent Title Deed / Allotment or Re-Allotment Letter showing unbroken ownership chain.",
+          "GMADA No Dues Certificate (NDC) for urban estate plots OR MC Mohali / Kharar / Zirakpur / Dera Bassi UPID tax clearance receipt.",
+          "Non-Encumbrance Certificate (Form 15/16) verifying zero active bank mortgages or litigation stays.",
+          "Approved building plan and Completion / Occupation Certificate (for built kothis, builder floors, and SCOs).",
+          "SHCIL e-Stamp Certificate (verifiable UIN) + online receipt for 1% registration fee (capped at ₹2,00,000) and pasting/facilitation fees.",
+          "Aadhaar Card & PAN Card of buyer, seller, and two adult witnesses + passport-size photos + payment UTR proof (and Form 141 Sch B challan where valuation ≥₹50L).",
         ],
-      },
-      {
-        heading:
-          "Punjab Easy Registry: 48-hour pre-check & flexible SAS Nagar Sub-Registrar desks",
-        paragraphs: [
-          "Property registration in Mohali (SAS Nagar) is executed digitally through Punjab's Easy Registry framework integrated with NGDRS (easyregistry.punjab.gov.in / punjab.ngdrs.gov.in), giving buyers district-wide Sub-Registrar desk flexibility across Mohali, Kharar, Dera Bassi, Zirakpur, Majri, and Banur plus a 48-hour online pre-registration document scrutiny window before final fee lock-in.",
-          "Once approved digitally, buyer and seller attend one streamlined biometric execution visit (~35 minutes on site) followed by automated status tracking:",
-        ],
-        bullets: [
-          "Step 1: Document Due Diligence & Clearance — Verify chain deeds, title clearance, GMADA No Dues Certificate (NDC), or Municipal Corporation SAS Nagar / Kharar / Zirakpur property tax clearance receipts.",
-          "Step 2: Sale Deed Drafting — Have a licensed Punjab document writer or property advocate draft the conveyance deed, specifying exact Khasra/Khatauni numbers, plot coordinates, carpet area, consideration breakdown, and boundary schedules.",
-          "Step 3: Procuring e-Stamp Certificate — Purchase the e-Stamp certificate through authorized Stock Holding Corporation of India (SHCIL) branches, approved Punjab banks, or directly via NGDRS online net-banking payment.",
-          "Step 4: Easy Registry / NGDRS 48-Hour Pre-Check & Slot Booking — Upload the draft deed, Aadhaar credentials, and valuations onto easyregistry.punjab.gov.in, clear digital pre-scrutiny within 48 hours, and pick your preferred S.A.S. Nagar Sub-Registrar slot.",
-          "Step 5: Physical Execution at Sub-Registrar Office — Buyer, seller, and two independent adult witnesses appear once with originals for biometric thumbprints and digital webcam photographs before the Sub-Registrar.",
-          "Step 6: Document Endorsement & Collection — The Sub-Registrar reviews the deed and authorizes digital registration. The certified registered deed is signed, assigned a unique registration number/volume/page, and made downloadable.",
-        ],
-      },
-      {
-        heading: "Mandatory document checklist for Sub-Registrar SAS Nagar",
-        bullets: [
-          "Original Parent Title Deed / Allotment Letter / Re-allotment Letter establishing an unbroken ownership chain.",
-          "GMADA No Due Certificate (NDC) or Municipal Corporation Mohali Property Tax Clearance Receipt.",
-          "Non-Encumbrance Certificate (Form 15/16) obtained from the Sub-Registrar office confirming zero mortgages or litigation liens.",
-          "Approved building plan and Completion Certificate / Occupancy Certificate (mandatory for built floors, villas, and commercial SCOs).",
-          "Original E-Stamp Paper with verifiable Unique Identification Number (UIN) matching the calculated statutory duty.",
-          "Bank receipt or online challan verifying full payment of the 1% registration fee and pasting charges.",
-          "Aadhaar Card and PAN Card (or Form 60/61) of the buyer, seller, and two credible adult witnesses.",
-          "Two passport-sized photographs of both parties with attested signatures.",
-        ],
-      },
-      {
-        heading:
-          "Post-registration imperatives: Mutation (Inteqal) & Utility transfers",
-        paragraphs: [
-          "A registered sale deed proves that a legal conveyance occurred between the parties, but it does NOT automatically update government revenue or municipal records. To ensure absolute legal defensibility and prevent unauthorized third-party claims, two subsequent actions are essential:",
-        ],
-        bullets: [
-          "1. Digital Mutation (Inteqal) via PLRS: File for mutation at the local Tehsil Sewa Kendra or online through the Punjab Land Records Society (plrs.org.in). The Patwari and Kanungo verify the deed and update the Jamabandi (record of rights) to reflect the buyer's name. Always collect the certified Roznamcha and Fard copy once sanctioned.",
-          "2. GMADA Ownership Endorsement: For GMADA-allotted properties in Aerocity, IT City, or Sector 76–80, submit the registered conveyance deed on puda.gov.in for the issuance of a fresh Re-allotment Letter in your name.",
-          "3. Utility Account Transfers: Update the electricity meter with Punjab State Power Corporation Limited (PSPCL), municipal water connection, and property tax records using certified copies of the registered deed and mutation order.",
-        ],
-      },
-      {
-        heading: "How Vedang Properties assists in purchase due diligence",
-        paragraphs: [
-          "At Vedang Properties, based at #171 MCC-2 in GMADA Aerocity, we guide clients through the entire transaction lifecycle before any financial commitment is made.",
-          "We review GMADA allotments, cross-verify circle rates, calculate precise statutory liabilities, coordinate with certified deed advocates, and accompany you through the Sub-Registrar execution at Sector 76 DAC. We believe grounded clarity and total legal transparency are the foundation of every sound property investment in Mohali.",
+        links: [
+          {
+            label: "Full Property Document Verification Checklist",
+            href: "/blog/verify-property-documents-mohali",
+            variant: "guide",
+          },
+          {
+            label: "Punjab Real Estate Laws (PAPRA, RERA & Sec 47-A)",
+            href: "/blog/punjab-real-estate-laws-papra-rera-stamp-act-registry-guide",
+            variant: "guide",
+          },
+          {
+            label: "Talk to Our Mohali Advisory Desk →",
+            href: "/contact",
+            variant: "primary",
+          },
         ],
       },
     ],
     faqHeading:
-      "Frequently asked questions: Punjab stamp duty, Easy Registry & registration fees in Mohali",
+      "Frequently asked questions: registry fee in Punjab (2026–2027), stamp duty & Easy Registry",
     faqs: [
       {
-        question: "What is the current Punjab stamp duty and registry fee in Mohali in 2026?",
+        question: "What is the exact registry fee in Punjab in 2026–2027 for Mohali properties?",
         answer:
-          "Check the eligible ownership category and the applicable valuation. The registration fee for an ordinary sale deed is generally 1% with a ₹2 lakh cap. Stamp duty and infrastructure charges appear separately on the challan.",
+          "For ordinary urban freehold Sale Deeds in Mohali (S.A.S. Nagar), total statutory outflow equals 8.25% (standard/male: 5% basic + 2.25% infra + 1% reg.), 7.25% (joint male+female: 4% basic), or 6.25% (sole/joint female: 3% basic)—with the 1% registration fee capped at ₹2,00,000 per deed.",
       },
       {
-        question: "How much can families save by registering property in a woman's or joint name?",
+        question: "Why do some websites quote 8% / 7% / 6% while official calculations show 8.25% / 7.25% / 6.25%?",
         answer:
-          "In the examples, the sole female buyer pays 2 percentage points less in basic duty than the standard rate. Joint male and female buyers pay 1 percentage point less in basic duty. Confirm the concession for the exact deed.",
+          "Informal calculators often omit the 0.25% Special Infrastructure Development Fee documented in CAG Revenue Report 6 of 2025 (p. 77) alongside the 1% Social Infrastructure Cess and 1% PIDB Infrastructure Fee (totaling 2.25% infra charges).",
       },
       {
-        question: "What is the Punjab Easy Registry system in District S.A.S. Nagar?",
+        question: "Are the temporary 2%–2.25% Punjab stamp duty concessions still active?",
         answer:
-          "Easy Registry (easyregistry.punjab.gov.in) paired with NGDRS provides 48-hour digital pre-scrutiny of unsigned draft deeds before fee payment, transparent single-visit biometric completion, and Sub-Registrar slot choice across designated S.A.S. Nagar offices.",
+          "No. Those temporary promotional stamp-duty concessions expired on 31 March 2026. Always budget using standing statutory rates and confirm the exact challan generated on easyregistry.punjab.gov.in.",
+      },
+      {
+        question: "What is the maximum registration fee cap in Punjab?",
+        answer:
+          "The registration fee on ordinary Sale Deeds is 1% of applicable valuation (minimum ₹50), capped at a maximum of ₹2,00,000 per deed. For example, on a ₹2.50 Cr property, the cap saves ₹50,000 compared with an uncapped 1% fee.",
+      },
+      {
+        question: "How much TDS must a buyer deduct when buying a ₹50L+ property in Mohali?",
+        answer:
+          "When buying from a resident seller where either agreement price or stamp-duty value reaches ₹50,00,000 or more, deduct 1% TDS and deposit it via Form 141, Schedule B (Section 393 framework for payments/credits from 1 April 2026). Non-resident sellers follow separate higher TDS rates under Form 141, Schedule E.",
+      },
+      {
+        question: "Is blood-relation property transfer really 0% stamp duty in Punjab?",
+        answer:
+          "Yes, under Notification S.O.28/C.A.2/1899/S.9/2014 for lifetime nil-consideration transfers among spouse, parents, children, grandparents, grandchildren, brothers, and sisters. In-laws, cousins, uncles/aunts, nephews/nieces, and friends pay full duty. Nominal SRO charges (~₹1,000–₹5,000) and GMADA admin fees still apply.",
       },
       {
         question: "What happens if someone registers below the Mohali Collector Rate?",
         answer:
-          "Under Section 47-A of the Indian Stamp Act, the Sub-Registrar impounds under-valued deeds and refers them to the Collector for deficit duty recovery with penal interest (typically 12%–18% p.a.) and statutory fines.",
+          "Under Section 47-A of the Indian Stamp Act, the Sub-Registrar impounds under-valued deeds and refers them to the Collector for recovery of deficit stamp duty plus penal interest (typically 12%–18% p.a.) and statutory fines.",
       },
       {
-        question: "Does registration end the legal transfer process in Mohali?",
+        question: "Does registration at DAC Sector 76 automatically update GMADA and revenue records?",
         answer:
-          "No. After executing the Sale Deed, immediately file for Intkal (Mutation) via plrs.org.in / local Sewa Kendra and complete GMADA ownership endorsement on puda.gov.in (for sector allotments), alongside PSPCL electricity and MC property tax UPID updates.",
+          "No. Immediately after registration, file for Intkal (mutation) via plrs.org.in / local Sewa Kendra, submit the certified deed to PUDA Bhawan Sector 62 / puda.gov.in (for GMADA plots), and update PSPCL electricity and mSeva municipal property-tax UPID records.",
       },
     ],
   },

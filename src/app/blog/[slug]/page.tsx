@@ -51,7 +51,7 @@ export async function generateMetadata({
     title: metaTitle,
     description: metaDescription,
     robots: discoverRobotsMetadata,
-    keywords: null,
+    keywords: article.tags,
     authors: [{ name: authorName, url: absoluteUrl("/about") }],
     alternates: {
       canonical: `/blog/${article.slug}`,
@@ -158,6 +158,33 @@ export default async function BlogArticlePage({
   }));
 
   const articleUrl = absoluteUrl(`/blog/${article.slug}`);
+  const spatialPlace = {
+    "@type": "Place",
+    name:
+      article.geo?.locality ??
+      "Mohali, Sahibzada Ajit Singh Nagar, Punjab, India",
+    ...(article.geo
+      ? {
+          geo: {
+            "@type": "GeoCoordinates",
+            latitude: article.geo.latitude,
+            longitude: article.geo.longitude,
+          },
+        }
+      : {}),
+    containedInPlace: {
+      "@type": "AdministrativeArea",
+      name: "Sahibzada Ajit Singh Nagar, Punjab, India",
+    },
+  };
+  const speakableSelectors = [
+    "h1",
+    ...(article.quickAnswer ? ["[data-geo-answer]"] : []),
+    ...(article.keyTakeaways && article.keyTakeaways.length > 0
+      ? ["[data-key-takeaways]"]
+      : []),
+    ...(article.faqs && article.faqs.length > 0 ? ["#faq"] : []),
+  ];
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -167,7 +194,17 @@ export default async function BlogArticlePage({
         url: articleUrl,
         isPartOf: { "@id": `${absoluteUrl("/blog")}#blog` },
         headline: article.title,
+        abstract: article.quickAnswer ?? article.excerpt,
         description: article.metaDescription || article.excerpt,
+        about: article.tags.slice(0, 6).map((tag) => ({
+          "@type": "Thing",
+          name: tag,
+        })),
+        spatialCoverage: spatialPlace,
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: speakableSelectors,
+        },
         image: [article.image, ...(article.imageVariants ?? [])].map(absoluteUrl),
         datePublished: isoDate,
         dateModified: modifiedIsoDate,
@@ -272,6 +309,14 @@ export default async function BlogArticlePage({
                 <span>{article.category}</span>
                 <span className="text-white/30">/</span>
                 <time dateTime={isoDate}>{article.date}</time>
+                {article.updatedDate && article.updatedDate !== article.date ? (
+                  <>
+                    <span className="text-white/30">/</span>
+                    <span>
+                      Updated <time dateTime={modifiedIsoDate}>{article.updatedDate}</time>
+                    </span>
+                  </>
+                ) : null}
                 <span className="text-white/30">/</span>
                 <span>{article.readTime}</span>
                 <span className="text-white/30">/</span>
@@ -316,8 +361,26 @@ export default async function BlogArticlePage({
           <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-5 md:px-8 lg:grid-cols-[minmax(0,760px)_320px]">
             <div className="min-w-0 rounded-lg border border-black/10 bg-white p-5 shadow-sm sm:p-6 md:p-8">
               <div className="grid min-w-0 grid-cols-1 gap-9">
+                {article.quickAnswer ? (
+                  <section
+                    id="quick-answer"
+                    data-geo-answer="true"
+                    aria-labelledby="quick-answer-heading"
+                    className="min-w-0 rounded-xl border border-[#10383a]/20 bg-[#f4f7f6] p-5 md:p-6"
+                  >
+                    <h2 id="quick-answer-heading" className="text-xs font-bold uppercase tracking-[0.1em] text-[#10383a]">
+                      Quick answer
+                    </h2>
+                    <p className="mt-2 text-sm leading-7 text-black/85 md:text-[15px]">
+                      {article.quickAnswer}
+                    </p>
+                  </section>
+                ) : null}
                 {article.keyTakeaways && article.keyTakeaways.length > 0 ? (
-                  <div className="min-w-0 rounded-xl border border-[#d6a74e]/50 bg-gradient-to-br from-[#fdfbf4] to-[#f7f0dc] p-5 md:p-6">
+                  <div
+                    data-key-takeaways="true"
+                    className="min-w-0 rounded-xl border border-[#d6a74e]/50 bg-gradient-to-br from-[#fdfbf4] to-[#f7f0dc] p-5 md:p-6"
+                  >
                     <h2 className="text-base font-bold text-[#10383a]">Key takeaways</h2>
                     <ul className="mt-4 grid grid-cols-1 gap-2.5">
                       {article.keyTakeaways.map((takeaway) => (

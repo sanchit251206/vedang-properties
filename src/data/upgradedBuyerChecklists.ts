@@ -52,8 +52,8 @@ export const upgradedBuyerChecklists: Article[] = [
       "Frequently asked questions: buying luxury flats, villas & kothis in Mohali",
     excerpt:
       "Compare luxury homes in Mohali using collector-rate schedules, usable area, building approvals and the full cost of moving in.",
-    date: "14 Jul 2026",
-    updatedDate: "12 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     author: baseAuthor,
     readTime: "16 min read",
     image: "/images/blog-premium-homes.jpg",
@@ -68,6 +68,13 @@ export const upgradedBuyerChecklists: Article[] = [
       "Falcon View Sector 66A",
       "Mohali Collector Rate 2026",
     ],
+    quickAnswer:
+      "Shortlist premium ₹1.25 Cr–₹5 Cr+ homes in Mohali (Aerocity, PR-7 Airport Road, Sectors 88–89, New Chandigarh) by comparing Section 2(k) RERA carpet area rather than super area, checking tower-specific Occupancy Certificates and April 2026 Stilt+4 rules, reviewing S.A.S. Nagar collector floors, and budgeting 6.25%–8.25% registry charges (reg. capped at ₹2L) plus 1% TDS.",
+    geo: {
+      latitude: "30.6805",
+      longitude: "76.7270",
+      locality: "Airport Road (PR-7), Aerocity & New Chandigarh, Punjab",
+    },
     keyTakeaways: [
       "Demand for luxury homes in Mohali above ₹1.35 Crore clusters along PR-7 Airport Road (Sec 66A–67), Sector 70, Sector 88 (Hero Homes / Purab Premium), IT City Sector 66B, Wave Estate (85/99), and New Chandigarh Eco City.",
       "Compare every apartment strictly by usable Carpet Area efficiency (ideally 65%–75% of Super Area), apartments per lift core (under 30–35 per shaft), acoustic glazing on PR-7, and active tower Occupancy Certificate (OC).",
@@ -251,9 +258,9 @@ export const upgradedBuyerChecklists: Article[] = [
             "Sample All-In Outlay for a ₹2.00 Cr Ready-to-Move (OC) Luxury Flat in Mohali",
           headers: [
             "Cost / Statutory Line Item",
-            "Sole Female Buyer (5% Duty)",
-            "Joint Male + Female (6% Duty)",
-            "Sole Male Buyer (7% Duty)",
+            "Sole Female Buyer (5.25% Duty+Infra)",
+            "Joint Male + Female (6.25% Duty+Infra)",
+            "Sole Male Buyer (7.25% Duty+Infra)",
           ],
           rows: [
             [
@@ -344,11 +351,11 @@ export const upgradedBuyerChecklists: Article[] = [
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Aerocity & Mohali Advisory)",
           address:
-            "#171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Mohali, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Curated Luxury Flats, Kothis & Sector 88–66A Shortlisting",
         },
         links: [
@@ -422,8 +429,8 @@ export const upgradedBuyerChecklists: Article[] = [
       "Frequently asked questions: buying residential plots in GMADA Mohali & New Chandigarh",
     excerpt:
       "Shortlist freehold plots and land-pooling LOIs in Mohali safely: distinguish Conveyance Deeds from Re-Allotments and LOIs, check the applicable GMADA transfer and processing fees, match 100–1,000 sq yd D.T.P. dimensions, and verify PUDA Building Rules 2021.",
-    date: "03 Jul 2026",
-    updatedDate: "18 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     webStorySlug: "mohali-plot-five-documents",
     author: baseAuthor,
     readTime: "16 min read",
@@ -439,6 +446,13 @@ export const upgradedBuyerChecklists: Article[] = [
       "Land Pooling LOI Mohali",
       "PUDA Building Rules 2021",
     ],
+    quickAnswer:
+      "Before buying a residential plot in Mohali, distinguish a registered Freehold Conveyance Deed from an un-conveyed GMADA Re-Allotment Letter or farmer land-pooling LOI. Verify exact D.T.P. plot dimensions on official layout plans, check PUDA UPN ledgers and enhancement dues, budget GMADA transfer/processing fees where applicable, and review PUDA Building Rules 2021 setbacks and height caps.",
+    geo: {
+      latitude: "30.6720",
+      longitude: "76.7550",
+      locality: "GMADA Urban Estate Plots, S.A.S. Nagar (Mohali), Punjab",
+    },
     keyTakeaways: [
       "Identify exact plot title before comparing prices: Freehold Registered Conveyance Deed (bank loan ready), Un-conveyed GMADA Re-Allotment (transferable via puda.gov.in), Land-Pooling LOIs in Aerotropolis/Eco City 3 (no standard bank loans), or Private Colony RERA Plots.",
       "Pre-conveyance GMADA plot transfers on puda.gov.in carry a 2.5% transfer fee of the ORIGINAL allotment price (5.0% for built-up kothis) plus processing charges per GMADA’s demand, ~5 working days NDC turnaround via Unique Property Number (UPN), and 12%–18% penal interest on overdue installments.",
@@ -775,8 +789,8 @@ export const upgradedBuyerChecklists: Article[] = [
       "Frequently asked questions: SCOs, booths, GMADA e-auctions & commercial yields in Mohali",
     excerpt:
       "Compare commercial property in CP67, PR-7, Phase 7, Sector 70 and IT City. Review collector rates, auction terms, tax treatment and tenant records before committing.",
-    date: "03 Jul 2026",
-    updatedDate: "12 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     author: baseAuthor,
     readTime: "15 min read",
     image: "/images/blog-commercial-checks.jpg",
@@ -790,6 +804,13 @@ export const upgradedBuyerChecklists: Article[] = [
       "Airport Road SCO Mohali",
       "Commercial Rent GST and TDS",
     ],
+    quickAnswer:
+      "Evaluate Mohali commercial SCOs, retail showrooms, and IT City office units (CP67, PR-7, Phase 7, Sector 70, Sector 82–83) strictly on net yield after CAM, property tax, GST, and realistic vacancy—backed by registered lease deeds, bank-cleared rent receipts, GMADA/MC permitted-use approvals, fire NOC, and parking allocation rather than headline gross-return brochures.",
+    geo: {
+      latitude: "30.6805",
+      longitude: "76.7270",
+      locality: "CP67, Airport Road & IT City Commercial Belt, Mohali, Punjab",
+    },
     keyTakeaways: [
       "DC Order No. 1550 stabilized commercial SCO collector rates at ₹1,54,000/sq yd (Phase 7 / Sec 70), ₹1,26,000/sq yd (Sec 53–89), and ₹84,000/sq yd (Aerocity / IT City / PR-7)—while June 2026 Order No. 1338 fixed Sector 62 chunk sites at ₹1,27,000/sq yd.",
       "GMADA e-auctions on puda.enivida.com swept ₹3,136.97 Cr (March 2026) and ₹5,391.49 Cr (August 2026, highlighted by Sector 62's 27.78-acre ₹1,742.31 Cr deal)—winners pay 10% + 2% Cancer Cess in 5 working days (25% total upfront).",
@@ -1042,7 +1063,7 @@ export const upgradedBuyerChecklists: Article[] = [
         question:
           "What net rental yield is realistic for pre-leased commercial property in Mohali?",
         answer:
-          "While headline gross yields across CP67, Jubilee Walk, Sector 82, and PR-7 SCOs span ~5.75%–8.0%+, realistic Net Yields sit roughly 75–150 bps lower once calculated over full stamped acquisition cost (incl. 5%–7% Stamp Duty + 1% Reg.) and after 10% MC property tax, insurance, and realistic vacancy buffers.",
+          "While headline gross yields across CP67, Jubilee Walk, Sector 82, and PR-7 SCOs span ~5.75%–8.0%+, realistic Net Yields sit roughly 75–150 bps lower once calculated over full stamped acquisition cost (incl. 5.25%–7.25% Stamp Duty & Infra + 1% Reg., cap ₹2L) and after 10% MC property tax, insurance, and realistic vacancy buffers.",
       },
       {
         question:
@@ -1076,8 +1097,8 @@ export const upgradedBuyerChecklists: Article[] = [
       "Frequently asked questions: Mohali site visits, inspection points & Biana/token rules",
     excerpt:
       "Plan a property visit in Mohali, Kharar, Zirakpur or New Chandigarh. Check the closing costs, occupancy certificate, power supply, road access and token terms before paying.",
-    date: "19 Jun 2026",
-    updatedDate: "12 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     author: baseAuthor,
     readTime: "13 min read",
     image: "/images/blog-site-visit.jpg",
@@ -1091,6 +1112,13 @@ export const upgradedBuyerChecklists: Article[] = [
       "Punjab Easy Registry",
       "Mohali Buyer Checklist",
     ],
+    quickAnswer:
+      "On every Mohali, Kharar, Zirakpur, or New Chandigarh site visit, test peak-hour commute routes, verify permanent domestic PSPCL meters and water supply, confirm tower/floor Occupancy Certificates and April 2026 Stilt+4 height compliance, inspect stormwater drainage, and never pay non-refundable cash tokens before advocate review of title deeds, dues NOCs, and full registry costs.",
+    geo: {
+      latitude: "30.6371",
+      longitude: "76.7582",
+      locality: "Mohali, Kharar, Zirakpur & New Chandigarh, Punjab",
+    },
     keyTakeaways: [
       "Budget separately for stamp duty, registration, infrastructure charges, authority dues, and utilities. Check the applicable TDS and how it will be withheld from the seller’s payment.",
       "Schedule two visits for serious finalists: daylight morning inspection (measuring carpet usability, seepage corners, and sun orientation) plus 6:30 PM–8:00 PM peak check (traffic bottlenecks, external street lighting, and visitor parking overflow).",
@@ -1099,9 +1127,9 @@ export const upgradedBuyerChecklists: Article[] = [
       "Never sign a token / biana receipt without exact owner PAN match, exact property UPN/Khasra/Unit ID, zero unverified bank liens, and a written 7–14 day refund contingency pending advocate title & Jamabandi verification.",
     ],
     map: {
-      title: "Mohali & Tricity Site Visit Advisory Office (Aerocity Block B / MCC 2)",
-      query: "Vedang Properties 171 MCC 2 GMADA Aerocity Mohali",
-      href: "https://www.google.com/maps/search/?api=1&query=Vedang+Properties+171+MCC+2+GMADA+Aerocity+Mohali",
+      title: "Mohali & Tricity Site Visit Advisory Office (171, MCC - 2, Gmada Aerocity, Matran)",
+      query: "Vedang Properties 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
+      href: "https://www.google.com/maps/search/?api=1&query=Vedang+Properties+171,+MCC+-+2,+Gmada+Aerocity,+Sahibzada+Ajit+Singh+Nagar,+Matran,+Punjab+140306",
     },
     sources: verificationSources,
     sections: [
@@ -1295,8 +1323,8 @@ export const upgradedBuyerChecklists: Article[] = [
       "Frequently asked questions: verifying RERA, Jamabandi Fard, CLU, GMADA NDC & Easy Registry",
     excerpt:
       "Master end-to-end legal due diligence in District S.A.S. Nagar using official Punjab portals: check active vs lapsed RERA status and Dec 2026 ₹86 Cr recovery enforcement, pull QR-signed Jamabandi Fard records, verify GMADA Approved Colonies, UPN ledgers & NDC, and clear 48-hr Easy Registry scrutiny.",
-    date: "19 Jun 2026",
-    updatedDate: "18 Dec 2026",
+    date: "30 Dec 2026",
+    updatedDate: "30 Dec 2026",
     webStorySlug: "gmada-property-online",
     author: baseAuthor,
     readTime: "17 min read",
@@ -1312,6 +1340,13 @@ export const upgradedBuyerChecklists: Article[] = [
       "CLU Approved Colonies Mohali",
       "RERA Recovery Mohali 2026",
     ],
+    quickAnswer:
+      "Complete end-to-end Mohali property due diligence through five official portals: Punjab RERA (rera.punjab.gov.in) for project phase, quarterly filings & orders; PLRS Jamabandi (plrs.org.in) for QR-signed Fard & Intkal; GMADA Licensed Colonies PDF & PUDA UPN (puda.gov.in) for NDC/dues; mSeva (mseva.lgpunjab.gov.in) for property-tax UPID; and Easy Registry (easyregistry.punjab.gov.in) for 48-hr draft pre-scrutiny.",
+    geo: {
+      latitude: "30.7023",
+      longitude: "76.7018",
+      locality: "DAC Sector 76 & PUDA Bhawan Sector 62, Mohali, Punjab",
+    },
     keyTakeaways: [
       "Cross-check every builder project on rera.punjab.gov.in for lapsed registrations, missing completion extensions, or pending recovery certificates—especially following S.A.S. Nagar's Dec 2026 90-day recovery calendar across ₹86+ crore in RERA decrees.",
       "Trace clear revenue lineage on jamabandi.punjab.gov.in and plrs.org.in by pulling digitally QR-signed Jamabandi Fard (Record of Rights) & Intkal (Mutation) entries to catch co-sharer disputes, mortgages, or court stays.",
@@ -1498,11 +1533,11 @@ export const upgradedBuyerChecklists: Article[] = [
           businessName: "Vedang Properties",
           ratingText: "5.0 ★ Rating on Google (Verified Aerocity & Mohali Advisory)",
           address:
-            "#171, MCC - 2, GMADA Aerocity, Sahibzada Ajit Singh Nagar, Mohali, Punjab 140306",
+            "171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306",
           profileUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           reviewsUrl: "https://share.google/OPXRIxW7Er3fVmykt",
           directionsUrl:
-            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%20MCC%202%20GMADA%20Aerocity%20Mohali",
+            "https://www.google.com/maps/dir/?api=1&destination=Vedang%20Properties%20171%2C%20MCC%20-%202%2C%20Gmada%20Aerocity%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Matran%2C%20Punjab%20140306",
           badge: "Pre-Purchase Shortlisting & Verification Guidance",
         },
         links: [

@@ -244,6 +244,12 @@ export default function StampDutyCalculatorPage() {
               >
                 Full Easy Registry Step-by-Step Guide →
               </Link>
+              <Link
+                href="/blog/punjab-blood-relation-property-transfer-gift-deed-gmada-intkal-guide"
+                className="rounded-md border border-[#10383a] bg-white px-4 py-2 text-xs font-semibold text-[#10383a] transition hover:bg-[#10383a] hover:text-white"
+              >
+                0% Blood-Relation Transfer &amp; Gift Deed Guide →
+              </Link>
               <a
                 href={registrySources.collectorRates}
                 target="_blank"

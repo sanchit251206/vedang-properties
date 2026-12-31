@@ -106,6 +106,10 @@ export const areaGuides: AreaGuide[] = [
     ],
     quickLinks: [
       {
+        label: "Aero City Zirakpur vs GMADA Aerocity: 3 BHK Guide",
+        href: "/blog/aero-city-zirakpur-vs-gmada-aerocity-mohali-3bhk-flats-guide",
+      },
+      {
         label: "Aerotropolis Pocket H and Aerocity Block H",
         href: "/blog/aerotropolis-block-h-loi-price-check",
       },
@@ -120,6 +124,10 @@ export const areaGuides: AreaGuide[] = [
       {
         label: "Compare Zirakpur PR-7 vs Aerocity",
         href: "/areas/zirakpur",
+      },
+      {
+        label: "0% Blood-Relation Transfer & Gift Deed Guide",
+        href: "/blog/punjab-blood-relation-property-transfer-gift-deed-gmada-intkal-guide",
       },
       {
         label: "Explore Adjacent Aerotropolis Guide",
@@ -279,6 +287,10 @@ export const areaGuides: AreaGuide[] = [
       {
         label: "Check office documents before a visit",
         href: "/blog/commercial-property-mohali-visit-checks",
+      },
+      {
+        label: "Expo City, Banur–Tepla & Eco City 4 Kansal Brief",
+        href: "/blog/expo-city-mohali-sector-101-dharamgarh-banur-tepla-eco-city-4-kansal-guide",
       },
       {
         label: "Dec 2026 Infra Update: NH-205A Expressway & Airport Link",
@@ -457,6 +469,10 @@ export const areaGuides: AreaGuide[] = [
         href: "/blog/luxury-apartments-airport-road-mohali-marbella-homeland-falcon-hero-homes",
       },
       {
+        label: "TDI City 117–119 & Gillco Valley 127 Rates Guide",
+        href: "/blog/tdi-city-sector-117-118-119-mohali-gillco-valley-collector-rate-guide",
+      },
+      {
         label: "Commercial SCOs & Booths Guide",
         href: "/blog/commercial-property-airport-road-mohali-sco-plots-booths-guide",
       },
@@ -621,6 +637,10 @@ export const areaGuides: AreaGuide[] = [
         href: "/tools/stamp-duty-calculator",
       },
       {
+        label: "TDI City 117–119 & Gillco Valley 127 Guide",
+        href: "/blog/tdi-city-sector-117-118-119-mohali-gillco-valley-collector-rate-guide",
+      },
+      {
         label: "Check Kharar Approved Colonies Checklist",
         href: "/blog/punjab-real-estate-laws-papra-rera-stamp-act-registry-guide",
       },
@@ -783,11 +803,19 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     quickLinks: [
+      {
+        label: "Aero City Zirakpur vs GMADA Aerocity: 3 BHK Guide",
+        href: "/blog/aero-city-zirakpur-vs-gmada-aerocity-mohali-3bhk-flats-guide",
+      },
       { label: "Punjab RERA tower verification", href: "/blog/punjab-rera-project-search-mohali" },
       { label: "Suman Marvellous 3 BHK", href: "/listings/suman-marvellous-1745-sqft-3bhk" },
       {
         label: "Atlantis 360 PR-7 (PBRERA-SAS79-PR1159)",
         href: "/listings/atlantis-360-2325-sqft-flat",
+      },
+      {
+        label: "Dera Bassi & Lalru (NH-152) Flats & Warehousing Guide",
+        href: "/blog/dera-bassi-lalru-nh152-mohali-flats-plots-warehousing-collector-rate-guide",
       },
       {
         label: "Zirakpur PR-7 & Kharar Deep-Dive Guide",
@@ -963,6 +991,10 @@ export const areaGuides: AreaGuide[] = [
     ],
     quickLinks: [
       {
+        label: "Eco City 4 Kansal, Expo City & Banur–Tepla Brief",
+        href: "/blog/expo-city-mohali-sector-101-dharamgarh-banur-tepla-eco-city-4-kansal-guide",
+      },
+      {
         label: "Eco City 3 land pooling forms and options",
         href: "/blog/gmada-eco-city-3-land-pooling-new-chandigarh",
       },
@@ -1072,8 +1104,8 @@ export const areaGuides: AreaGuide[] = [
     metaTitle: "Aerotropolis Mohali Guide to LOIs & Plots",
     metaDescription:
       "Compare Aerotropolis pockets, letters of intent and numbered plots. Check transfer records and distinguish Pocket H from Aerocity Block H.",
-    image: "/images/gmada-aerotropolis-master-plan-preview.jpg",
-    imageAlt: "GMADA Aerotropolis Mohali master plan pockets visual along Zirakpur Banur Road",
+    image: "/images/aerotropolis-mohali-hero.jpg",
+    imageAlt: "Aerial view of GMADA Aerotropolis planned sectors and expressway approach near Mohali International Airport",
     mapImage: "/images/gmada-aerotropolis-master-plan-preview.jpg",
     copy: "Trace an LOI, distinguish Pocket H from Aerocity Block H and check whether a specific site has been allotted.",
     intro:
@@ -1129,6 +1161,10 @@ export const areaGuides: AreaGuide[] = [
       },
     ],
     quickLinks: [
+      {
+        label: "Expo City Dharamgarh, Banur–Tepla & Sector 101 Brief",
+        href: "/blog/expo-city-mohali-sector-101-dharamgarh-banur-tepla-eco-city-4-kansal-guide",
+      },
       {
         label: "Pocket H documents and a worked price comparison",
         href: "/blog/aerotropolis-block-h-loi-price-check",

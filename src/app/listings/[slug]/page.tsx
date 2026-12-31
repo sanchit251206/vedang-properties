@@ -14,6 +14,97 @@ type ListingPageProps = {
   params: Promise<{ slug: string }>;
 };
 
+const listingRelatedGuides: Record<string, { label: string; href: string }[]> = {
+  "suman-marvellous-1745-sqft-3bhk": [
+    {
+      label: "Aero City Zirakpur vs GMADA Aerocity: 3 BHK Guide",
+      href: "/blog/aero-city-zirakpur-vs-gmada-aerocity-mohali-3bhk-flats-guide",
+    },
+    {
+      label: "Check a Mohali / Zirakpur Project on Punjab RERA",
+      href: "/blog/punjab-rera-project-search-mohali",
+    },
+  ],
+  "atlantis-360-2325-sqft-flat": [
+    {
+      label: "Aero City Zirakpur vs GMADA Aerocity: 3 BHK Guide",
+      href: "/blog/aero-city-zirakpur-vs-gmada-aerocity-mohali-3bhk-flats-guide",
+    },
+    {
+      label: "Zirakpur PR-7 & Kharar Sector 115 Buyer Guide",
+      href: "/blog/zirakpur-pr7-kharar-sector-115-flat-rates-collector-rate-buyers-guide",
+    },
+  ],
+  "dharamgarh-mohali-1-kanal-land": [
+    {
+      label: "Expo City Dharamgarh, Sector 101 & Eco City 4 Brief",
+      href: "/blog/expo-city-mohali-sector-101-dharamgarh-banur-tepla-eco-city-4-kansal-guide",
+    },
+    {
+      label: "Dec 2026 Expressway & Aerotropolis SIA Hearing Schedule",
+      href: "/blog/mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide",
+    },
+  ],
+  "banur-tepla-road-5-5-bigha-plot": [
+    {
+      label: "Dera Bassi, Lalru & Banur–Tepla Warehousing Guide 2027",
+      href: "/blog/dera-bassi-lalru-nh152-mohali-flats-plots-warehousing-collector-rate-guide",
+    },
+    {
+      label: "Banur–Tepla Industrial Rates, Expo City & Eco City 4 Brief",
+      href: "/blog/expo-city-mohali-sector-101-dharamgarh-banur-tepla-eco-city-4-kansal-guide",
+    },
+    {
+      label: "Dec 2026 Expressways, PR-9 Banur–Tepla & Land Acquisition",
+      href: "/blog/mohali-december-2026-infrastructure-expressway-aerotropolis-sia-metro-guide",
+    },
+  ],
+  "mardapur-ghanaur-road-7-bigha-land": [
+    {
+      label: "Dera Bassi, Lalru & Banur–Tepla Warehousing Guide 2027",
+      href: "/blog/dera-bassi-lalru-nh152-mohali-flats-plots-warehousing-collector-rate-guide",
+    },
+    {
+      label: "Banur–Tepla, Rajpura IMC & Expo City Acquisition Brief",
+      href: "/blog/expo-city-mohali-sector-101-dharamgarh-banur-tepla-eco-city-4-kansal-guide",
+    },
+    {
+      label: "Punjab Land Records & Registry Verification Guide",
+      href: "/blog/verify-property-documents-mohali",
+    },
+  ],
+  "it-city-sector-83-15000-sqft-commercial-lease": [
+    {
+      label: "IT City Sector 83 / 101 & Expo City Commercial Brief",
+      href: "/blog/expo-city-mohali-sector-101-dharamgarh-banur-tepla-eco-city-4-kansal-guide",
+    },
+    {
+      label: "GMADA IT City 82A, 83A & 101A Master Plan & Rates",
+      href: "/blog/gmada-it-city-mohali-plot-rates-commercial-investment-guide",
+    },
+  ],
+  "aerocity-e-block-300-sqyd-resale-plot": [
+    {
+      label: "Aero City Zirakpur vs GMADA Aerocity Mohali Comparison",
+      href: "/blog/aero-city-zirakpur-vs-gmada-aerocity-mohali-3bhk-flats-guide",
+    },
+    {
+      label: "Aerotropolis Block H vs Aerocity Block H Price Check",
+      href: "/blog/aerotropolis-block-h-loi-price-check",
+    },
+  ],
+  "amellia-kothi-mohali-150-sqyd-resale-plot": [
+    {
+      label: "Buying a Plot in Mohali: Conveyance, NDC & Collector Checks",
+      href: "/blog/buying-plot-mohali-shortlisting-checks",
+    },
+    {
+      label: "Aero City Zirakpur vs GMADA Aerocity Mohali Comparison",
+      href: "/blog/aero-city-zirakpur-vs-gmada-aerocity-mohali-3bhk-flats-guide",
+    },
+  ],
+};
+
 export function generateStaticParams() {
   return listings.map((listing) => ({ slug: listing.slug }));
 }
@@ -329,6 +420,24 @@ export default async function ListingPage({ params }: ListingPageProps) {
                   Estimate Stamp Duty &amp; Registry Fee →
                 </Link>
               </div>
+              {listingRelatedGuides[listing.slug] ? (
+                <div className="mt-5 border-t border-slate-200 pt-4">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-slate-600">
+                    Relevant research &amp; due-diligence guides
+                  </p>
+                  <div className="mt-2.5 flex flex-wrap gap-2.5">
+                    {listingRelatedGuides[listing.slug].map((guide) => (
+                      <Link
+                        key={guide.href}
+                        href={guide.href}
+                        className="inline-flex min-h-9 items-center rounded-md border border-[#d6a74e]/60 bg-[#faf7f0] px-3 py-1.5 text-xs font-semibold text-[#10383a] transition hover:border-[#bb8222] hover:bg-[#f2e8cf]"
+                      >
+                        {guide.label} →
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
             </div>
 
             <div className="mt-12">

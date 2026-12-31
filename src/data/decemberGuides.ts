@@ -6,7 +6,7 @@ const link = (label: string, href: string) => ({ label, href, isExternal: href.s
 const ecoOptions = "https://gmada.gov.in/sites/default/files/2026-03/New%20Doc%2003-05-2026%2009.43.pdf";
 const ecoCorrection =
   "https://www.gmada.gov.in/sites/default/files/2026-03/New%20Doc%2003-12-2026%2014.53.pdf";
-const reraAct = "https://www.indiacode.nic.in/indiacode/handle/123456789/2158?view_type=browse";
+const reraAct = "https://indiacode.gov.in/handle/123456789/2158";
 const reraOrders = "https://rera.punjab.gov.in/reraindex/courtview/OrderJudgementsAuthorityInfo";
 const pocketHNotice = "https://www.gmada.gov.in/sites/default/files/New%20Doc%2004-01-2026%2010.40.pdf";
 const aerocityHNotice = "https://gmada.gov.in/sites/default/files/2023-09/boundary-hblock.pdf";
@@ -27,6 +27,13 @@ export const decemberGuides: Article[] = [
     tags: ["GMADA Eco City 3", "New Chandigarh", "Land pooling", "LOI", "Plot draw"],
     readTime: "9 min read",
     webStorySlug: "eco-city-3-public-booking",
+    quickAnswer:
+      "GMADA extended the Eco City 3 New Chandigarh land-pooling option form deadline to 31 December 2026 strictly for affected landowners (not a public plot draw). File fresh or revised forms at the Land Acquisition Collector, Ground Floor, PUDA Bhawan, Sector 62, S.A.S. Nagar, checking the March 2026 seven-kanal Option B correction (1,100 sq yd residential + 100 sq yd commercial).",
+    geo: {
+      latitude: "30.8050",
+      longitude: "76.7420",
+      locality: "GMADA Eco City 3, New Chandigarh (Mullanpur), S.A.S. Nagar, Punjab",
+    },
     keyTakeaways: [
       "The 31 December 2026 extension covers fresh and revised land pooling forms for affected landowners.",
       "The Eco City 3 table changed in March. Read the seven-kanal correction alongside the revised options.",
@@ -222,6 +229,13 @@ export const decemberGuides: Article[] = [
     image: "/images/punjab-rera-mohali-project-verification.webp",
     imageAlt: "Illustration of a Punjab RERA project check on a laptop beside apartment towers under construction",
     readTime: "9 min read",
+    quickAnswer:
+      "Search rera.punjab.gov.in by registration number or District Sahibzada Ajit Singh Nagar (Mohali), because Section 3 requires phase-by-phase registration. Verify the exact tower on the sanctioned plan, review Quarterly Updates (Section 11) and Orders & Judgements, compare Section 2(k) net carpet-area pricing, and check registration validity separately from tower-level occupation certificates.",
+    geo: {
+      latitude: "30.7023",
+      longitude: "76.7018",
+      locality: "Sahibzada Ajit Singh Nagar (Mohali), Punjab",
+    },
     keyTakeaways: [
       "Search using the registration number, then match the exact phase and tower to the sanctioned plan.",
       "Read the registered validity date, contractual handover date and most recent quarterly report separately.",
@@ -438,9 +452,16 @@ export const decemberGuides: Article[] = [
     tags: ["Aerotropolis Block H", "Aerocity", "LOI sale price", "GMADA plots"],
     readTime: "9 min read",
     webStorySlug: "aerotropolis-loi-numbered-plot",
+    quickAnswer:
+      "Aerocity Blocks G and H carry numbered GMADA layouts, whereas Aerotropolis Block H quotes near Mohali Airport mostly reflect unnumbered land-pooling entitlements or LOIs. Compare residential share, commercial component, pending instalments, transfer charges, and allotment stage separately before benchmarking any rate; Vedang Properties has no verified Aerotropolis Block H transaction as of 30 December 2026.",
+    geo: {
+      latitude: "30.6185",
+      longitude: "76.7795",
+      locality: "GMADA Aerotropolis & Aerocity Blocks G–H, SAS Nagar",
+    },
     keyTakeaways: [
       "Aerocity Blocks G and H have numbered GMADA layouts, while Aerotropolis Block H quotes often involve land-pooling entitlements or unnumbered offers.",
-      "Vedang Properties has no verified Block H transaction in Aerotropolis to publish as of 18 December 2026.",
+      "Vedang Properties has no verified Block H transaction in Aerotropolis to publish as of 30 December 2026.",
       "Compare residential share, any commercial component, unpaid instalments, transfer costs and allotment status separately before benchmarking a rate.",
     ],
     sections: [
@@ -448,7 +469,7 @@ export const decemberGuides: Article[] = [
         heading: "Which Block H is on the paperwork?",
         paragraphs: [
           "Ask the seller to read the project name, scheme and reference from the authority letter. Aerocity has its own numbered layout. A rate quoted for Aerocity Blocks G and H cannot establish the value of a proposed Aerotropolis entitlement.",
-          "We have no verified Block H transaction in Aerotropolis to publish as of 18 December 2026. If a seller names a specific street or park, ask for the numbered allotment and the approved plan that supports it.",
+          "We have no verified Block H transaction in Aerotropolis to publish as of 30 December 2026. If a seller names a specific street or park, ask for the numbered allotment and the approved plan that supports it.",
         ],
         table: {
           caption: "What to verify before comparing two Block H quotes",
@@ -643,7 +664,7 @@ export const decemberGuides: Article[] = [
       {
         question: "Why does this guide list no verified Aerotropolis Block H rate?",
         answer:
-          "As of 18 December 2026, Vedang Properties has no verified Block H transaction in Aerotropolis to publish. Rather than quoting unverified social-media numbers, confirm whether the offer is an LOI or a numbered allotment and inspect recent estate-office records.",
+          "As of 30 December 2026, Vedang Properties has no verified Block H transaction in Aerotropolis to publish. Rather than quoting unverified social-media numbers, confirm whether the offer is an LOI or a numbered allotment and inspect recent estate-office records.",
       },
       {
         question: "Why can dividing a broker package by residential area mislead buyers?",

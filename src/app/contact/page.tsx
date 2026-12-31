@@ -9,7 +9,7 @@ import { absoluteUrl, businessId, websiteId, coreSeoKeywords, discoverRobotsMeta
 export const metadata: Metadata = {
   title: "Contact & Aerocity Mohali Office Directions",
   description:
-    "Contact Vedang Properties at #171 MCC 2, Aerocity Mohali. Call +91 82646 30736, message on WhatsApp, get directions, or submit your requirement.",
+    "Contact Vedang Properties at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306. Call +91 82646 30736 or WhatsApp.",
   robots: discoverRobotsMetadata,
   alternates: {
     canonical: "/contact",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   ...websiteSocial(
     "/contact",
     "Contact & Aerocity Mohali Office Directions",
-    "Visit 171 MCC 2, GMADA Aerocity, Mohali or call +91 82646 30736 for a property consultation.",
+    "Visit 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306 or call +91 82646 30736.",
     "/images/vedang-logo-card.png",
     "Vedang Properties Mohali",
   ),
@@ -37,7 +37,7 @@ const contactFaqs = [
   },
   {
     q: "Can I walk into your Aerocity office without an appointment?",
-    a: `Yes, you are welcome to visit our office at 171, MCC - 2, GMADA Aerocity during our office hours: ${businessHours.officeHoursDisplay}. ${businessHours.onlineInquiryDisplay} are accepted through WhatsApp and the website.`,
+    a: `Yes, you are welcome to visit our office at 171, MCC - 2, Gmada Aerocity, Sahibzada Ajit Singh Nagar, Matran, Punjab 140306 during our office hours: ${businessHours.officeHoursDisplay}. ${businessHours.onlineInquiryDisplay} are accepted through WhatsApp and the website.`,
   },
   {
     q: "How do site visits and property shortlisting work?",
